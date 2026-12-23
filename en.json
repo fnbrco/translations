@@ -34,6 +34,21 @@
                 "pet" : "Pet",
                 "music" : "Music",
                 "wrap" : "Wrap",
+                "lego-kit" : "LEGO Kit",
+                "shoes" : "Shoes",
+                "sidekick" : "Sidekick",
+                "aura" : "Aura",
+                "guitar" : "Guitar",
+                "bass" : "Bass",
+                "drums" : "Drums",
+                "microphone" : "Microphone",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Car Body",
+                "car-decal" : "Car Decal",
+                "car-wheels" : "Car Wheels",
+                "car-trail" : "Car Trail",
+                "car-boost" : "Car Boost",
                 "banner" : "Banner",
                 "bundle" : "Bundle",
                 "misc" : "Misc"
@@ -42,6 +57,8 @@
                 "frozen" : "Frozen",
                 "lava" : "Lava",
                 "legendary" : "Legendary",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Dark",
                 "marvel" : "Marvel",
                 "dc" : "DC",
@@ -70,13 +87,16 @@
         "nav" : {
             "home" : "home",
             "shop" : "shop",
+            "shop-current" : "current rotation",
             "cosmetics" : {
                 "dropdown" : "cosmetics",
                 "list" : "list &amp; search",
                 "reminders" : "reminders",
                 "history" : "shop history",
                 "upcoming" : "upcoming",
-                "sets" : "item sets"
+                "sets" : "item sets",
+                "trending" : "trending",
+                "predictions" : "predictions"
             },
             "guideDropdown" : "guide",
             "news" : "in-game news",
@@ -88,7 +108,10 @@
                 "privacy" : "privacy policy",
                 "donate" : "Donate",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobile app",
+                "more" : "more",
+                "advertise" : "advertise"
             },
             "api" : "api",
             "account" : {
@@ -105,6 +128,63 @@
                 "cta" : "Click to switch to [language]",
                 "switching" : "Downloading [language]...",
                 "finished" : "Your language has been changed!"
+            },
+            "desc" : {
+                "about" : "who runs fnbr.co",
+                "api" : "build with our data",
+                "app" : "fnbr on your phone",
+                "battlepass" : "every page and reward",
+                "changes" : "balance changes over time",
+                "compare" : "side by side stats",
+                "countdown" : "time left this season",
+                "creative" : "the most played islands",
+                "creators" : "who makes the biggest maps",
+                "discover" : "what the game is featuring",
+                "history" : "every past shop, by date",
+                "infinite" : "loot by invasion level",
+                "items" : "consumables and utility",
+                "list" : "every cosmetic, with filters",
+                "lootpool" : "what can drop right now",
+                "players" : "players online, live",
+                "predictions" : "what could come back next",
+                "privacy" : "how we handle your data",
+                "quests" : "weekly, event and story quests",
+                "random" : "roll a random loadout",
+                "reminders" : "get told when items return",
+                "rotation" : "today's item shop",
+                "sets" : "cosmetics grouped by set",
+                "sprites" : "every sprite and what it does",
+                "translate" : "help translate the site",
+                "trending" : "most viewed right now",
+                "upcoming" : "in the files, not out yet",
+                "updates" : "what changed each update",
+                "weapons" : "stats for every weapon",
+                "xp" : "plan your levels"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "buffs &amp; nerfs",
+                "compare" : "compare weapons",
+                "countdown" : "season countdown",
+                "creative" : "creative maps",
+                "creators" : "creators",
+                "discover" : "discover tab",
+                "infinite" : "infinite runs",
+                "items" : "heals &amp; gadgets",
+                "lootpool" : "loot pool",
+                "map" : "interactive map",
+                "players" : "player count",
+                "quests" : "quests",
+                "sprites" : "sprites",
+                "updates" : "updates &amp; patch notes",
+                "weapons" : "all weapons",
+                "xp" : "xp calculator",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "map",
+                    "season" : "season",
+                    "weapons" : "weapons"
+                }
             }
         },
         "home" : {
@@ -113,20 +193,72 @@
             "line2-welcome" : "View the [current item shop](/shop), a list of [all available cosmetics](/cosmetics), and more.",
             "title-countdown" : "Item Shop Reset:",
             "link-countdown" : "View item shop &rarr;",
-            "title-upcoming" : "Unreleased Items",
-            "line1-upcoming" : "The following items have been most recently added to the game files.",
+            "title-upcoming" : "Unreleased",
+            "line1-upcoming" : "Newest finds in the game files, expected in a coming update.",
             "line2-upcoming" : "While they aren’t necessarily released yet, they should be in a future update.",
-            "error-upcoming" : "Unable to load unreleased items right now<br />Please try again in a few moments",
+            "error-upcoming" : "Unable to load unreleased items right now. Please try again in a few moments.",
             "button-upcoming" : "View all unreleased items &rarr;",
-            "title-trending" : "Trending Items",
-            "line1-trending" : "A list of the most recently anticipated items as measured by reminders added on our app.",
-            "error-trending" : "Unable to load trending items right now<br />Please try again in a few moments.",
+            "title-trending" : "Trending",
+            "line1-trending" : "The items with the most reminders set on our app lately.",
+            "error-trending" : "Unable to load trending items right now. Please try again in a few moments.",
             "button-trending" : "View more trending items &rarr;",
             "title-all" : "All Items",
             "line1-all" : "We have a list of all items in Fortnite: Battle Royale. You can search or filter through them on a dedicated page, [here](/list).",
-            "button-all" : "View all items &rarr;",
-            "title-news" : "Recent [fortnitenews.com](https://fortnitenews.com|newtab=true) articles",
-            "title-ingame" : "In-game News Feed"
+            "button-all" : "All cosmetics &rarr;",
+            "title-news" : "Latest news",
+            "title-ingame" : "In-game News Feed",
+            "shop-title" : "Fortnite Item Shop",
+            "next-shop" : "Next shop in",
+            "hours" : "hours",
+            "mins" : "mins",
+            "secs" : "secs",
+            "reset-note" : "Resets every day at 00:00 UTC.",
+            "see-all" : "See all",
+            "see-all-items" : "items",
+            "yesterday" : "Yesterday's shop",
+            "longest-link" : "Longest waits",
+            "chip-items" : "items",
+            "chip-new" : "new",
+            "chip-returning" : "returning",
+            "error-shop" : "Today's shop isn't available yet. [Check the shop page](/shop).",
+            "search-title" : "Find any cosmetic",
+            "search-text" : "Every outfit, emote and wrap in the game, with its full shop history and release date.",
+            "search-label" : "Search cosmetics",
+            "search-button" : "Search",
+            "title-live" : "Live in Fortnite",
+            "updated" : "updated",
+            "card-players" : "Players online",
+            "vs-yesterday" : "vs this time yesterday",
+            "card-in-match" : "in a match",
+            "peak-48h" : "48-hour peak",
+            "creator-share" : "on Creator islands",
+            "busiest-island" : "Busiest island:",
+            "48h-ago" : "48 hours ago",
+            "now" : "now",
+            "today" : "today",
+            "empty-upcoming" : "Nothing unreleased right now.",
+            "link-upcoming" : "All unreleased &rarr;",
+            "link-trending" : "More trending &rarr;",
+            "title-creative" : "Busiest islands right now",
+            "link-creative" : "All maps &rarr;",
+            "title-explore" : "Explore the game",
+            "explore-creative" : "The most played islands, with live player counts",
+            "explore-loot" : "What drops in each mode, and from where",
+            "explore-map" : "Chests, vending machines, NPCs and bosses",
+            "explore-pass" : "This season's rewards, page by page",
+            "explore-quests" : "Weekly, event and story quests and the XP they give",
+            "explore-updates" : "What each patch and hotfix changed",
+            "explore-weapons" : "Damage, fire rate and magazine for every weapon",
+            "explore-xp" : "Levels left and the XP a day you need",
+            "link-news" : "More on fortnitenews.com",
+            "app-title" : "Never miss an item",
+            "app-text" : "Pick the cosmetics you want and the fnbr app pings you the moment they're back in the shop. Plus the daily shop and countdowns, on your phone.",
+            "app-ios" : "Get it on iPhone",
+            "title-locker" : "From the locker",
+            "shuffle" : "Shuffle",
+            "cta-title" : "Waiting on an item?",
+            "cta-text" : "Set a reminder and we'll tell you the day it's back in the shop.",
+            "cta-link" : "Set reminders &rarr;"
         },
         "filter" : {
             "title" : "Cosmetics",
@@ -213,12 +345,13 @@
         },
         "upcoming" : {
             "title" : "Upcoming Cosmetics",
-            "line1" : "All unreleased items in Fortnite Battle Royale."
+            "line1" : "All unreleased items in Fortnite Battle Royale.",
+            "recent" : "Latest Additions <small class=\"text-muted\">Added within the last 7 days</small>"
         },
         "history" : {
             "list" : {
                 "title" : "Item Shop History",
-                "line1" : "Here are previous shop rotations for Fortnite Battle Royale.",
+                "line1" : "Here are the most recent item shop rotations for Fortnite Battle Royale.",
                 "line2" : "Click one to view full shop or scroll to view further item shop history by day."
             },
             "view" : {
@@ -232,7 +365,7 @@
             "title" : "News",
             "line1" : "The current in-game news feed for Fortnite: Battle Royale from Epic Games.",
             "error" : "We were unable to get the news from Fortnite, we'll try again shortly.",
-            "more-ingame-button" : "Load More"
+            "more-ingame-button" : "Load Older News"
         },
         "randomiser" : {
             "title" : "Randomiser",
@@ -245,11 +378,11 @@
             "description" : "Description",
             "history" : {
                 "title" : "Shop History",
-                "release-never" : "Release date: Never",
-                "release-date" : "Release date:",
+                "release-never" : "This item hasn't been in the item shop.",
+                "release-date" : "First seen",
                 "last-never" : "Last seen: Never",
                 "last-date" : "Last seen:",
-                "occurrences" : "Occurrences:",
+                "occurrences" : "Appearances",
                 "introduced" : "Introduced in:"
             },
             "reminder-count" : "Users with [reminders](/reminders) on Discord:",
@@ -265,18 +398,21 @@
             "images-featured" : "Featured",
             "images-video" : "In-game View",
             "occurrences-table" : {
-                "title" : "Shop Occurrences",
+                "title" : "Shop history",
                 "th-date" : "Date",
-                "th-days" : "Days Ago",
+                "th-days" : "Days ago",
                 "today" : "Today"
             },
             "set" : "Set",
             "set-name" : "Part of [name] set",
-            "promo" : "Promotional Images"
+            "promo" : "Promotional Images",
+            "in-shop-today" : "In the shop today",
+            "ingame-title" : "In the game",
+            "obtain" : "How to get it:"
         },
         "account" : {
             "home" : {
-                "title" : "Your Account Data",
+                "title" : "Your fnbr.co account",
                 "error" : "Something went wrong loading your account data, please try again later.",
                 "info" : {
                     "title" : "Information",
@@ -296,7 +432,7 @@
                     "none" : "You don't have any ratings."
                 },
                 "destroy" : {
-                    "title" : "Destroy Account",
+                    "title" : "Delete Account",
                     "line1" : "If you no longer want your account, you can delete it and all its data [here](/account/destroy)"
                 }
             },
@@ -342,6 +478,31 @@
                 "line1" : "Something went wrong while processing your request, please try again later!",
                 "line2" : "You can try to login again [here](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "left",
+            "playing" : "playing now",
+            "shop-resets" : "Shop resets in",
+            "update" : "Update"
+        },
+        "search" : {
+            "placeholder" : "Search for an item...",
+            "searching" : "Searching"
+        },
+        "sets" : {
+            "title" : "Item Sets",
+            "line1" : "Every item set in Fortnite Battle Royale.",
+            "item-set" : "Item Set"
+        },
+        "footer" : {
+            "about" : "The Fortnite item shop, every cosmetic in the game, and live numbers from Fortnite itself, updated through the day.",
+            "about-link" : "About",
+            "all-cosmetics" : "All cosmetics",
+            "game" : "Game",
+            "legal" : "Not affiliated with Epic Games. Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc.",
+            "privacy" : "Privacy",
+            "shop-today" : "Today's shop",
+            "unreleased" : "Unreleased"
         }
     }
 }
