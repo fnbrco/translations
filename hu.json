@@ -35,25 +35,66 @@
                 "pet": "Háziállat",
                 "music": "Zene",
                 "wrap": "Csomagolópapír",
+                "lego-kit": "LEGO készlet",
+                "shoes": "Cipő",
+                "sidekick": "Cimbora",
+                "aura": "Aura",
+                "guitar": "Gitár",
+                "bass": "Basszusgitár",
+                "drums": "Dob",
+                "microphone": "Mikrofon",
+                "keytar": "Keytar",
+                "jam-tracks": "Jam Tracks",
+                "car-body": "Karosszéria",
+                "car-decal": "Autómatrica",
+                "car-wheels": "Autókerék",
+                "car-trail": "Autó nyomcsík",
+                "car-boost": "Autó turbó",
+                "banner": "Zászló",
                 "bundle": "Csomag",
                 "misc": "Vegyes"
             },
             "rarity": {
+                "frozen": "Fagyott",
+                "lava": "Láva",
                 "legendary": "Legendás",
+                "lamborghini": "Lamborghini",
+                "mclaren": "McLaren",
+                "dark": "Sötét",
+                "marvel": "Marvel",
+                "dc": "DC",
+                "star_wars": "Star Wars",
+                "gaming_legends": "Gaming Legends",
+                "icon_series": "Icon Series",
+                "slurp": "Slurp",
+                "shadow": "Árnyék",
                 "epic": "Epik",
                 "rare": "Ritka",
                 "uncommon": "Rendkívüli",
                 "common": "Közönséges"
             },
             "translationNotAvailable": "Sajnos nincsen elérhető fordítás erre az oldalra.",
-            "translationIncomplete": "Ezen az oldalon nem az összes szöveg lesz lefordítva."
+            "translationIncomplete": "Ezen az oldalon nem az összes szöveg lesz lefordítva.",
+            "item-noun": {
+                "singular": "tárgy",
+                "plural": "tárgy"
+            },
+            "result-noun": {
+                "format": "[number] [noun]",
+                "singular": "találat",
+                "plural": "találat"
+            }
         },
         "nav": {
             "home": "főoldal",
             "shop": "bolt",
+            "shop-current": "jelenlegi bolt",
             "cosmetics": {
                 "dropdown": "kinézetek",
                 "upcoming": "közelgő",
+                "sets": "tárgyszettek",
+                "trending": "felkapott",
+                "predictions": "előrejelzések",
                 "list": "lista",
                 "png": "png",
                 "gallery": "galléria",
@@ -61,16 +102,21 @@
                 "reminders": "emlékeztetők",
                 "history": "bolt történelem"
             },
+            "guideDropdown": "útmutató",
             "news": "hírek",
             "modes": "módok",
             "randomiser": "véletlenszerűsítő",
             "about": {
                 "dropdown": "about",
+                "translate": "fordítás",
                 "about": "fnbr.co-ról",
                 "privacy": "adatvédelmi irányelvek",
                 "donate": "Adományozz",
                 "discord": "Discord",
-                "twitter": "Twitter"
+                "twitter": "Twitter",
+                "app": "mobilalkalmazás",
+                "more": "továbbiak",
+                "advertise": "hirdetés"
             },
             "api": "api",
             "account": {
@@ -87,13 +133,183 @@
                 "cta": "Kattints ide hogy átválts [language] nyelvre",
                 "switching": "[language] nyelv letöltése...",
                 "finished": "A nyelved megváltozott!"
+            },
+            "desc": {
+                "about": "kik állnak az fnbr.co mögött",
+                "api": "fejlessz az adatainkkal",
+                "app": "fnbr a telefonodon",
+                "battlepass": "minden oldal és jutalom",
+                "changes": "egyensúlyi változások időrendben",
+                "compare": "statisztikák egymás mellett",
+                "countdown": "a szezonból hátralévő idő",
+                "creative": "a legtöbbet játszott szigetek",
+                "creators": "kik készítik a legnagyobb pályákat",
+                "discover": "amit a játék éppen kiemel",
+                "history": "minden korábbi bolt dátum szerint",
+                "infinite": "zsákmány inváziós szint szerint",
+                "items": "fogyóeszközök és segédeszközök",
+                "list": "minden kinézet, szűrőkkel",
+                "lootpool": "ami most eshet",
+                "players": "online játékosok, élőben",
+                "predictions": "ami legközelebb visszatérhet",
+                "privacy": "hogyan kezeljük az adataidat",
+                "quests": "heti, esemény- és történetküldetések",
+                "random": "véletlenszerű felszerelés",
+                "reminders": "értesülj a visszatérő tárgyakról",
+                "rotation": "a mai bolt",
+                "sets": "kinézetek szettek szerint",
+                "sprites": "minden sprite és amit tud",
+                "translate": "segíts lefordítani az oldalt",
+                "trending": "most a legnézettebbek",
+                "upcoming": "a fájlokban van, még nem jelent meg",
+                "updates": "mi változott az egyes frissítésekkel",
+                "weapons": "minden fegyver statisztikái",
+                "xp": "tervezd meg a szintjeidet"
+            },
+            "game": {
+                "battlepass": "battle pass",
+                "changes": "erősítések és gyengítések",
+                "compare": "fegyverek összehasonlítása",
+                "countdown": "szezon visszaszámláló",
+                "creative": "kreatív pályák",
+                "creators": "készítők",
+                "discover": "felfedezés fül",
+                "infinite": "végtelen futamok",
+                "items": "gyógyítás és kütyük",
+                "lootpool": "zsákmánylista",
+                "map": "interaktív térkép",
+                "players": "játékosszám",
+                "quests": "küldetések",
+                "sprites": "sprite-ok",
+                "updates": "frissítések és patch notes",
+                "weapons": "minden fegyver",
+                "xp": "xp-kalkulátor",
+                "group": {
+                    "creative": "kreatív",
+                    "map": "térkép",
+                    "season": "szezon",
+                    "weapons": "fegyverek"
+                }
             }
         },
         "home": {
+            "title-welcome": "Üdvözlünk",
+            "line1-welcome": "Az fnbr.co a Fortnite: Battle Royale nem hivatalos kinézetgyűjteménye.",
+            "line2-welcome": "Nézd meg a [jelenlegi boltot](/shop), az [összes elérhető kinézet](/cosmetics) listáját és még sok mást.",
+            "title-countdown": "A bolt frissül:",
+            "link-countdown": "Bolt megtekintése &rarr;",
             "title-upcoming": "Közelgő tételek",
+            "line1-upcoming": "A játékfájlok legújabb felfedezései, egy következő frissítésben várhatók.",
+            "line2-upcoming": "Nem biztos, hogy már megjelentek, de egy későbbi frissítésben érkezniük kell.",
+            "error-upcoming": "A kiadatlan tárgyak most nem tölthetők be. Próbáld újra néhány pillanat múlva.",
+            "button-upcoming": "Minden kiadatlan tárgy megtekintése &rarr;",
+            "title-trending": "Felkapott",
+            "line1-trending": "Azok a tárgyak, amelyekre mostanában a legtöbb emlékeztetőt állították be az alkalmazásunkban.",
+            "error-trending": "A felkapott tárgyak most nem tölthetők be. Próbáld újra néhány pillanat múlva.",
+            "button-trending": "További felkapott tárgyak &rarr;",
             "title-all": "Összes tételek",
+            "line1-all": "Van egy listánk a Fortnite: Battle Royale összes tárgyáról. Egy külön oldalon kereshetsz és szűrhetsz köztük, [itt](/list).",
+            "button-all": "Minden kinézet &rarr;",
+            "title-news": "Legfrissebb hírek",
+            "title-ingame": "Játékon belüli hírek",
+            "shop-title": "Fortnite bolt",
+            "next-shop": "Következő bolt:",
+            "hours": "óra",
+            "mins": "perc",
+            "secs": "mp",
+            "reset-note": "Minden nap 00:00-kor (UTC) frissül.",
+            "see-all": "Mind a(z)",
+            "see-all-items": "tárgy",
+            "yesterday": "Tegnapi bolt",
+            "longest-link": "Rég nem látottak",
+            "chip-items": "tárgy",
+            "chip-new": "új",
+            "chip-returning": "visszatérő",
+            "error-shop": "A mai bolt még nem elérhető. [Nézd meg a bolt oldalát](/shop).",
+            "search-title": "Találj meg bármilyen kinézetet",
+            "search-text": "A játék összes ruházata, emote-ja és csomagolópapírja, teljes bolti előzményekkel és megjelenési dátummal.",
+            "search-label": "Kinézetek keresése",
+            "search-button": "Keresés",
+            "title-live": "Élőben a Fortnite-ban",
+            "updated": "frissítve",
+            "card-players": "Online játékosok",
+            "vs-yesterday": "a tegnapi, ugyanekkori adathoz képest",
+            "card-in-match": "meccsben",
+            "peak-48h": "48 órás csúcs",
+            "creator-share": "készítők szigetein",
+            "busiest-island": "Legforgalmasabb sziget:",
+            "48h-ago": "48 órája",
+            "now": "most",
+            "today": "ma",
+            "empty-upcoming": "Jelenleg nincs kiadatlan tárgy.",
+            "link-upcoming": "Minden kiadatlan &rarr;",
+            "link-trending": "Több felkapott &rarr;",
+            "title-creative": "Most a legforgalmasabb szigetek",
+            "link-creative": "Minden pálya &rarr;",
+            "title-explore": "Fedezd fel a játékot",
+            "explore-creative": "A legtöbbet játszott szigetek élő játékosszámmal",
+            "explore-loot": "Mi esik az egyes játékmódokban, és honnan",
+            "explore-map": "Ládák, automaták, NPC-k és főellenségek",
+            "explore-pass": "A szezon jutalmai oldalról oldalra",
+            "explore-quests": "Heti, esemény- és történetküldetések és az értük járó XP",
+            "explore-updates": "Mit változtatott az egyes patch és hotfix",
+            "explore-weapons": "Minden fegyver sebzése, tűzgyorsasága és tára",
+            "explore-xp": "A hátralévő szintek és a naponta szükséges XP",
+            "link-news": "Továbbiak a fortnitenews.com oldalon",
+            "app-title": "Ne maradj le egy tárgyról se",
+            "app-text": "Válaszd ki a kívánt kinézeteket, és az fnbr alkalmazás azonnal szól, amint visszakerülnek a boltba. Emellett a napi bolt és a visszaszámlálók is ott vannak a telefonodon.",
+            "app-ios": "Letöltés iPhone-ra",
+            "title-locker": "Az öltözőszekrényből",
+            "shuffle": "Keverés",
+            "cta-title": "Vársz egy tárgyra?",
+            "cta-text": "Állíts be emlékeztetőt, és szólunk azon a napon, amikor visszakerül a boltba.",
+            "cta-link": "Emlékeztetők beállítása &rarr;",
             "error": "Nem sikerült letölteni az elemeket, kérjük probálja újra néhány perc múlva.",
             "error-too-long": "Ez a vártnál több időt vesz igénybe."
+        },
+        "filter": {
+            "title": "Kinézetek",
+            "line1": "Alább a Fortnite: Battle Royale összes jelenleg (vagy hamarosan) elérhető tárgyának listája látható. A szűrőkkel és a rendezéssel pontosíthatod a keresést.",
+            "loading": "Tárgyak betöltése",
+            "searching": "Keresés folyamatban",
+            "controls": {
+                "heading": "Szűrő:",
+                "placeholder": "Tárgy keresése...",
+                "type": "Tárgy típusa",
+                "rarity": "Ritkaság",
+                "season": "Szezon",
+                "apply": "Alkalmaz &rarr;",
+                "sort": {
+                    "heading": "Rendezés",
+                    "release": "Megjelenés dátuma",
+                    "occurrences": "Előfordulások",
+                    "seen": "Legutóbb látva",
+                    "trending": "Felkapott",
+                    "asc-word": "Betűrendben",
+                    "desc-word": "Fordítva",
+                    "asc-number": "Legmagasabb",
+                    "desc-number": "Legalacsonyabb",
+                    "asc-date": "Legújabb",
+                    "desc-date": "Legrégebbi",
+                    "asc-seen": "Legutóbbi",
+                    "desc-seen": "Leghosszabb várakozás"
+                }
+            },
+            "results": {
+                "type": "típus",
+                "rarity": "ritkaság",
+                "season": "szezon",
+                "all": "Az összes Fortnite [noun] megjelenítése ([number])",
+                "query": "[result] a következőre: [query]",
+                "filter-start": "Megjelenítve: [result]",
+                "filter-end": "szűrés: [filters]",
+                "no-results": "Nincs a szűrőknek megfelelő találat.",
+                "error-down-title": "A kinézetböngésző most nem elérhető",
+                "error-down-text": "Nem sikerült csatlakozni a keresőszerverekhez",
+                "error-misc-title": "A keresést nem sikerült befejezni",
+                "error-timeout": "A kérés túllépte az időkorlátot",
+                "error-ratelimit": "Túl sok kérés, próbáld újra néhány pillanat múlva"
+            }
         },
         "shop": {
             "title": "Jelenlegi",
@@ -111,11 +327,33 @@
             },
             "yesterday": {
                 "title": "A tegnapi bolt"
+            },
+            "vote": {
+                "title": "Mit gondolsz erről a boltról?",
+                "line1": "Ez naponta, 00:00-kor (UTC) nullázódik.",
+                "line2": "Szavazás előtt olvasd el az [adatvédelmi irányelveinket](/privacy)",
+                "choice": {
+                    "up": "Imádom!",
+                    "neutral": "Elmegy.",
+                    "down": "Utálom."
+                },
+                "response": {
+                    "success": "Szavazat rögzítve",
+                    "timeout": "A kérés túl sokáig tartott és megszakadt",
+                    "internal": "Belső hiba",
+                    "failover": "A(z) [server] szerverhez küldött kérés sikertelen, újrapróbálás az alapértelmezettel...",
+                    "ratelimit": "Túl sok kérés, próbáld újra néhány pillanat múlva",
+                    "unavailable": "A szavazás nem elérhető, amíg a bolt a következő percben meg nem változik",
+                    "conflict": "Nem lehet szavazni, próbáld újra később.",
+                    "bad-choice": "Ismeretlen szavazat",
+                    "no-data": "Nincs elérhető adat - próbáld újra néhány pillanat múlva"
+                }
             }
         },
         "upcoming": {
             "title": "Közelgő kinézetek",
-            "line1": "Mindegyik kiadatlan tárgy Fortnite Battle Royale-ban."
+            "line1": "Mindegyik kiadatlan tárgy Fortnite Battle Royale-ban.",
+            "recent": "Legutóbb hozzáadva <small class=\"text-muted\">Az elmúlt 7 napban hozzáadva</small>"
         },
         "list": {
             "title": "Kinézet lista",
@@ -143,7 +381,9 @@
         },
         "news": {
             "title": "Hírek",
-            "line1": "A jelenlegi játék-beli hírek Epic Games-től. Minden 2 percenként frissül."
+            "line1": "A jelenlegi játék-beli hírek Epic Games-től. Minden 2 percenként frissül.",
+            "error": "Nem sikerült lekérni a híreket a Fortnite-ból, hamarosan újra megpróbáljuk.",
+            "more-ingame-button": "Régebbi hírek betöltése"
         },
         "randomiser": {
             "title": "Véletlenszerűsítő",
@@ -175,9 +415,11 @@
                 "release-date": "Kiadási dátum:",
                 "last-never": "Legutóbb látva: soha",
                 "last-date": "Legutóbb látva:",
-                "occurrences": "Előfordulások:"
+                "occurrences": "Előfordulások:",
+                "introduced": "Bevezetve:"
             },
             "reminder-count": "Felhasználók [emlékeszetőkkel](/reminders):",
+            "app-reminder-count": "Felhasználók emlékeztetőkkel [az alkalmazásunkban](/app):",
             "add-reminder": "Emlékeztető hozzáadása",
             "remove-reminder": "Emlékeztető eltávolítása",
             "has-reminders": "Vannak emlékeztetőid erre a tételre.",
@@ -187,16 +429,22 @@
             "images-png": "PNG",
             "images-gallery": "Galléria",
             "images-featured": "Kiemelt",
+            "images-video": "Játékbeli nézet",
             "interest-title": "Érdeklődés az idők során",
             "interest-line1": "Ez képviseli az érdeklődést erre a tételre az idők során, 100% a legnépszerűbb idő.",
             "interest-line2": "A mai adat hiányos lehet",
             "occurrences-table": {
                 "title": "Bolt eléfordulások",
                 "th-date": "Dátum",
-                "th-days": "Napok óta"
+                "th-days": "Napok óta",
+                "today": "Ma"
             },
             "set": "Készlet",
             "set-name": "A [name] része",
+            "promo": "Promóciós képek",
+            "in-shop-today": "Ma a boltban",
+            "ingame-title": "A játékban",
+            "obtain": "Így szerezheted meg:",
             "popular-title": "Népszerű tételek ma"
         },
         "account": {
@@ -230,7 +478,7 @@
                 "discord-button": "Jelentkezz be Discord-al",
                 "legacy-text": "Alternatív megoldásként, ha van egy örökölt fiókja 2018-tól, az migrációt fog igényelni:",
                 "twitter-button": "Jelentkezz be Twitter-el",
-                "privacy-text": "Bejelentkezéssel egyetértesz azzal hogy a fiókjához kapcsolódó adatokat tárolhatjuk, ahogy a mi [Adatvédelmi irányelvekeinkben](/Privacy)-ben meg vannak írva."
+                "privacy-text": "Bejelentkezéssel egyetértesz azzal hogy a fiókjához kapcsolódó adatokat tárolhatjuk, ahogy a mi [Adatvédelmi irányelvekeinkben](/privacy)-ben meg vannak írva."
             },
             "username": {
                 "title": "Üdvözöljük fnbr.co-ban",
@@ -267,6 +515,31 @@
                 "line1": "Valami rosszul ment a kérés feldolgozása során, kérjük probálja meg később!",
                 "line2": "Megpróbálhat bejelentkezni [itt](/oauth)."
             }
+        },
+        "strip": {
+            "left": "van hátra",
+            "playing": "játszik most",
+            "shop-resets": "A bolt frissül:",
+            "update": "Frissítés"
+        },
+        "search": {
+            "placeholder": "Tárgy keresése...",
+            "searching": "Keresés folyamatban"
+        },
+        "sets": {
+            "title": "Tárgyszettek",
+            "line1": "A Fortnite Battle Royale összes tárgyszettje.",
+            "item-set": "Tárgyszett"
+        },
+        "footer": {
+            "about": "A Fortnite bolt, a játék összes kinézete és élő számok magából a Fortnite-ból, egész nap frissítve.",
+            "about-link": "Rólunk",
+            "all-cosmetics": "Minden kinézet",
+            "game": "Játék",
+            "legal": "Nem áll kapcsolatban az Epic Games céggel. A felhasznált anyagok egy része az Epic Games, Inc. védjegye és/vagy szerzői jogi védelem alatt álló műve.",
+            "privacy": "Adatvédelem",
+            "shop-today": "Mai bolt",
+            "unreleased": "Kiadatlan"
         }
     }
 }

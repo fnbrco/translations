@@ -35,25 +35,66 @@
                 "pet" : "Kjæledyr",
                 "music" : "Musikk",
                 "wrap" : "Innpakkningspapir",
+                "lego-kit" : "LEGO-sett",
+                "shoes" : "Sko",
+                "sidekick" : "Sidekick",
+                "aura" : "Aura",
+                "guitar" : "Gitar",
+                "bass" : "Bass",
+                "drums" : "Trommer",
+                "microphone" : "Mikrofon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Karosseri",
+                "car-decal" : "Bildekal",
+                "car-wheels" : "Bilhjul",
+                "car-trail" : "Bilspor",
+                "car-boost" : "Bilboost",
+                "banner" : "Banner",
                 "bundle" : "Pakke",
                 "misc" : "Diverse"
             },
             "rarity" : {
+                "frozen" : "Frost",
+                "lava" : "Lava",
                 "legendary" : "Legendarisk",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Mørk",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Skygge",
                 "epic" : "Episk",
                 "rare" : "Skjelden",
                 "uncommon" : "Uvanlig",
                 "common" : "Vanlig"
             },
             "translationNotAvailable" : "Desverre så er det ingen oversettelse tilgjengelig for denne siden.",
-            "translationIncomplete" : "Denne siden er ikke helt oversatt."
+            "translationIncomplete" : "Denne siden er ikke helt oversatt.",
+            "item-noun" : {
+                "singular" : "ting",
+                "plural" : "ting"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "resultat",
+                "plural" : "resultater"
+            }
         },
         "nav" : {
             "home" : "hjem",
             "shop" : "butikk",
+            "shop-current" : "nåværende butikk",
             "cosmetics" : {
                 "dropdown" : "kosmetikker",
                 "upcoming" : "kommende",
+                "sets" : "sett",
+                "trending" : "populært",
+                "predictions" : "spådommer",
                 "list" : "liste",
                 "png" : "png",
                 "gallery" : "galleri",
@@ -61,6 +102,7 @@
                 "reminders" : "påminnere",
                 "history" : "butikk historie"
             },
+            "guideDropdown" : "guide",
             "news" : "nyheter",
             "modes" : "moduser",
             "randomiser" : "tilfeldiser",
@@ -71,7 +113,10 @@
                 "privacy" : "personvern",
                 "donate" : "Doner",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobilapp",
+                "more" : "mer",
+                "advertise" : "annonsering"
             },
             "api" : "api",
             "account" : {
@@ -82,14 +127,189 @@
             "languagePicker" : {
                 "trigger" : "språk",
                 "title" : "Velg Språk",
-                "currentLanguage" : "Du har nå [language] valgt som språk."
+                "currentLanguage" : "Du har nå [language] valgt som språk.",
+                "error" : "Feil under nedlasting av språkfilen",
+                "authors" : "Oversatt av:",
+                "cta" : "Klikk for å bytte til [language]",
+                "switching" : "Laster ned [language]...",
+                "finished" : "Språket ditt er endret!"
+            },
+            "desc" : {
+                "about" : "hvem som driver fnbr.co",
+                "api" : "bygg med dataene våre",
+                "app" : "fnbr på telefonen din",
+                "battlepass" : "hver side og belønning",
+                "changes" : "balanseendringer over tid",
+                "compare" : "statistikk side om side",
+                "countdown" : "tid igjen av sesongen",
+                "creative" : "de mest spilte øyene",
+                "creators" : "hvem som lager de største kartene",
+                "discover" : "det spillet fremhever",
+                "history" : "alle tidligere butikker etter dato",
+                "infinite" : "loot etter invasjonsnivå",
+                "items" : "forbruksvarer og verktøy",
+                "list" : "alle kosmetikker med filtre",
+                "lootpool" : "hva som kan droppe akkurat nå",
+                "players" : "spillere på nett, live",
+                "predictions" : "hva som kan komme tilbake",
+                "privacy" : "slik behandler vi dataene dine",
+                "quests" : "ukentlige, event- og historieoppdrag",
+                "random" : "sett sammen en tilfeldig utrustning",
+                "reminders" : "få beskjed når ting kommer tilbake",
+                "rotation" : "dagens butikk",
+                "sets" : "kosmetikker gruppert etter sett",
+                "sprites" : "hver sprite og hva den gjør",
+                "translate" : "hjelp til med å oversette siden",
+                "trending" : "mest sett akkurat nå",
+                "upcoming" : "i filene, ikke ute ennå",
+                "updates" : "hva hver oppdatering endret",
+                "weapons" : "statistikk for hvert våpen",
+                "xp" : "planlegg nivåene dine"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "buffs &amp; nerfs",
+                "compare" : "sammenlign våpen",
+                "countdown" : "sesongnedtelling",
+                "creative" : "creative-kart",
+                "creators" : "skapere",
+                "discover" : "discover-fanen",
+                "infinite" : "infinite runs",
+                "items" : "helbredelse &amp; gadgets",
+                "lootpool" : "loot pool",
+                "map" : "interaktivt kart",
+                "players" : "antall spillere",
+                "quests" : "oppdrag",
+                "sprites" : "sprites",
+                "updates" : "oppdateringer &amp; patch notes",
+                "weapons" : "alle våpen",
+                "xp" : "xp-kalkulator",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "kart",
+                    "season" : "sesong",
+                    "weapons" : "våpen"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Velkommen",
+            "line1-welcome" : "fnbr.co er en uoffisiell oversikt over kosmetikker i Fortnite: Battle Royale.",
+            "line2-welcome" : "Se den [nåværende butikken](/shop), en liste over [alle tilgjengelige kosmetikker](/cosmetics) og mer.",
+            "title-countdown" : "Butikken byttes om:",
+            "link-countdown" : "Se butikken &rarr;",
             "title-upcoming" : "Kommende Ting",
+            "line1-upcoming" : "De nyeste funnene i spillfilene, ventet i en kommende oppdatering.",
+            "line2-upcoming" : "De er ikke nødvendigvis ute ennå, men bør komme i en fremtidig oppdatering.",
+            "error-upcoming" : "Kan ikke laste inn upubliserte ting akkurat nå. Prøv igjen om litt.",
+            "button-upcoming" : "Se alle upubliserte ting &rarr;",
+            "title-trending" : "Populært",
+            "line1-trending" : "Tingene som har fått flest påminnelser i appen vår i det siste.",
+            "error-trending" : "Kan ikke laste inn populære ting akkurat nå. Prøv igjen om litt.",
+            "button-trending" : "Se flere populære ting &rarr;",
             "title-all" : "Alle Ting",
+            "line1-all" : "Vi har en liste over alle ting i Fortnite: Battle Royale. Du kan søke og filtrere på en egen side, [her](/list).",
+            "button-all" : "Alle kosmetikker &rarr;",
+            "title-news" : "Siste nytt",
+            "title-ingame" : "Nyheter fra spillet",
+            "shop-title" : "Fortnite Item Shop",
+            "next-shop" : "Neste butikk om",
+            "hours" : "timer",
+            "mins" : "min",
+            "secs" : "sek",
+            "reset-note" : "Byttes hver dag kl. 00:00 UTC.",
+            "see-all" : "Se alle",
+            "see-all-items" : "ting",
+            "yesterday" : "Gårsdagens butikk",
+            "longest-link" : "Lengste ventetider",
+            "chip-items" : "ting",
+            "chip-new" : "nye",
+            "chip-returning" : "kommer tilbake",
+            "error-shop" : "Dagens butikk er ikke tilgjengelig ennå. [Sjekk butikksiden](/shop).",
+            "search-title" : "Finn hvilken som helst kosmetikk",
+            "search-text" : "Alle antrekk, emotes og innpakningspapir i spillet, med full butikkhistorikk og utgivelsesdato.",
+            "search-label" : "Søk etter kosmetikker",
+            "search-button" : "Søk",
+            "title-live" : "Live i Fortnite",
+            "updated" : "oppdatert",
+            "card-players" : "Spillere på nett",
+            "vs-yesterday" : "mot samme tid i går",
+            "card-in-match" : "i en kamp",
+            "peak-48h" : "Høyeste på 48 timer",
+            "creator-share" : "på Creator-øyer",
+            "busiest-island" : "Travleste øy:",
+            "48h-ago" : "for 48 timer siden",
+            "now" : "nå",
+            "today" : "i dag",
+            "empty-upcoming" : "Det er ingenting upublisert akkurat nå.",
+            "link-upcoming" : "Alt upublisert &rarr;",
+            "link-trending" : "Mer populært &rarr;",
+            "title-creative" : "Travleste øyer akkurat nå",
+            "link-creative" : "Alle kart &rarr;",
+            "title-explore" : "Utforsk spillet",
+            "explore-creative" : "De mest spilte øyene, med spillertall live",
+            "explore-loot" : "Hva som dropper i hver modus, og hvor fra",
+            "explore-map" : "Kister, salgsautomater, NPC-er og bosser",
+            "explore-pass" : "Belønningene denne sesongen, side for side",
+            "explore-quests" : "Ukentlige, event- og historieoppdrag og hvor mye XP de gir",
+            "explore-updates" : "Hva hver patch og hotfix endret",
+            "explore-weapons" : "Skade, skuddhastighet og magasin for hvert våpen",
+            "explore-xp" : "Nivåer igjen og hvor mye XP du trenger per dag",
+            "link-news" : "Mer på fortnitenews.com",
+            "app-title" : "Gå aldri glipp av noe",
+            "app-text" : "Velg kosmetikkene du vil ha, så sier fnbr-appen fra med en gang de er tilbake i butikken. I tillegg får du dagens butikk og nedtellinger på telefonen.",
+            "app-ios" : "Last ned til iPhone",
+            "title-locker" : "Fra garderoben",
+            "shuffle" : "Bland",
+            "cta-title" : "Venter du på noe?",
+            "cta-text" : "Lag en påminnelse, så sier vi fra den dagen det er tilbake i butikken.",
+            "cta-link" : "Lag påminnelser &rarr;",
             "error" : "Ikke i stand til å hente tingene, prøv igjen veldig snart.",
             "error-too-long" : "Dette tar lenger tid enn forventet"
+        },
+        "filter" : {
+            "title" : "Kosmetikker",
+            "line1" : "Nedenfor er en liste over alle ting som er tilgjengelige (eller snart blir det) i Fortnite: Battle Royale. Bruk filtrene og sorteringen for å avgrense søket.",
+            "loading" : "Laster inn ting",
+            "searching" : "Søker",
+            "controls" : {
+                "heading" : "Filter:",
+                "placeholder" : "Søk etter en ting...",
+                "type" : "Type",
+                "rarity" : "Sjeldenhet",
+                "season" : "Sesong",
+                "apply" : "Bruk &rarr;",
+                "sort" : {
+                    "heading" : "Sorter etter",
+                    "release" : "Utgivelsesdato",
+                    "occurrences" : "Antall ganger",
+                    "seen" : "Sist sett",
+                    "trending" : "Populært",
+                    "asc-word" : "Alfabetisk",
+                    "desc-word" : "Omvendt",
+                    "asc-number" : "Høyeste",
+                    "desc-number" : "Laveste",
+                    "asc-date" : "Nyeste",
+                    "desc-date" : "Eldste",
+                    "asc-seen" : "Siste",
+                    "desc-seen" : "Lengst ventetid"
+                }
+            },
+            "results" : {
+                "type" : "type",
+                "rarity" : "sjeldenhet",
+                "season" : "sesong",
+                "all" : "Viser alle [number] [noun] i Fortnite",
+                "query" : "Viser [result] som passer til [query]",
+                "filter-start" : "Viser [result]",
+                "filter-end" : "filtrert etter [filters]",
+                "no-results" : "Ingen resultater passet til filtrene.",
+                "error-down-title" : "Kosmetikkoversikten er ikke tilgjengelig akkurat nå",
+                "error-down-text" : "Kan ikke koble til søkeserverne",
+                "error-misc-title" : "Kunne ikke fullføre søket",
+                "error-timeout" : "Forespørselen tok for lang tid",
+                "error-ratelimit" : "For mange forespørsler, prøv igjen om litt"
+            }
         },
         "shop" : {
             "title" : "Nåværende Rotasjon",
@@ -104,11 +324,36 @@
                 "wordyFormat" : "[number] [noun]",
                 "hour-singular" : "time",
                 "hours-plural" : "timer"
+            },
+            "yesterday" : {
+                "title" : "Gårsdagens butikk"
+            },
+            "vote" : {
+                "title" : "Hva synes du om denne butikken?",
+                "line1" : "Dette nullstilles hver dag kl. 00:00 UTC.",
+                "line2" : "Les [personvernerklæringen](/privacy) vår før du stemmer",
+                "choice" : {
+                    "up" : "Elsker den!",
+                    "neutral" : "Helt grei.",
+                    "down" : "Hater den."
+                },
+                "response" : {
+                    "success" : "Stemmen er registrert",
+                    "timeout" : "Forespørselen tok for lang tid og ble avbrutt",
+                    "internal" : "Intern feil",
+                    "failover" : "Forespørselen til [server] mislyktes, prøver standardserveren...",
+                    "ratelimit" : "For mange forespørsler, prøv igjen om litt",
+                    "unavailable" : "Du kan ikke stemme før butikken byttes i løpet av det neste minuttet",
+                    "conflict" : "Kan ikke stemme, prøv igjen senere.",
+                    "bad-choice" : "Stemmen ble ikke gjenkjent",
+                    "no-data" : "Ingen data tilgjengelig - prøv igjen om litt"
+                }
             }
         },
         "upcoming" : {
             "title" : "Kommende Ting",
-            "line1" : "Alle ting som ikke er publisert ennå i Fortnite Battle Royale."
+            "line1" : "Alle ting som ikke er publisert ennå i Fortnite Battle Royale.",
+            "recent" : "Siste tillegg <small class=\"text-muted\">Lagt til de siste 7 dagene</small>"
         },
         "list" : {
             "title" : "Kosmetikker Liste",
@@ -146,7 +391,69 @@
             "chooseText" : "Trykk for å velge",
             "randomise-all" : "Tilfeldigser alt"
         },
+        "item" : {
+            "unreleased" : "Upublisert",
+            "description" : "Beskrivelse",
+        "history" : {
+                "title" : "Butikkhistorikk",
+                "release-never" : "Denne tingen har ikke vært i butikken.",
+                "release-date" : "Først sett",
+                "last-never" : "Sist sett: Aldri",
+                "last-date" : "Sist sett:",
+                "occurrences" : "Antall ganger",
+                "introduced" : "Introdusert i:"
+            },
+            "reminder-count" : "Brukere med [påminnelser](/reminders) på Discord:",
+            "app-reminder-count" : "Brukere med påminnelser i [appen vår](/app):",
+            "add-reminder" : "Legg til påminnelse",
+            "remove-reminder" : "Fjern påminnelse",
+            "has-reminders" : "Du har en påminnelse for denne tingen.",
+            "no-reminders" : "Påminnelser er ikke tilgjengelige for denne tingen.",
+            "images" : "Bilder",
+            "images-icon" : "Ikon",
+            "images-png" : "PNG",
+            "images-gallery" : "Galleri",
+            "images-featured" : "Fremhevet",
+            "images-video" : "Visning i spillet",
+            "occurrences-table" : {
+                "title" : "Butikkhistorikk",
+                "th-date" : "Dato",
+                "th-days" : "Dager siden",
+                "today" : "I dag"
+            },
+            "set" : "Sett",
+            "set-name" : "Del av settet [name]",
+            "promo" : "Reklamebilder",
+            "in-shop-today" : "I butikken i dag",
+            "ingame-title" : "I spillet",
+            "obtain" : "Slik får du det:"
+        },
         "account" : {
+        "home" : {
+                "title" : "fnbr.co-kontoen din",
+                "error" : "Noe gikk galt da kontodataene dine skulle lastes inn, prøv igjen senere.",
+                "info" : {
+                    "title" : "Informasjon",
+                    "line1" : "Du er logget inn med [provider] som [username]",
+                    "line2-api-yes" : "Du har [API-tilgang](/api/docs)",
+                    "line2-api-no" : "Du har ikke API-tilgang."
+                },
+                "migration" : {
+                    "title" : "Gamle kontoer",
+                    "waiting-line1" : "Vi har gått over til å bruke Discord for innlogging.",
+                    "waiting-line2" : "Hvis du har en konto fra 2018, må du logge inn med den for å slå den sammen med denne",
+                    "twitter-line1" : "Vi har gått over til å bruke Discord for innlogging. Du bruker nå en gammel konto som har begrenset funksjonalitet og kan bli avviklet i fremtiden.",
+                    "twitter-line2" : "Klikk på knappen nedenfor for å flytte til en Discord-konto"
+                },
+                "ratings" : {
+                    "title" : "Vurderinger",
+                    "none" : "Du har ingen vurderinger."
+                },
+                "destroy" : {
+                    "title" : "Slett konto",
+                    "line1" : "Hvis du ikke lenger vil ha kontoen din, kan du slette den og alle dataene [her](/account/destroy)"
+                }
+            },
             "oauth" : {
                 "title" : "Log inn på fnbr.co",
                 "discord-button" : "Log inn med Discord",
@@ -189,6 +496,31 @@
                 "line1" : "Noe gikk galt imens din forespørsel ble behandlet, vennligst prøv igjen senere!",
                 "line2" : "Du kan prøve å logge inn igjen [her](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "igjen",
+            "playing" : "spiller nå",
+            "shop-resets" : "Butikken byttes om",
+            "update" : "Oppdatering"
+        },
+        "search" : {
+            "placeholder" : "Søk etter en ting...",
+            "searching" : "Søker"
+        },
+        "sets" : {
+            "title" : "Sett",
+            "line1" : "Alle sett i Fortnite Battle Royale.",
+            "item-set" : "Sett"
+        },
+        "footer" : {
+            "about" : "Fortnites item shop, alle kosmetikker i spillet og live tall fra Fortnite selv, oppdatert gjennom hele dagen.",
+            "about-link" : "Om oss",
+            "all-cosmetics" : "Alle kosmetikker",
+            "game" : "Spill",
+            "legal" : "Ikke tilknyttet Epic Games. Deler av materialet som brukes er varemerker og/eller opphavsrettsbeskyttede verk som tilhører Epic Games, Inc.",
+            "privacy" : "Personvern",
+            "shop-today" : "Dagens butikk",
+            "unreleased" : "Upublisert"
         }
     }
 }

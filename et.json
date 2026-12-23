@@ -35,6 +35,21 @@
                 "pet" : "Lemmikloom",
                 "music" : "Muusika",
                 "wrap" : "Ümbris",
+                "lego-kit" : "LEGO komplekt",
+                "shoes" : "Jalanõud",
+                "sidekick" : "Kaaslane",
+                "aura" : "Aura",
+                "guitar" : "Kitarr",
+                "bass" : "Bass",
+                "drums" : "Trummid",
+                "microphone" : "Mikrofon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Auto kere",
+                "car-decal" : "Auto kleebis",
+                "car-wheels" : "Auto rattad",
+                "car-trail" : "Auto jälg",
+                "car-boost" : "Auto kiirendus",
                 "banner" : "Bänner",
                 "bundle" : "Pakk",
                 "misc" : "Muu"
@@ -43,6 +58,8 @@
                 "frozen" : "Külmunud",
                 "lava" : "Laava",
                 "legendary" : "Legendaarne",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Tume",
                 "marvel" : "Marvel",
                 "dc" : "DC",
@@ -71,13 +88,16 @@
         "nav" : {
             "home" : "kodu",
             "shop" : "pood",
+            "shop-current" : "praegune pood",
             "cosmetics" : {
                 "dropdown" : "kosmeetilised esemed",
                 "list" : "list &amp; otsi",
                 "reminders" : "meeldetuletused",
                 "history" : "poe ajalugu",
                 "upcoming" : "tulemas",
-                "sets" : "esemete komplekt"
+                "sets" : "esemete komplekt",
+                "trending" : "populaarsed",
+                "predictions" : "ennustused"
             },
             "guideDropdown" : "juhend",
             "news" : "mängusisesed uudised",
@@ -89,7 +109,10 @@
                 "privacy" : "Privaatsuspoliitika",
                 "donate" : "Annetama",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobiilirakendus",
+                "more" : "rohkem",
+                "advertise" : "reklaam"
             },
             "api" : "api",
             "account" : {
@@ -104,8 +127,65 @@
                 "error" : "Tekkis viga keele faili tõmbamisel",
                 "authors" : "Tõlkis:",
                 "cta" : "Vajutage, et vahetuda keelele [language]",
-                "switching" : "[Language] keele allalaadimine...",
+                "switching" : "[language] keele allalaadimine...",
                 "finished" : "Teie keelt on muudetud!"
+            },
+            "desc" : {
+                "about" : "kes fnbr.co-d haldavad",
+                "api" : "loo midagi meie andmetega",
+                "app" : "fnbr sinu telefonis",
+                "battlepass" : "iga leht ja auhind",
+                "changes" : "tasakaalumuudatused aja jooksul",
+                "compare" : "näitajad kõrvuti",
+                "countdown" : "hooaja lõpuni jäänud aeg",
+                "creative" : "enim mängitud saared",
+                "creators" : "kes teevad suurimad kaardid",
+                "discover" : "mida mäng praegu esile tõstab",
+                "history" : "kõik varasemad poed kuupäeva järgi",
+                "infinite" : "saak invasiooni taseme järgi",
+                "items" : "kulu- ja abiesemed",
+                "list" : "kõik kosmeetilised esemed koos filtritega",
+                "lootpool" : "mida praegu leida võib",
+                "players" : "mängijaid võrgus, reaalajas",
+                "predictions" : "mis võiks järgmisena naasta",
+                "privacy" : "kuidas me teie andmeid käsitleme",
+                "quests" : "iganädalased, sündmuste ja loo ülesanded",
+                "random" : "juhuslik varustus",
+                "reminders" : "saage teada, millal esemed naasevad",
+                "rotation" : "tänane esemete pood",
+                "sets" : "kosmeetilised esemed komplektide kaupa",
+                "sprites" : "kõik sprite'id ja mida nad teevad",
+                "translate" : "aidake lehte tõlkida",
+                "trending" : "praegu enim vaadatud",
+                "upcoming" : "failides, veel avaldamata",
+                "updates" : "mis iga uuendusega muutus",
+                "weapons" : "iga relva näitajad",
+                "xp" : "planeerige oma tasemeid"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "tugevdused &amp; nõrgendused",
+                "compare" : "võrdle relvi",
+                "countdown" : "hooaja loendur",
+                "creative" : "creative kaardid",
+                "creators" : "loojad",
+                "discover" : "discover vaheleht",
+                "infinite" : "lõputud mängud",
+                "items" : "ravi &amp; abivahendid",
+                "lootpool" : "saagi valik",
+                "map" : "interaktiivne kaart",
+                "players" : "mängijate arv",
+                "quests" : "ülesanded",
+                "sprites" : "sprite'id",
+                "updates" : "uuendused &amp; muudatuste logi",
+                "weapons" : "kõik relvad",
+                "xp" : "XP kalkulaator",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "kaart",
+                "season" : "hooaeg",
+                    "weapons" : "relvad"
+                }
             }
         },
         "home" : {
@@ -127,7 +207,59 @@
             "line1-all" : "Meil on nimekiri kõikidest esemetest mängust Fortnite: Battle Royale. Saate otsida või filtreerida neid antud [lehel](/list).",
             "button-all" : "Kuvage kõik esemeid &rarr;",
             "title-news" : "Hiljutised [fortnitenews.com](https://fortnitenews.com|newtab=true) artiklid",
-            "title-ingame" : "Mängusisene uudistevoog"
+            "title-ingame" : "Mängusisene uudistevoog",
+            "shop-title" : "Fortnite'i esemete pood",
+            "next-shop" : "Järgmise poeni",
+            "hours" : "tundi",
+            "mins" : "min",
+            "secs" : "sek",
+            "reset-note" : "Uueneb iga päev kell 00:00 UTC.",
+            "see-all" : "Vaata kõiki:",
+            "see-all-items" : "eset",
+            "yesterday" : "Eilne pood",
+            "longest-link" : "Pikimad ootamised",
+            "chip-items" : "eset",
+            "chip-new" : "uut",
+            "chip-returning" : "naasnud",
+            "error-shop" : "Tänane pood pole veel saadaval. [Vaadake poe lehte](/shop).",
+            "search-title" : "Leidke mis tahes kosmeetiline ese",
+            "search-text" : "Kõik mängu kostüümid, liigutused ja ümbrised koos täieliku poe ajaloo ja väljalaskekuupäevaga.",
+            "search-label" : "Otsi kosmeetilisi esemeid",
+            "search-button" : "Otsi",
+            "title-live" : "Reaalajas Fortnite'is",
+            "updated" : "uuendatud",
+            "card-players" : "Mängijaid võrgus",
+            "vs-yesterday" : "võrreldes eilse sama ajaga",
+            "card-in-match" : "mängus",
+            "peak-48h" : "48 tunni tipp",
+            "creator-share" : "loojate saartel",
+            "busiest-island" : "Kõige rahvarohkem saar:",
+            "48h-ago" : "48 tundi tagasi",
+            "now" : "praegu",
+            "today" : "täna",
+            "empty-upcoming" : "Praegu pole ühtegi avaldamata eset.",
+            "link-upcoming" : "Kõik avaldamata &rarr;",
+            "link-trending" : "Rohkem populaarseid &rarr;",
+            "title-creative" : "Praegu kõige rahvarohkemad saared",
+            "link-creative" : "Kõik kaardid &rarr;",
+            "title-explore" : "Avastage mängu",
+            "explore-creative" : "Enim mängitud saared koos mängijate arvuga reaalajas",
+            "explore-loot" : "Mida igas režiimis leida võib ja kust",
+            "explore-map" : "Kirstud, müügiautomaadid, NPC-d ja bossid",
+            "explore-pass" : "Selle hooaja auhinnad lehekülgede kaupa",
+            "explore-quests" : "Iganädalased, sündmuste ja loo ülesanded ning nende eest saadav XP",
+            "explore-updates" : "Mida iga uuendus ja kiirparandus muutis",
+            "explore-weapons" : "Iga relva kahju, laskekiirus ja salve suurus",
+            "explore-xp" : "Jäänud tasemed ja päevas vajalik XP",
+            "link-news" : "Rohkem lehel fortnitenews.com",
+            "app-title" : "Ärge jääge ühestki esemest ilma",
+            "app-text" : "Valige soovitud kosmeetilised esemed ja fnbr rakendus annab teada kohe, kui need on poes tagasi. Lisaks igapäevane pood ja loendurid teie telefonis.",
+            "app-ios" : "Laadi alla iPhone'ile",
+            "title-locker" : "Riidekapist",
+            "shuffle" : "Sega",
+            "cta-title" : "Ootate mõnda eset?",
+            "cta-text" : "Lisage meeldetuletus ja anname teada päeval, mil see on poes tagasi.",
+            "cta-link" : "Lisa meeldetuletusi &rarr;"
         },
         "filter" : {
             "title" : "Kosmeetilised esemed",
@@ -214,7 +346,8 @@
         },
         "upcoming" : {
             "title" : "Tulevased kosmeetilised esemed",
-            "line1" : "Kõik avaldamata esemed mängus Fortnite Battle Royale."
+            "line1" : "Kõik avaldamata esemed mängus Fortnite Battle Royale.",
+            "recent" : "Viimati lisatud <small class=\"text-muted\">Lisatud viimase 7 päeva jooksul</small>"
         },
         "history" : {
             "list" : {
@@ -254,6 +387,7 @@
                 "introduced" : "Avaldatud:"
             },
             "reminder-count" : "Kasutajaid [meeldetuletustega](/reminders) Discordil:",
+            "app-reminder-count" : "Kasutajaid meeldetuletustega [meie rakenduses](/app):",
             "add-reminder" : "Lisage Meeldetuletus",
             "remove-reminder" : "Eemaldage Meeldetuletus",
             "has-reminders" : "Teil on meeldetuletus selle asja kohta.",
@@ -263,17 +397,22 @@
             "images-png" : "PNG",
             "images-gallery" : "Galerii",
             "images-featured" : "Esile toodud",
+            "images-video" : "Vaade mängus",
             "interest-title" : "Huvi üle aja",
             "interest-line1" : "See näitab huvi selle asja kohta üle aja, 100% tähendab, et ese on kõige populaarsem üle aja.",
             "interest-line2" : "Andmed tänase kohta võivad olla mittetäielikud",
             "occurrences-table" : {
                 "title" : "Poes esinemisi",
                 "th-date" : "Kuupäev",
-                "th-days" : "Päevi tagasi"
+                "th-days" : "Päevi tagasi",
+                "today" : "Täna"
             },
             "set" : "Komplekt",
             "set-name" : "Osa [name] komplektist",
-            "promo" : "Reklaampildid"
+            "promo" : "Reklaampildid",
+            "in-shop-today" : "Täna poes",
+            "ingame-title" : "Mängus",
+            "obtain" : "Kuidas saada:"
         },
         "account" : {
             "home" : {
@@ -343,6 +482,31 @@
                 "line1" : "Teie taotluse töötlemisel läks midagi valesti, palun proovige mõne hetke pärast uuesti!",
                 "line2" : "Saate proovida sisse logida uuesti [siin](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "jäänud",
+            "playing" : "mängib praegu",
+            "shop-resets" : "Pood uueneb",
+            "update" : "Uuendus"
+        },
+        "search" : {
+            "placeholder" : "Otsi eset...",
+            "searching" : "Otsimine"
+        },
+        "sets" : {
+            "title" : "Esemete komplektid",
+            "line1" : "Kõik esemete komplektid mängus Fortnite Battle Royale.",
+            "item-set" : "Esemete komplekt"
+        },
+        "footer" : {
+            "about" : "Fortnite'i esemete pood, kõik mängu kosmeetilised esemed ja reaalajas arvud otse Fortnite'ist, uuendatud kogu päeva jooksul.",
+            "about-link" : "Meist",
+            "all-cosmetics" : "Kõik kosmeetilised esemed",
+            "game" : "Mäng",
+            "legal" : "Pole seotud ettevõttega Epic Games. Osa kasutatud materjalidest on Epic Games, Inc. kaubamärgid ja/või autoriõigusega kaitstud teosed.",
+            "privacy" : "Privaatsus",
+            "shop-today" : "Tänane pood",
+            "unreleased" : "Avaldamata"
         }
     }
 }

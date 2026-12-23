@@ -35,25 +35,66 @@
                 "pet" : "Animal de companie",
                 "music" : "Muzică",
                 "wrap" : "Înveliș",
+                "lego-kit" : "Set LEGO",
+                "shoes" : "Încălțăminte",
+                "sidekick" : "Companion",
+                "aura" : "Aură",
+                "guitar" : "Chitară",
+                "bass" : "Bas",
+                "drums" : "Tobe",
+                "microphone" : "Microfon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Piese Jam",
+                "car-body" : "Caroserie",
+                "car-decal" : "Autocolant auto",
+                "car-wheels" : "Roți auto",
+                "car-trail" : "Dâră auto",
+                "car-boost" : "Turbo auto",
+                "banner" : "Stindard",
                 "bundle" : "Pachet",
                 "misc" : "Divers"
             },
             "rarity" : {
+                "frozen" : "Înghețat",
+                "lava" : "Lavă",
                 "legendary" : "Legendar",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Întunecat",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Umbră",
                 "epic" : "Epic",
                 "rare" : "Rar",
                 "uncommon" : "Neobișnuit",
                 "common" : "Obișnuit"
             },
             "translationNotAvailable" : "Din păcate, nu există o traducere pentru această pagină.",
-            "translationIncomplete" : "Nu se va traduce tot textul de pe această pagină!"
+            "translationIncomplete" : "Nu se va traduce tot textul de pe această pagină!",
+            "item-noun" : {
+                "singular" : "obiect",
+                "plural" : "obiecte"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "rezultat",
+                "plural" : "rezultate"
+            }
         },
         "nav" : {
             "home" : "acasă",
             "shop" : "magazin",
+            "shop-current" : "magazinul curent",
             "cosmetics" : {
                 "dropdown" : "cosmetice",
                 "upcoming" : "nelansate",
+                "sets" : "seturi de obiecte",
+                "trending" : "în tendințe",
+                "predictions" : "predicții",
                 "list" : "listă",
                 "png" : "png",
                 "gallery" : "galerie",
@@ -61,6 +102,7 @@
                 "reminders" : "remindere",
                 "history" : "istoria magazinului"
             },
+            "guideDropdown" : "ghid",
             "news" : "noutăți",
             "modes" : "moduri",
             "randomiser" : "randomizator",
@@ -71,7 +113,10 @@
                 "privacy" : "politica de confidențialitate",
                 "donate" : "Donează",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "aplicație mobilă",
+                "more" : "mai mult",
+                "advertise" : "publicitate"
             },
             "api" : "api",
             "account" : {
@@ -88,13 +133,183 @@
                 "cta" : "Apasă pentru a schimba în limba [language]",
                 "switching" : "Se descarcă limba [language]...",
                 "finished" : "Limba a fost schimbată!"
+            },
+            "desc" : {
+                "about" : "cine se ocupă de fnbr.co",
+                "api" : "creează cu datele noastre",
+                "app" : "fnbr pe telefonul tău",
+                "battlepass" : "fiecare pagină și recompensă",
+                "changes" : "modificări de echilibru în timp",
+                "compare" : "statistici față în față",
+                "countdown" : "timpul rămas din sezon",
+                "creative" : "cele mai jucate insule",
+                "creators" : "cine face cele mai mari hărți",
+                "discover" : "ce promovează jocul acum",
+                "history" : "toate magazinele trecute, după dată",
+                "infinite" : "pradă după nivelul invaziei",
+                "items" : "consumabile și utilitare",
+                "list" : "toate cosmeticele, cu filtre",
+                "lootpool" : "ce poate pica acum",
+                "players" : "jucători online, în direct",
+                "predictions" : "ce s-ar putea întoarce curând",
+                "privacy" : "cum îți gestionăm datele",
+                "quests" : "misiuni săptămânale, de eveniment și de poveste",
+                "random" : "generează un echipament aleatoriu",
+                "reminders" : "află când revin obiectele",
+                "rotation" : "magazinul de azi",
+                "sets" : "cosmetice grupate după set",
+                "sprites" : "fiecare sprite și ce face",
+                "translate" : "ajută la traducerea site-ului",
+                "trending" : "cele mai văzute acum",
+                "upcoming" : "în fișiere, încă nelansate",
+                "updates" : "ce a schimbat fiecare actualizare",
+                "weapons" : "statistici pentru fiecare armă",
+                "xp" : "planifică-ți nivelurile"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "îmbunătățiri și slăbiri",
+                "compare" : "compară armele",
+                "countdown" : "numărătoare inversă sezon",
+                "creative" : "hărți creative",
+                "creators" : "creatori",
+                "discover" : "secțiunea discover",
+                "infinite" : "runde infinite",
+                "items" : "vindecare și gadgeturi",
+                "lootpool" : "pradă disponibilă",
+                "map" : "hartă interactivă",
+                "players" : "număr de jucători",
+                "quests" : "misiuni",
+                "sprites" : "sprite-uri",
+                "updates" : "actualizări și note de patch",
+                "weapons" : "toate armele",
+                "xp" : "calculator xp",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "hartă",
+                    "season" : "sezon",
+                    "weapons" : "arme"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Bine ai venit",
+            "line1-welcome" : "fnbr.co este un catalog neoficial de cosmetice pentru Fortnite: Battle Royale.",
+            "line2-welcome" : "Vezi [magazinul curent](/shop), o listă cu [toate cosmeticele disponibile](/cosmetics) și multe altele.",
+            "title-countdown" : "Magazinul se schimbă în:",
+            "link-countdown" : "Vezi magazinul &rarr;",
             "title-upcoming" : "Obiectele nelansate",
+            "line1-upcoming" : "Cele mai noi descoperiri din fișierele jocului, așteptate într-o actualizare viitoare.",
+            "line2-upcoming" : "Nu sunt neapărat lansate încă, dar ar trebui să apară într-o actualizare viitoare.",
+            "error-upcoming" : "Obiectele nelansate nu pot fi încărcate acum. Încearcă din nou în câteva momente.",
+            "button-upcoming" : "Vezi toate obiectele nelansate &rarr;",
+            "title-trending" : "În tendințe",
+            "line1-trending" : "Obiectele cu cele mai multe remindere setate recent în aplicația noastră.",
+            "error-trending" : "Obiectele în tendințe nu pot fi încărcate acum. Încearcă din nou în câteva momente.",
+            "button-trending" : "Vezi mai multe obiecte în tendințe &rarr;",
             "title-all" : "Toate obiectele",
+            "line1-all" : "Avem o listă cu toate obiectele din Fortnite: Battle Royale. Le poți căuta sau filtra pe o pagină dedicată, [aici](/list).",
+            "button-all" : "Toate cosmeticele &rarr;",
+            "title-news" : "Ultimele știri",
+            "title-ingame" : "Știri din joc",
+            "shop-title" : "Magazinul Fortnite",
+            "next-shop" : "Următorul magazin în",
+            "hours" : "ore",
+            "mins" : "min",
+            "secs" : "sec",
+            "reset-note" : "Se schimbă în fiecare zi la 00:00 UTC.",
+            "see-all" : "Vezi toate cele",
+            "see-all-items" : "obiecte",
+            "yesterday" : "Magazinul de ieri",
+            "longest-link" : "Absente de mult",
+            "chip-items" : "obiecte",
+            "chip-new" : "noi",
+            "chip-returning" : "revin",
+            "error-shop" : "Magazinul de azi nu este încă disponibil. [Vezi pagina magazinului](/shop).",
+            "search-title" : "Găsește orice cosmetic",
+            "search-text" : "Toate costumele, dansurile și învelișurile din joc, cu istoricul complet din magazin și data lansării.",
+            "search-label" : "Caută cosmetice",
+            "search-button" : "Caută",
+            "title-live" : "În direct din Fortnite",
+            "updated" : "actualizat",
+            "card-players" : "Jucători online",
+            "vs-yesterday" : "față de ieri la această oră",
+            "card-in-match" : "într-un meci",
+            "peak-48h" : "Maximul din 48 de ore",
+            "creator-share" : "pe insulele creatorilor",
+            "busiest-island" : "Cea mai aglomerată insulă:",
+            "48h-ago" : "acum 48 de ore",
+            "now" : "acum",
+            "today" : "azi",
+            "empty-upcoming" : "Momentan nu este nimic nelansat.",
+            "link-upcoming" : "Toate obiectele nelansate &rarr;",
+            "link-trending" : "Mai multe tendințe &rarr;",
+            "title-creative" : "Cele mai aglomerate insule acum",
+            "link-creative" : "Toate hărțile &rarr;",
+            "title-explore" : "Explorează jocul",
+            "explore-creative" : "Cele mai jucate insule, cu numărul de jucători în direct",
+            "explore-loot" : "Ce pică în fiecare mod și de unde",
+            "explore-map" : "Cufere, automate, NPC-uri și boși",
+            "explore-pass" : "Recompensele acestui sezon, pagină cu pagină",
+            "explore-quests" : "Misiuni săptămânale, de eveniment și de poveste și XP-ul pe care îl oferă",
+            "explore-updates" : "Ce a schimbat fiecare patch și hotfix",
+            "explore-weapons" : "Daunele, cadența și încărcătorul fiecărei arme",
+            "explore-xp" : "Nivelurile rămase și XP-ul necesar pe zi",
+            "link-news" : "Mai multe pe fortnitenews.com",
+            "app-title" : "Nu mai rata niciun obiect",
+            "app-text" : "Alege cosmeticele pe care le vrei, iar aplicația fnbr te anunță imediat ce revin în magazin. În plus, magazinul zilei și numărători inverse, pe telefonul tău.",
+            "app-ios" : "Descarcă pe iPhone",
+            "title-locker" : "Din vestiar",
+            "shuffle" : "Amestecă",
+            "cta-title" : "Aștepți un obiect?",
+            "cta-text" : "Setează un reminder și te anunțăm în ziua în care revine în magazin.",
+            "cta-link" : "Setează remindere &rarr;",
             "error" : "Nu s-au putut primi obiectele, te rugăm să încerci din nou în câteva momente.",
             "error-too-long" : "Acțiunea durează mai mult decât ar trebui"
+        },
+        "filter" : {
+            "title" : "Cosmetice",
+            "line1" : "Mai jos găsești o listă cu toate obiectele disponibile (sau în curând disponibile) în Fortnite: Battle Royale. Folosește filtrele și sortarea pentru a restrânge căutarea.",
+            "loading" : "Se încarcă obiectele",
+            "searching" : "Se caută",
+            "controls" : {
+                "heading" : "Filtru:",
+                "placeholder" : "Caută un obiect...",
+                "type" : "Tipul obiectului",
+                "rarity" : "Raritate",
+                "season" : "Sezon",
+                "apply" : "Aplică &rarr;",
+                "sort" : {
+                    "heading" : "Sortează după",
+                    "release" : "Data lansării",
+                    "occurrences" : "Apariții",
+                    "seen" : "Văzut ultima dată",
+                    "trending" : "În tendințe",
+                    "asc-word" : "Alfabetic",
+                    "desc-word" : "Invers",
+                    "asc-number" : "Cel mai mare",
+                    "desc-number" : "Cel mai mic",
+                    "asc-date" : "Cele mai noi",
+                    "desc-date" : "Cele mai vechi",
+                    "asc-seen" : "Cele mai recente",
+                    "desc-seen" : "Cea mai lungă așteptare"
+                }
+            },
+            "results" : {
+                "type" : "tip",
+                "rarity" : "raritate",
+                "season" : "sezon",
+                "all" : "Se afișează toate cele [number] [noun] din Fortnite",
+                "query" : "Se afișează [result] pentru [query]",
+                "filter-start" : "Se afișează [result]",
+                "filter-end" : "filtrate după [filters]",
+                "no-results" : "Niciun rezultat nu corespunde filtrelor.",
+                "error-down-title" : "Lista de cosmetice nu este disponibilă acum",
+                "error-down-text" : "Conectarea la serverele de căutare nu a reușit",
+                "error-misc-title" : "Căutarea nu a putut fi finalizată",
+                "error-timeout" : "Cererea a expirat",
+                "error-ratelimit" : "Prea multe cereri, încearcă din nou în câteva momente"
+            }
         },
         "shop" : {
             "title" : "Rotația curentă",
@@ -112,11 +327,33 @@
             },
             "yesterday" : {
                 "title" : "Rotația magazinului de ieri"
+            },
+            "vote" : {
+                "title" : "Ce părere ai despre acest magazin?",
+                "line1" : "Se resetează zilnic la 00:00 UTC.",
+                "line2" : "Citește [politica de confidențialitate](/privacy) înainte de a vota",
+                "choice" : {
+                    "up" : "Îl ador!",
+                    "neutral" : "E așa și așa.",
+                    "down" : "Nu-mi place deloc."
+                },
+                "response" : {
+                    "success" : "Vot înregistrat",
+                    "timeout" : "Cererea a durat prea mult și a expirat",
+                    "internal" : "Eroare internă",
+                    "failover" : "Cererea către [server] a eșuat, se reîncearcă pe serverul implicit...",
+                    "ratelimit" : "Prea multe cereri, încearcă din nou în câteva momente",
+                    "unavailable" : "Votul nu este disponibil până când magazinul se schimbă, în următorul minut",
+                    "conflict" : "Votul nu este posibil, încearcă din nou mai târziu.",
+                    "bad-choice" : "Vot nerecunoscut",
+                    "no-data" : "Nu există date disponibile - încearcă din nou în câteva momente"
+                }
             }
         },
         "upcoming" : {
             "title" : "Cosmeticele nelansate",
-            "line1" : "Toate cosmeticele nelansate din Fortnite Battle Royale."
+            "line1" : "Toate cosmeticele nelansate din Fortnite Battle Royale.",
+            "recent" : "Ultimele adăugări <small class=\"text-muted\">Adăugate în ultimele 7 zile</small>"
         },
         "list" : {
             "title" : "Lista cosmeticelor",
@@ -178,9 +415,11 @@
                 "release-date" : "Data lansării:",
                 "last-never" : "Văzut ultima dată: Niciodata",
                 "last-date" : "Văzut ultima dată:",
-                "occurrences" : "Apariții:"
+                "occurrences" : "Apariții:",
+                "introduced" : "Introdus în:"
             },
             "reminder-count" : "Utilizatori cu [remindere](/reminders):",
+            "app-reminder-count" : "Utilizatori cu remindere în [aplicația noastră](/app):",
             "add-reminder" : "Adaugă Reminder",
             "remove-reminder" : "Șterge Reminder",
             "has-reminders" : "Ai remindere setate pentru acest obiect.",
@@ -190,16 +429,22 @@
             "images-png" : "PNG-uri",
             "images-gallery" : "Gallerie",
             "images-featured" : "Recomandate",
+            "images-video" : "Vizualizare în joc",
             "interest-title" : "Interesul în timp",
             "interest-line1" : "Aceasta reprezinta interesul acestui obiect în timp, 100% fiind cel mai popular timp.",
             "interest-line2" : "Datele pentru astăzi pot fi incomplete.",
             "occurrences-table" : {
                 "title" : "Apariții în magazin",
                 "th-date" : "Dată",
-                "th-days" : "Zile în urmă"
+                "th-days" : "Zile în urmă",
+                "today" : "Azi"
             },
             "set" : "Setul",
             "set-name" : "Parte din [name]",
+            "promo" : "Imagini promoționale",
+            "in-shop-today" : "Azi în magazin",
+            "ingame-title" : "În joc",
+            "obtain" : "Cum se obține:",
             "popular-title" : "Obiectele Populare de Astăzi"
         },
         "account" : {
@@ -270,6 +515,31 @@
                 "line1" : "Ceva nu a mers în timp ce solicitarea ta se procesa, te rugăm să încerci din nou mai târziu!",
                 "line2" : "Poți încerca să te autentifici din nou [aici](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "rămase",
+            "playing" : "joacă acum",
+            "shop-resets" : "Magazinul se schimbă în",
+            "update" : "Actualizare"
+        },
+        "search" : {
+            "placeholder" : "Caută un obiect...",
+            "searching" : "Se caută"
+        },
+        "sets" : {
+            "title" : "Seturi de obiecte",
+            "line1" : "Toate seturile de obiecte din Fortnite Battle Royale.",
+            "item-set" : "Set de obiecte"
+        },
+        "footer" : {
+            "about" : "Magazinul Fortnite, toate cosmeticele din joc și cifre în direct chiar din Fortnite, actualizate pe tot parcursul zilei.",
+            "about-link" : "Despre",
+            "all-cosmetics" : "Toate cosmeticele",
+            "game" : "Joc",
+            "legal" : "Nu suntem afiliați cu Epic Games. Părți din materialele folosite sunt mărci comerciale și/sau opere protejate prin drepturi de autor ale Epic Games, Inc.",
+            "privacy" : "Confidențialitate",
+            "shop-today" : "Magazinul de azi",
+            "unreleased" : "Nelansate"
         }
     }
 }

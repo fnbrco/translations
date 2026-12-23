@@ -35,25 +35,66 @@
                 "pet" : "Anifail Anwes",
                 "music" : "Cerddoriaeth",
                 "wrap" : "Lapio",
+                "lego-kit" : "Pecyn LEGO",
+                "shoes" : "Esgidiau",
+                "sidekick" : "Cydymaith",
+                "aura" : "Awra",
+                "guitar" : "Gitâr",
+                "bass" : "Bas",
+                "drums" : "Drymiau",
+                "microphone" : "Meicroffon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Corff car",
+                "car-decal" : "Sticer car",
+                "car-wheels" : "Olwynion car",
+                "car-trail" : "Ôl car",
+                "car-boost" : "Hwb car",
+                "banner" : "Baner",
                 "bundle" : "Bwndel",
                 "misc" : "Misc"
             },
             "rarity" : {
+                "frozen" : "Rhewllyd",
+                "lava" : "Lafa",
                 "legendary" : "Chwedlonol",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Tywyll",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Cysgod",
                 "epic" : "Epig",
                 "rare" : "Prin",
                 "uncommon" : "Anghyffredin",
                 "common" : "Cyffredin"
             },
             "translationNotAvailable" : "Unfortunately there is no translation available for this page.",
-            "translationIncomplete" : "Not all text on this page will be translated"
+            "translationIncomplete" : "Not all text on this page will be translated",
+            "item-noun" : {
+                "singular" : "eitem",
+                "plural" : "eitemau"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "canlyniad",
+                "plural" : "canlyniadau"
+            }
         },
         "nav" : {
             "home" : "cartref",
             "shop" : "siop",
+            "shop-current" : "siop gyfredol",
             "cosmetics" : {
                 "dropdown" : "colur",
                 "upcoming" : "sydd i ddod",
+                "sets" : "setiau eitemau",
+                "trending" : "poblogaidd",
+                "predictions" : "rhagfynegiadau",
                 "list" : "rhestr",
                 "png" : "png",
                 "gallery" : "galeri",
@@ -61,6 +102,7 @@
                 "reminders" : "atgoffa",
                 "history" : "hanes y siop"
             },
+            "guideDropdown" : "canllaw",
             "news" : "newyddion",
             "modes" : "dulliau",
             "randomiser" : "ar hap",
@@ -71,7 +113,10 @@
                 "privacy" : "polisi preifatrwydd",
                 "donate" : "Rhoddwch",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "ap symudol",
+                "more" : "mwy",
+                "advertise" : "hysbysebu"
             },
             "api" : "api",
             "account" : {
@@ -82,14 +127,189 @@
             "languagePicker" : {
                 "trigger" : "iaith",
                 "title" : "Dewis Iaith",
-                "currentLanguage" : "Ar hyn o bryd rydych chi'n defnyddio [language]."
+                "currentLanguage" : "Ar hyn o bryd rydych chi'n defnyddio [language].",
+                "error" : "Gwall wrth lawrlwytho'r ffeil iaith",
+                "authors" : "Cyfieithwyd gan:",
+                "cta" : "Cliciwch i newid i [language]",
+                "switching" : "Yn lawrlwytho [language]...",
+                "finished" : "Mae eich iaith wedi'i newid!"
+            },
+            "desc" : {
+                "about" : "pwy sy'n rhedeg fnbr.co",
+                "api" : "datblygwch gyda'n data",
+                "app" : "fnbr ar eich ffôn",
+                "battlepass" : "pob tudalen a gwobr",
+                "changes" : "newidiadau cydbwysedd dros amser",
+                "compare" : "ystadegau ochr yn ochr",
+                "countdown" : "amser ar ôl y tymor hwn",
+                "creative" : "yr ynysoedd mwyaf poblogaidd",
+                "creators" : "pwy sy'n creu'r mapiau mwyaf",
+                "discover" : "beth mae'r gêm yn ei hyrwyddo",
+                "history" : "pob siop o'r gorffennol, yn ôl dyddiad",
+                "infinite" : "ysbail yn ôl lefel goresgyniad",
+                "items" : "nwyddau traul ac offer",
+                "list" : "pob eitem gosmetig, gyda hidlwyr",
+                "lootpool" : "beth all ymddangos nawr",
+                "players" : "chwaraewyr ar-lein, yn fyw",
+                "predictions" : "beth allai ddod yn ôl nesaf",
+                "privacy" : "sut rydym yn trin eich data",
+                "quests" : "cwestau wythnosol, digwyddiad a stori",
+                "random" : "dewiswch offer ar hap",
+                "reminders" : "cewch wybod pan ddaw eitemau yn ôl",
+                "rotation" : "siop eitemau heddiw",
+                "sets" : "eitemau cosmetig wedi'u grwpio yn ôl set",
+                "sprites" : "pob sprite a beth mae'n ei wneud",
+                "translate" : "helpwch i gyfieithu'r wefan",
+                "trending" : "y rhai a welir fwyaf nawr",
+                "upcoming" : "yn y ffeiliau, heb eu rhyddhau eto",
+                "updates" : "beth newidiodd ym mhob diweddariad",
+                "weapons" : "ystadegau ar gyfer pob arf",
+                "xp" : "cynlluniwch eich lefelau"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "cryfhau a gwanhau",
+                "compare" : "cymharu arfau",
+                "countdown" : "cyfrif i lawr y tymor",
+                "creative" : "mapiau creative",
+                "creators" : "crewyr",
+                "discover" : "tab discover",
+                "infinite" : "rhediadau diddiwedd",
+                "items" : "iacháu a theclynnau",
+                "lootpool" : "ysbail sydd ar gael",
+                "map" : "map rhyngweithiol",
+                "players" : "nifer y chwaraewyr",
+                "quests" : "cwestau",
+                "sprites" : "sprites",
+                "updates" : "diweddariadau a nodiadau patch",
+                "weapons" : "pob arf",
+                "xp" : "cyfrifiannell xp",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "map",
+                    "season" : "tymor",
+                    "weapons" : "arfau"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Croeso",
+            "line1-welcome" : "Mae fnbr.co yn gyfeiriadur answyddogol o eitemau cosmetig ar gyfer Fortnite: Battle Royale.",
+            "line2-welcome" : "Gweld y [siop eitemau gyfredol](/shop), rhestr o [bob eitem gosmetig sydd ar gael](/cosmetics), a mwy.",
+            "title-countdown" : "Y siop eitemau yn newid mewn:",
+            "link-countdown" : "Gweld y siop eitemau &rarr;",
             "title-upcoming" : "Eitemau sydd i ddod",
+            "line1-upcoming" : "Y darganfyddiadau diweddaraf yn ffeiliau'r gêm, i'w disgwyl mewn diweddariad i ddod.",
+            "line2-upcoming" : "Efallai nad ydynt wedi'u rhyddhau eto, ond dylent ymddangos mewn diweddariad yn y dyfodol.",
+            "error-upcoming" : "Ni ellir llwytho'r eitemau heb eu rhyddhau ar hyn o bryd. Rhowch gynnig arall arni mewn ychydig funudau.",
+            "button-upcoming" : "Gweld pob eitem heb ei rhyddhau &rarr;",
+            "title-trending" : "Poblogaidd",
+            "line1-trending" : "Yr eitemau â'r nifer fwyaf o nodiadau atgoffa ar ein ap yn ddiweddar.",
+            "error-trending" : "Ni ellir llwytho'r eitemau poblogaidd ar hyn o bryd. Rhowch gynnig arall arni mewn ychydig funudau.",
+            "button-trending" : "Gweld mwy o eitemau poblogaidd &rarr;",
             "title-all" : "Pob eitem",
+            "line1-all" : "Mae gennym restr o bob eitem yn Fortnite: Battle Royale. Gallwch chwilio neu hidlo drwyddynt ar dudalen arbennig, [yma](/list).",
+            "button-all" : "Pob eitem gosmetig &rarr;",
+            "title-news" : "Newyddion diweddaraf",
+            "title-ingame" : "Newyddion yn y gêm",
+            "shop-title" : "Siop Eitemau Fortnite",
+            "next-shop" : "Y siop nesaf mewn",
+            "hours" : "awr",
+            "mins" : "mun",
+            "secs" : "eil",
+            "reset-note" : "Yn newid bob dydd am 00:00 UTC.",
+            "see-all" : "Gweld pob un o'r",
+            "see-all-items" : "eitem",
+            "yesterday" : "Siop ddoe",
+            "longest-link" : "Yr aros hiraf",
+            "chip-items" : "eitem",
+            "chip-new" : "newydd",
+            "chip-returning" : "yn dychwelyd",
+            "error-shop" : "Nid yw siop heddiw ar gael eto. [Ewch i dudalen y siop](/shop).",
+            "search-title" : "Dewch o hyd i unrhyw eitem gosmetig",
+            "search-text" : "Pob gwisg, emote a lapio yn y gêm, gyda hanes llawn yn y siop a dyddiad rhyddhau.",
+            "search-label" : "Chwilio am eitemau cosmetig",
+            "search-button" : "Chwilio",
+            "title-live" : "Yn fyw yn Fortnite",
+            "updated" : "diweddarwyd",
+            "card-players" : "Chwaraewyr ar-lein",
+            "vs-yesterday" : "o'i gymharu â'r un amser ddoe",
+            "card-in-match" : "mewn gêm",
+            "peak-48h" : "Uchafbwynt 48 awr",
+            "creator-share" : "ar ynysoedd crewyr",
+            "busiest-island" : "Yr ynys brysuraf:",
+            "48h-ago" : "48 awr yn ôl",
+            "now" : "nawr",
+            "today" : "heddiw",
+            "empty-upcoming" : "Does dim byd heb ei ryddhau ar hyn o bryd.",
+            "link-upcoming" : "Popeth heb ei ryddhau &rarr;",
+            "link-trending" : "Mwy o eitemau poblogaidd &rarr;",
+            "title-creative" : "Yr ynysoedd prysuraf ar hyn o bryd",
+            "link-creative" : "Pob map &rarr;",
+            "title-explore" : "Archwiliwch y gêm",
+            "explore-creative" : "Yr ynysoedd mwyaf poblogaidd, gyda nifer y chwaraewyr yn fyw",
+            "explore-loot" : "Beth sy'n ymddangos ym mhob modd, ac o ble",
+            "explore-map" : "Cistiau, peiriannau gwerthu, NPCs a phenaethiaid",
+            "explore-pass" : "Gwobrau'r tymor hwn, tudalen wrth dudalen",
+            "explore-quests" : "Cwestau wythnosol, digwyddiad a stori a'r XP maen nhw'n ei roi",
+            "explore-updates" : "Beth newidiodd pob patch a hotfix",
+            "explore-weapons" : "Difrod, cyfradd danio a storfa fwledi pob arf",
+            "explore-xp" : "Y lefelau sydd ar ôl a'r XP sydd ei angen bob dydd",
+            "link-news" : "Mwy ar fortnitenews.com",
+            "app-title" : "Peidiwch byth â cholli eitem",
+            "app-text" : "Dewiswch yr eitemau rydych chi eu heisiau a bydd ap fnbr yn rhoi gwybod i chi yr eiliad y byddan nhw'n ôl yn y siop. Hefyd, y siop ddyddiol a chyfrif i lawr ar eich ffôn.",
+            "app-ios" : "Lawrlwytho ar iPhone",
+            "title-locker" : "O'r locer",
+            "shuffle" : "Cymysgu",
+            "cta-title" : "Yn aros am eitem?",
+            "cta-text" : "Gosodwch nodyn atgoffa a byddwn yn dweud wrthych ar y diwrnod y bydd yn ôl yn y siop.",
+            "cta-link" : "Gosod nodiadau atgoffa &rarr;",
             "error" : "Methu adennill eitemau, ceisiwch eto mewn ychydig funudau.",
             "error-too-long" : "Mae hyn yn cymryd mwy amser na'r disgwyl"
+        },
+        "filter" : {
+            "title" : "Eitemau cosmetig",
+            "line1" : "Isod mae rhestr o bob eitem sydd ar gael (neu a fydd ar gael yn fuan) yn Fortnite: Battle Royale. Defnyddiwch yr hidlwyr a'r trefnu i fireinio'ch chwiliad.",
+            "loading" : "Yn llwytho'r rhestr eitemau",
+            "searching" : "Yn chwilio",
+            "controls" : {
+                "heading" : "Hidlo:",
+                "placeholder" : "Chwilio am eitem...",
+                "type" : "Math o eitem",
+                "rarity" : "Prinder",
+                "season" : "Tymor",
+                "apply" : "Defnyddio &rarr;",
+                "sort" : {
+                    "heading" : "Trefnu yn ôl",
+                    "release" : "Dyddiad rhyddhau",
+                    "occurrences" : "Ymddangosiadau",
+                    "seen" : "Gwelwyd ddiwethaf",
+                    "trending" : "Poblogaidd",
+                    "asc-word" : "Yn nhrefn yr wyddor",
+                    "desc-word" : "O chwith",
+                    "asc-number" : "Uchaf",
+                    "desc-number" : "Isaf",
+                    "asc-date" : "Diweddaraf",
+                    "desc-date" : "Hynaf",
+                    "asc-seen" : "Mwyaf diweddar",
+                    "desc-seen" : "Aros hiraf"
+                }
+            },
+            "results" : {
+                "type" : "math",
+                "rarity" : "prinder",
+                "season" : "tymor",
+                "all" : "Yn dangos pob [noun] Fortnite ([number])",
+                "query" : "Yn dangos [result] sy'n cyfateb i [query]",
+                "filter-start" : "Yn dangos [result]",
+                "filter-end" : "wedi'u hidlo yn ôl [filters]",
+                "no-results" : "Doedd dim canlyniadau'n cyfateb i'r hidlwyr hynny.",
+                "error-down-title" : "Nid yw'r porwr eitemau cosmetig ar gael ar hyn o bryd",
+                "error-down-text" : "Ni ellir cysylltu â'r gweinyddion chwilio",
+                "error-misc-title" : "Ni ellid cwblhau'r chwiliad",
+                "error-timeout" : "Cymerodd y cais ormod o amser",
+                "error-ratelimit" : "Gormod o geisiadau, rhowch gynnig arall arni mewn ychydig funudau"
+            }
         },
         "shop" : {
             "title" : "Cylchdroi Presennol",
@@ -104,11 +324,36 @@
                 "wordyFormat" : "[number] [noun]",
                 "hour-singular" : "Awr",
                 "hours-plural" : "Oriau"
+            },
+            "yesterday" : {
+                "title" : "Siop ddoe"
+            },
+            "vote" : {
+                "title" : "Beth yw eich barn am y siop hon?",
+                "line1" : "Mae hyn yn ailosod bob dydd am 00:00 UTC.",
+                "line2" : "Darllenwch ein [polisi preifatrwydd](/privacy) cyn pleidleisio",
+                "choice" : {
+                    "up" : "Dwi wrth fy modd!",
+                    "neutral" : "Mae'n iawn.",
+                    "down" : "Dwi'n ei chasáu."
+                },
+                "response" : {
+                    "success" : "Pleidlais wedi'i chofnodi",
+                    "timeout" : "Cymerodd y cais ormod o amser a daeth i ben",
+                    "internal" : "Gwall mewnol",
+                    "failover" : "Methodd y cais i [server], yn rhoi cynnig arall ar y gweinydd rhagosodedig...",
+                    "ratelimit" : "Gormod o geisiadau, rhowch gynnig arall arni mewn ychydig funudau",
+                    "unavailable" : "Ni ellir pleidleisio nes bydd y siop yn newid o fewn y funud nesaf",
+                    "conflict" : "Ni ellir pleidleisio, rhowch gynnig arall arni yn nes ymlaen.",
+                    "bad-choice" : "Pleidlais heb ei hadnabod",
+                    "no-data" : "Dim data ar gael - rhowch gynnig arall arni mewn ychydig funudau"
+                }
             }
         },
         "upcoming" : {
             "title" : "Colur sydd i ddod",
-            "line1" : "Pob eitem heb ei hadeiladu yn Fortnite Battle Royale."
+            "line1" : "Pob eitem heb ei hadeiladu yn Fortnite Battle Royale.",
+            "recent" : "Ychwanegiadau diweddaraf <small class=\"text-muted\">Ychwanegwyd yn ystod y 7 diwrnod diwethaf</small>"
         },
         "list" : {
             "title" : "Colur rhestr",
@@ -136,7 +381,9 @@
         },
         "news" : {
             "title" : "Newyddion",
-            "line1" : "Y porthiant newyddion mewn gêm newydd o Gemau Epig. Wedi'i ddiweddaru bob dau funud."
+            "line1" : "Y porthiant newyddion mewn gêm newydd o Gemau Epig. Wedi'i ddiweddaru bob dau funud.",
+            "error" : "Doedd dim modd cael y newyddion o Fortnite, byddwn yn rhoi cynnig arall arni cyn bo hir.",
+            "more-ingame-button" : "Llwytho newyddion hŷn"
         },
         "randomiser" : {
             "title" : "Ar hap",
@@ -144,7 +391,69 @@
             "chooseText" : "Cliciwch i ddewis",
             "randomise-all" : "Arlywydd pob un"
         },
+        "item" : {
+            "unreleased" : "Heb ei rhyddhau",
+            "description" : "Disgrifiad",
+        "history" : {
+                "title" : "Hanes yn y siop",
+                "release-never" : "Nid yw'r eitem hon wedi bod yn y siop eitemau.",
+                "release-date" : "Gwelwyd gyntaf",
+                "last-never" : "Gwelwyd ddiwethaf: Byth",
+                "last-date" : "Gwelwyd ddiwethaf:",
+                "occurrences" : "Ymddangosiadau",
+                "introduced" : "Cyflwynwyd yn:"
+            },
+            "reminder-count" : "Defnyddwyr â [nodiadau atgoffa](/reminders) ar Discord:",
+            "app-reminder-count" : "Defnyddwyr â nodiadau atgoffa ar [ein ap](/app):",
+            "add-reminder" : "Ychwanegu nodyn atgoffa",
+            "remove-reminder" : "Tynnu nodyn atgoffa",
+            "has-reminders" : "Mae gennych nodyn atgoffa ar gyfer yr eitem hon.",
+            "no-reminders" : "Nid yw nodiadau atgoffa ar gael ar gyfer yr eitem hon.",
+            "images" : "Lluniau",
+            "images-icon" : "Eicon",
+            "images-png" : "PNG",
+            "images-gallery" : "Oriel",
+            "images-featured" : "Nodwedd",
+            "images-video" : "Golwg yn y gêm",
+            "occurrences-table" : {
+                "title" : "Hanes yn y siop",
+                "th-date" : "Dyddiad",
+                "th-days" : "Dyddiau yn ôl",
+                "today" : "Heddiw"
+            },
+            "set" : "Set",
+            "set-name" : "Rhan o set [name]",
+            "promo" : "Lluniau hyrwyddo",
+            "in-shop-today" : "Yn y siop heddiw",
+            "ingame-title" : "Yn y gêm",
+            "obtain" : "Sut i'w gael:"
+        },
         "account" : {
+        "home" : {
+                "title" : "Eich cyfrif fnbr.co",
+                "error" : "Aeth rhywbeth o'i le wrth lwytho data eich cyfrif, rhowch gynnig arall arni yn nes ymlaen.",
+                "info" : {
+                    "title" : "Gwybodaeth",
+                    "line1" : "Rydych wedi mewngofnodi gyda [provider] fel [username]",
+                    "line2-api-yes" : "Mae gennych [fynediad i'r API](/api/docs)",
+                    "line2-api-no" : "Nid oes gennych fynediad i'r API."
+                },
+                "migration" : {
+                    "title" : "Hen gyfrifon",
+                    "waiting-line1" : "Rydym wedi symud i ddefnyddio Discord i fewngofnodi.",
+                    "waiting-line2" : "Os oes gennych gyfrif o 2018, bydd angen i chi fewngofnodi ag ef i'w gyfuno â'r un hwn",
+                    "twitter-line1" : "Rydym wedi symud i ddefnyddio Discord i fewngofnodi. Rydych yn defnyddio hen gyfrif â nodweddion cyfyngedig a all ddod i ben yn y dyfodol.",
+                    "twitter-line2" : "I symud i gyfrif Discord, cliciwch y botwm isod"
+                },
+                "ratings" : {
+                    "title" : "Graddau",
+                    "none" : "Nid oes gennych unrhyw raddau."
+                },
+                "destroy" : {
+                    "title" : "Dileu Cyfrif",
+                    "line1" : "Os nad ydych eisiau eich cyfrif mwyach, gallwch ei ddileu a'i holl ddata [yma](/account/destroy)"
+                }
+            },
             "oauth" : {
                 "title" : "Mewngofnodi i fnbr.co",
                 "discord-button" : "Mewngofnodi gyda Discord",
@@ -187,6 +496,31 @@
                 "line1" : "Aeth rhywbeth o'i le wrth brosesu eich cais, rho gynnig arni eto'n hwyrach!",
                 "line2" : "Gallwch geisio mewngofnodi eto [yma](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "ar ôl",
+            "playing" : "yn chwarae nawr",
+            "shop-resets" : "Y siop yn newid mewn",
+            "update" : "Diweddariad"
+        },
+        "search" : {
+            "placeholder" : "Chwilio am eitem...",
+            "searching" : "Yn chwilio"
+        },
+        "sets" : {
+            "title" : "Setiau Eitemau",
+            "line1" : "Pob set eitemau yn Fortnite Battle Royale.",
+            "item-set" : "Set Eitemau"
+        },
+        "footer" : {
+            "about" : "Siop eitemau Fortnite, pob eitem gosmetig yn y gêm, a rhifau byw o Fortnite ei hun, wedi'u diweddaru drwy'r dydd.",
+            "about-link" : "Amdanom ni",
+            "all-cosmetics" : "Pob eitem gosmetig",
+            "game" : "Gêm",
+            "legal" : "Heb gysylltiad ag Epic Games. Mae rhannau o'r deunyddiau a ddefnyddir yn nodau masnach a/neu'n weithiau hawlfraint Epic Games, Inc.",
+            "privacy" : "Preifatrwydd",
+            "shop-today" : "Siop heddiw",
+            "unreleased" : "Heb eu rhyddhau"
         }
     }
 }

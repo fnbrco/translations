@@ -35,25 +35,66 @@
                 "pet" : "Pet",
                 "music" : "Música",
                 "wrap" : "Embrulho",
+                "lego-kit" : "Kit LEGO",
+                "shoes" : "Calçados",
+                "sidekick" : "Parceiro",
+                "aura" : "Aura",
+                "guitar" : "Guitarra",
+                "bass" : "Baixo",
+                "drums" : "Bateria",
+                "microphone" : "Microfone",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Faixas de Jam",
+                "car-body" : "Carroceria",
+                "car-decal" : "Adesivo de carro",
+                "car-wheels" : "Rodas de carro",
+                "car-trail" : "Rastro de carro",
+                "car-boost" : "Turbo de carro",
+                "banner" : "Estandarte",
                 "bundle" : "Bundle",
                 "misc" : "Diversos"
             },
             "rarity" : {
+                "frozen" : "Série Congelada",
+                "lava" : "Série Lava",
                 "legendary" : "Lendário",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Série Sombria",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Lendas dos Games",
+                "icon_series" : "Série Ícones",
+                "slurp" : "Série Slurp",
+                "shadow" : "Série Sombra",
                 "epic" : "Épica",
                 "rare" : "Rara",
                 "uncommon" : "Incomum",
                 "common" : "Comum"
             },
             "translationNotAvailable" : "Infelizmente não existe tradução para esta página.",
-            "translationIncomplete" : "Nem todo texto desta página será traduzido."
+            "translationIncomplete" : "Nem todo texto desta página será traduzido.",
+            "item-noun" : {
+                "singular" : "item",
+                "plural" : "itens"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "resultado",
+                "plural" : "resultados"
+            }
         },
         "nav" : {
             "home" : "início",
             "shop" : "loja",
+            "shop-current" : "loja atual",
             "cosmetics" : {
                 "dropdown" : "cosméticos",
                 "upcoming" : "em breve",
+                "sets" : "conjuntos de itens",
+                "trending" : "em alta",
+                "predictions" : "previsões",
                 "list" : "lista",
                 "png" : "png",
                 "gallery" : "galeria",
@@ -61,6 +102,7 @@
                 "reminders" : "lembretes",
                 "history" : "histórico da loja"
             },
+            "guideDropdown" : "guia",
             "news" : "notícias",
             "modes" : "modos",
             "randomiser" : "randomizar",
@@ -71,7 +113,10 @@
                 "privacy" : "política de privacidade",
                 "donate" : "Doação",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "app para celular",
+                "more" : "mais",
+                "advertise" : "anuncie"
             },
             "api" : "api",
             "account" : {
@@ -82,14 +127,189 @@
             "languagePicker" : {
                 "trigger" : "língua",
                 "title" : "Escolha uma língua",
-                "currentLanguage" : "Você está atualmente usando [language]."
+                "currentLanguage" : "Você está atualmente usando [language].",
+                "error" : "Erro ao baixar o arquivo de idioma",
+                "authors" : "Traduzido por:",
+                "cta" : "Clique para mudar para [language]",
+                "switching" : "Baixando [language]...",
+                "finished" : "Seu idioma foi alterado!"
+            },
+            "desc" : {
+                "about" : "quem cuida do fnbr.co",
+                "api" : "crie com nossos dados",
+                "app" : "fnbr no seu celular",
+                "battlepass" : "cada página e recompensa",
+                "changes" : "mudanças de balanceamento ao longo do tempo",
+                "compare" : "estatísticas lado a lado",
+                "countdown" : "tempo restante da temporada",
+                "creative" : "as ilhas mais jogadas",
+                "creators" : "quem cria os maiores mapas",
+                "discover" : "o que o jogo está destacando",
+                "history" : "todas as lojas passadas, por data",
+                "infinite" : "saques por nível de invasão",
+                "items" : "consumíveis e utilitários",
+                "list" : "todos os cosméticos, com filtros",
+                "lootpool" : "o que pode aparecer agora",
+                "players" : "jogadores online, ao vivo",
+                "predictions" : "o que pode voltar em breve",
+                "privacy" : "como tratamos seus dados",
+                "quests" : "missões semanais, de evento e de história",
+                "random" : "sorteie um conjunto aleatório",
+                "reminders" : "saiba quando os itens voltarem",
+                "rotation" : "a loja de itens de hoje",
+                "sets" : "cosméticos agrupados por conjunto",
+                "sprites" : "cada sprite e o que ele faz",
+                "translate" : "ajude a traduzir o site",
+                "trending" : "os mais vistos agora",
+                "upcoming" : "nos arquivos, ainda não lançados",
+                "updates" : "o que mudou em cada atualização",
+                "weapons" : "estatísticas de todas as armas",
+                "xp" : "planeje seus níveis"
+            },
+            "game" : {
+                "battlepass" : "passe de batalha",
+                "changes" : "buffs e nerfs",
+                "compare" : "comparar armas",
+                "countdown" : "contagem regressiva da temporada",
+                "creative" : "mapas do criativo",
+                "creators" : "criadores",
+                "discover" : "aba descobrir",
+                "infinite" : "partidas infinitas",
+                "items" : "curas e utensílios",
+                "lootpool" : "saques disponíveis",
+                "map" : "mapa interativo",
+                "players" : "número de jogadores",
+                "quests" : "missões",
+                "sprites" : "sprites",
+                "updates" : "atualizações e notas do patch",
+                "weapons" : "todas as armas",
+                "xp" : "calculadora de XP",
+                "group" : {
+                    "creative" : "criativo",
+                    "map" : "mapa",
+                    "season" : "temporada",
+                    "weapons" : "armas"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Bem-vindo",
+            "line1-welcome" : "O fnbr.co é um catálogo não oficial de cosméticos do Fortnite: Battle Royale.",
+            "line2-welcome" : "Veja a [loja de itens atual](/shop), uma lista de [todos os cosméticos disponíveis](/cosmetics) e muito mais.",
+            "title-countdown" : "A loja de itens muda em:",
+            "link-countdown" : "Ver a loja de itens &rarr;",
             "title-upcoming" : "Itens em breve",
+            "line1-upcoming" : "As últimas descobertas nos arquivos do jogo, esperadas em uma próxima atualização.",
+            "line2-upcoming" : "Eles não foram necessariamente lançados ainda, mas devem chegar em uma atualização futura.",
+            "error-upcoming" : "Não foi possível carregar os itens não lançados agora. Tente novamente em alguns instantes.",
+            "button-upcoming" : "Ver todos os itens não lançados &rarr;",
+            "title-trending" : "Em alta",
+            "line1-trending" : "Os itens com mais lembretes criados recentemente no nosso app.",
+            "error-trending" : "Não foi possível carregar os itens em alta agora. Tente novamente em alguns instantes.",
+            "button-trending" : "Ver mais itens em alta &rarr;",
             "title-all" : "Todos os itens",
+            "line1-all" : "Temos uma lista de todos os itens do Fortnite: Battle Royale. Você pode buscar ou filtrar em uma página dedicada, [aqui](/list).",
+            "button-all" : "Todos os cosméticos &rarr;",
+            "title-news" : "Últimas notícias",
+            "title-ingame" : "Notícias do jogo",
+            "shop-title" : "Loja de Itens do Fortnite",
+            "next-shop" : "Próxima loja em",
+            "hours" : "horas",
+            "mins" : "min",
+            "secs" : "seg",
+            "reset-note" : "Muda todos os dias às 00:00 UTC.",
+            "see-all" : "Ver os",
+            "see-all-items" : "itens",
+            "yesterday" : "Loja de ontem",
+            "longest-link" : "Maiores esperas",
+            "chip-items" : "itens",
+            "chip-new" : "novos",
+            "chip-returning" : "de volta",
+            "error-shop" : "A loja de hoje ainda não está disponível. [Confira a página da loja](/shop).",
+            "search-title" : "Encontre qualquer cosmético",
+            "search-text" : "Todos os trajes, emotes e embrulhos do jogo, com histórico completo na loja e data de lançamento.",
+            "search-label" : "Buscar cosméticos",
+            "search-button" : "Buscar",
+            "title-live" : "Ao vivo no Fortnite",
+            "updated" : "atualizado",
+            "card-players" : "Jogadores online",
+            "vs-yesterday" : "em relação a ontem neste horário",
+            "card-in-match" : "em partida",
+            "peak-48h" : "Pico em 48 horas",
+            "creator-share" : "em ilhas de criadores",
+            "busiest-island" : "Ilha mais movimentada:",
+            "48h-ago" : "há 48 horas",
+            "now" : "agora",
+            "today" : "hoje",
+            "empty-upcoming" : "Não há nada não lançado no momento.",
+            "link-upcoming" : "Todos os não lançados &rarr;",
+            "link-trending" : "Mais itens em alta &rarr;",
+            "title-creative" : "As ilhas mais movimentadas agora",
+            "link-creative" : "Todos os mapas &rarr;",
+            "title-explore" : "Explore o jogo",
+            "explore-creative" : "As ilhas mais jogadas, com número de jogadores ao vivo",
+            "explore-loot" : "O que aparece em cada modo, e onde",
+            "explore-map" : "Baús, máquinas de venda, NPCs e chefes",
+            "explore-pass" : "As recompensas desta temporada, página por página",
+            "explore-quests" : "Missões semanais, de evento e de história e o XP que elas dão",
+            "explore-updates" : "O que cada patch e correção mudou",
+            "explore-weapons" : "Dano, cadência de tiro e pente de cada arma",
+            "explore-xp" : "Níveis que faltam e o XP necessário por dia",
+            "link-news" : "Mais em fortnitenews.com",
+            "app-title" : "Nunca perca um item",
+            "app-text" : "Escolha os cosméticos que você quer e o app do fnbr avisa assim que eles voltarem à loja. E mais: a loja do dia e contagens regressivas no seu celular.",
+            "app-ios" : "Baixe no iPhone",
+            "title-locker" : "Direto do armário",
+            "shuffle" : "Embaralhar",
+            "cta-title" : "Esperando algum item?",
+            "cta-text" : "Crie um lembrete e avisaremos no dia em que ele voltar à loja.",
+            "cta-link" : "Criar lembretes &rarr;",
             "error" : "Não foi possível carregar todos os itens, tente novamente em alguns instantes.",
             "error-too-long" : "Isso está demorando mais que o normal"
+        },
+        "filter" : {
+            "title" : "Cosméticos",
+            "line1" : "Abaixo está a lista de todos os itens disponíveis (ou que chegarão em breve) no Fortnite: Battle Royale. Use os filtros e a ordenação para refinar sua busca.",
+            "loading" : "Carregando itens",
+            "searching" : "Buscando",
+            "controls" : {
+                "heading" : "Filtro:",
+                "placeholder" : "Busque um item...",
+                "type" : "Tipo de item",
+                "rarity" : "Raridade",
+                "season" : "Temporada",
+                "apply" : "Aplicar &rarr;",
+                "sort" : {
+                    "heading" : "Ordenar por",
+                    "release" : "Data de lançamento",
+                    "occurrences" : "Aparições",
+                    "seen" : "Visto pela última vez",
+                    "trending" : "Em alta",
+                    "asc-word" : "Alfabética",
+                    "desc-word" : "Inversa",
+                    "asc-number" : "Maior",
+                    "desc-number" : "Menor",
+                    "asc-date" : "Mais novo",
+                    "desc-date" : "Mais antigo",
+                    "asc-seen" : "Mais recente",
+                    "desc-seen" : "Maior espera"
+                }
+            },
+            "results" : {
+                "type" : "tipo",
+                "rarity" : "raridade",
+                "season" : "temporada",
+                "all" : "Mostrando todos os [number] [noun] do Fortnite",
+                "query" : "Mostrando [result] para [query]",
+                "filter-start" : "Mostrando [result]",
+                "filter-end" : "filtrando por [filters]",
+                "no-results" : "Nenhum resultado corresponde a esses filtros.",
+                "error-down-title" : "A lista de cosméticos não está disponível no momento",
+                "error-down-text" : "Não foi possível conectar aos servidores de busca",
+                "error-misc-title" : "Não foi possível concluir a busca",
+                "error-timeout" : "A solicitação expirou",
+                "error-ratelimit" : "Muitas solicitações, tente novamente em alguns instantes"
+            }
         },
         "shop" : {
             "title" : "Rotação atual",
@@ -104,11 +324,36 @@
                 "wordyFormat" : "[number] [noun]",
                 "hour-singular" : "hora",
                 "hours-plural" : "horas"
+            },
+            "yesterday" : {
+                "title" : "Loja de ontem"
+            },
+            "vote" : {
+                "title" : "O que você achou desta loja?",
+                "line1" : "A votação é zerada todos os dias às 00:00 UTC.",
+                "line2" : "Leia nossa [política de privacidade](/privacy) antes de votar",
+                "choice" : {
+                    "up" : "Adorei!",
+                    "neutral" : "Mais ou menos.",
+                    "down" : "Odiei."
+                },
+                "response" : {
+                    "success" : "Voto registrado",
+                    "timeout" : "A solicitação demorou demais e expirou",
+                    "internal" : "Erro interno",
+                    "failover" : "A solicitação para [server] falhou, tentando novamente no padrão...",
+                    "ratelimit" : "Muitas solicitações, tente novamente em alguns instantes",
+                    "unavailable" : "A votação não está disponível até a loja mudar no próximo minuto",
+                    "conflict" : "Não foi possível votar, tente novamente mais tarde.",
+                    "bad-choice" : "Voto não reconhecido",
+                    "no-data" : "Nenhum dado disponível - tente novamente em alguns instantes"
+                }
             }
         },
         "upcoming" : {
             "title" : "Cosméticos não lançados",
-            "line1" : "Todos itens não lançados em Fortnite Battle Royale."
+            "line1" : "Todos itens não lançados em Fortnite Battle Royale.",
+            "recent" : "Últimas adições <small class=\"text-muted\">Adicionados nos últimos 7 dias</small>"
         },
         "list" : {
             "title" : "Lista de Cosméticos",
@@ -146,7 +391,69 @@
             "chooseText" : "Clique para escolher",
             "randomise-all" : "Randomizar todas"
         },
+        "item" : {
+            "unreleased" : "Não lançado",
+            "description" : "Descrição",
+        "history" : {
+                "title" : "Histórico na loja",
+                "release-never" : "Este item nunca apareceu na loja de itens.",
+                "release-date" : "Visto pela primeira vez",
+                "last-never" : "Visto pela última vez: Nunca",
+                "last-date" : "Visto pela última vez:",
+                "occurrences" : "Aparições",
+                "introduced" : "Introduzido em:"
+            },
+            "reminder-count" : "Usuários com [lembretes](/reminders) no Discord:",
+            "app-reminder-count" : "Usuários com lembretes no [nosso app](/app):",
+            "add-reminder" : "Adicionar lembrete",
+            "remove-reminder" : "Remover lembrete",
+            "has-reminders" : "Você tem um lembrete para este item.",
+            "no-reminders" : "Lembretes não estão disponíveis para este item.",
+            "images" : "Imagens",
+            "images-icon" : "Ícone",
+            "images-png" : "PNG",
+            "images-gallery" : "Galeria",
+            "images-featured" : "Destaque",
+            "images-video" : "Visão no jogo",
+            "occurrences-table" : {
+                "title" : "Histórico na loja",
+                "th-date" : "Data",
+                "th-days" : "Dias atrás",
+                "today" : "Hoje"
+            },
+            "set" : "Conjunto",
+            "set-name" : "Parte do conjunto [name]",
+            "promo" : "Imagens promocionais",
+            "in-shop-today" : "Na loja hoje",
+            "ingame-title" : "No jogo",
+            "obtain" : "Como conseguir:"
+        },
         "account" : {
+        "home" : {
+                "title" : "Sua conta do fnbr.co",
+                "error" : "Algo deu errado ao carregar os dados da sua conta, tente novamente mais tarde.",
+                "info" : {
+                    "title" : "Informações",
+                    "line1" : "Você entrou com [provider] como [username]",
+                    "line2-api-yes" : "Você tem [acesso à API](/api/docs)",
+                    "line2-api-no" : "Você não tem acesso à API."
+                },
+                "migration" : {
+                    "title" : "Contas antigas",
+                    "waiting-line1" : "Passamos a usar o Discord para o login.",
+                    "waiting-line2" : "Se você tem uma conta de 2018, será preciso entrar com ela para juntá-la a esta",
+                    "twitter-line1" : "Passamos a usar o Discord para o login. Você está usando uma conta antiga, que tem recursos limitados e pode ser descontinuada no futuro.",
+                    "twitter-line2" : "Para migrar para uma conta do Discord, clique no botão abaixo"
+                },
+                "ratings" : {
+                    "title" : "Avaliações",
+                    "none" : "Você não tem nenhuma avaliação."
+                },
+                "destroy" : {
+                    "title" : "Excluir conta",
+                    "line1" : "Se você não quer mais sua conta, pode excluí-la com todos os dados [aqui](/account/destroy)"
+                }
+            },
             "oauth" : {
                 "title" : "Login em fnbr.co",
                 "discord-button" : "Login com Discord",
@@ -189,6 +496,31 @@
                 "line1" : "Alguma coisa deu errado enquanto processávamos o seu pedido, por favor tente novamente mais tarde!",
                 "line2" : "Você pode tentar logar novamente [aqui](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "restantes",
+            "playing" : "jogando agora",
+            "shop-resets" : "A loja muda em",
+            "update" : "Atualização"
+        },
+        "search" : {
+            "placeholder" : "Busque um item...",
+            "searching" : "Buscando"
+        },
+        "sets" : {
+            "title" : "Conjuntos de itens",
+            "line1" : "Todos os conjuntos de itens do Fortnite Battle Royale.",
+            "item-set" : "Conjunto de itens"
+        },
+        "footer" : {
+            "about" : "A loja de itens do Fortnite, todos os cosméticos do jogo e números ao vivo do próprio Fortnite, atualizados ao longo do dia.",
+            "about-link" : "Sobre",
+            "all-cosmetics" : "Todos os cosméticos",
+            "game" : "Jogo",
+            "legal" : "Sem afiliação com a Epic Games. Partes dos materiais utilizados são marcas registradas e/ou obras protegidas por direitos autorais da Epic Games, Inc.",
+            "privacy" : "Privacidade",
+            "shop-today" : "Loja de hoje",
+            "unreleased" : "Não lançados"
         }
     }
 }

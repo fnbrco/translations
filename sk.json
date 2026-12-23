@@ -35,25 +35,66 @@
                 "pet" : "Zviera",
                 "music" : "Hudba",
                 "wrap" : "Wrap",
+                "lego-kit" : "LEGO súprava",
+                "shoes" : "Topánky",
+                "sidekick" : "Parťák",
+                "aura" : "Aura",
+                "guitar" : "Gitara",
+                "bass" : "Basa",
+                "drums" : "Bicie",
+                "microphone" : "Mikrofón",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Karoséria",
+                "car-decal" : "Nálepka na auto",
+                "car-wheels" : "Kolesá auta",
+                "car-trail" : "Stopa auta",
+                "car-boost" : "Boost auta",
+                "banner" : "Zástava",
                 "bundle" : "Balík",
                 "misc" : "Ostatné"
             },
             "rarity" : {
+                "frozen" : "Ľadová",
+                "lava" : "Láva",
                 "legendary" : "Legendárny",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Temná",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Tieň",
                 "epic" : "Epický",
                 "rare" : "Vzácny",
                 "uncommon" : "Neobvyklý",
                 "common" : "Obyčajný"
             },
             "translationNotAvailable" : "Pre túto stránku bohužiaľ nie je k dispozícii preklad.",
-            "translationIncomplete" : "Nie všetko na tejto stránke bude preložené"
+            "translationIncomplete" : "Nie všetko na tejto stránke bude preložené",
+            "item-noun" : {
+                "singular" : "vec",
+                "plural" : "veci"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "výsledok",
+                "plural" : "výsledky"
+            }
         },
         "nav" : {
             "home" : "domov",
             "shop" : "obchod",
+            "shop-current" : "aktuálna ponuka",
             "cosmetics" : {
                 "dropdown" : "cosmetics",
                 "upcoming" : "nadchádzajúce",
+                "sets" : "sety vecí",
+                "trending" : "populárne",
+                "predictions" : "predpovede",
                 "list" : "list",
                 "png" : "png",
                 "gallery" : "galéria",
@@ -61,16 +102,21 @@
                 "reminders" : "pripomenutie",
                 "history" : "história obchodu"
             },
+            "guideDropdown" : "príručka",
             "news" : "novinky",
             "modes" : "módy",
             "randomiser" : "randomizer",
             "about" : {
                 "dropdown" : "niečo o tom",
+                "translate" : "preložiť",
                 "about" : "niečo o fnbr.co",
                 "privacy" : "zásady ochrany osobných údajov",
                 "donate" : "Darovať",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobilná aplikácia",
+                "more" : "viac",
+                "advertise" : "reklama"
             },
             "api" : "api",
             "account" : {
@@ -87,13 +133,183 @@
                 "cta" : "Klikne pre prepnutie na [language]",
                 "switching" : "Sťahujem [language]...",
                 "finished" : "Váš jazyk bol zmenený!"
+            },
+            "desc" : {
+                "about" : "kto stojí za fnbr.co",
+                "api" : "tvorte s našimi dátami",
+                "app" : "fnbr vo vašom telefóne",
+                "battlepass" : "každá stránka a odmena",
+                "changes" : "zmeny vyváženia v čase",
+                "compare" : "porovnanie štatistík vedľa seba",
+                "countdown" : "zostávajúci čas tejto sezóny",
+                "creative" : "najhranejšie ostrovy",
+                "creators" : "kto tvorí najväčšie mapy",
+                "discover" : "čo hra práve odporúča",
+                "history" : "všetky minulé obchody podľa dátumu",
+                "infinite" : "korisť podľa úrovne invázie",
+                "items" : "spotrebné a pomocné veci",
+                "list" : "všetka kozmetika s filtrami",
+                "lootpool" : "čo teraz môže padnúť",
+                "players" : "hráči online, naživo",
+                "predictions" : "čo by sa mohlo vrátiť najbližšie",
+                "privacy" : "ako nakladáme s vašimi údajmi",
+                "quests" : "týždenné, eventové a príbehové úlohy",
+                "random" : "náhodne zostavená výbava",
+                "reminders" : "zistite, kedy sa veci vrátia",
+                "rotation" : "dnešný obchod",
+                "sets" : "kozmetika zoradená podľa setov",
+                "sprites" : "každý sprite a čo dokáže",
+                "translate" : "pomôžte s prekladom stránky",
+                "trending" : "práve najsledovanejšie",
+                "upcoming" : "v súboroch, zatiaľ nevydané",
+                "updates" : "čo zmenila každá aktualizácia",
+                "weapons" : "štatistiky všetkých zbraní",
+                "xp" : "naplánujte si úrovne"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "vylepšenia a oslabenia",
+                "compare" : "porovnanie zbraní",
+                "countdown" : "odpočet sezóny",
+                "creative" : "kreatívne mapy",
+                "creators" : "tvorcovia",
+                "discover" : "karta discover",
+                "infinite" : "nekonečné hry",
+                "items" : "liečenie a pomôcky",
+                "lootpool" : "zoznam koristi",
+                "map" : "interaktívna mapa",
+                "players" : "počet hráčov",
+                "quests" : "úlohy",
+                "sprites" : "sprity",
+                "updates" : "aktualizácie a poznámky k patchom",
+                "weapons" : "všetky zbrane",
+                "xp" : "kalkulačka XP",
+                "group" : {
+                    "creative" : "kreatív",
+                    "map" : "mapa",
+                    "season" : "sezóna",
+                    "weapons" : "zbrane"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Vitajte",
+            "line1-welcome" : "fnbr.co je neoficiálny katalóg kozmetiky pre Fortnite: Battle Royale.",
+            "line2-welcome" : "Pozrite si [aktuálny obchod](/shop), zoznam [všetkej dostupnej kozmetiky](/cosmetics) a ďalšie.",
+            "title-countdown" : "Obchod sa zmení o:",
+            "link-countdown" : "Zobraziť obchod &rarr;",
             "title-upcoming" : "Nadchádzajúce Veci",
+            "line1-upcoming" : "Najnovšie nálezy v herných súboroch, očakávané v niektorej z ďalších aktualizácií.",
+            "line2-upcoming" : "Nemusia byť ešte vydané, ale mali by prísť v budúcej aktualizácii.",
+            "error-upcoming" : "Nevydané veci sa teraz nepodarilo načítať. Skúste to znova o chvíľu.",
+            "button-upcoming" : "Zobraziť všetky nevydané veci &rarr;",
+            "title-trending" : "Populárne",
+            "line1-trending" : "Veci, na ktoré sa v poslednom čase nastavilo najviac pripomenutí v našej aplikácii.",
+            "error-trending" : "Populárne veci sa teraz nepodarilo načítať. Skúste to znova o chvíľu.",
+            "button-trending" : "Zobraziť viac populárnych vecí &rarr;",
             "title-all" : "Všetky Položky",
+            "line1-all" : "Máme zoznam všetkých vecí vo Fortnite: Battle Royale. Môžete ich hľadať a filtrovať na samostatnej stránke, [tu](/list).",
+            "button-all" : "Všetka kozmetika &rarr;",
+            "title-news" : "Najnovšie správy",
+            "title-ingame" : "Správy z hry",
+            "shop-title" : "Obchod Fortnite",
+            "next-shop" : "Ďalší obchod o",
+            "hours" : "hod",
+            "mins" : "min",
+            "secs" : "sek",
+            "reset-note" : "Mení sa každý deň o 00:00 UTC.",
+            "see-all" : "Zobraziť všetko:",
+            "see-all-items" : "vecí",
+            "yesterday" : "Včerajší obchod",
+            "longest-link" : "Najdlhšie čakanie",
+            "chip-items" : "vecí",
+            "chip-new" : "nových",
+            "chip-returning" : "sa vracia",
+            "error-shop" : "Dnešný obchod zatiaľ nie je dostupný. [Pozrite si stránku obchodu](/shop).",
+            "search-title" : "Nájdite akúkoľvek kozmetiku",
+            "search-text" : "Každý výstroj, emote a wrap v hre s kompletnou históriou obchodu a dátumom vydania.",
+            "search-label" : "Hľadať kozmetiku",
+            "search-button" : "Hľadať",
+            "title-live" : "Naživo vo Fortnite",
+            "updated" : "aktualizované",
+            "card-players" : "Hráči online",
+            "vs-yesterday" : "oproti včerajšku v tomto čase",
+            "card-in-match" : "v zápase",
+            "peak-48h" : "Maximum za 48 hodín",
+            "creator-share" : "na ostrovoch tvorcov",
+            "busiest-island" : "Najrušnejší ostrov:",
+            "48h-ago" : "pred 48 hodinami",
+            "now" : "teraz",
+            "today" : "dnes",
+            "empty-upcoming" : "Momentálne tu nie je nič nevydané.",
+            "link-upcoming" : "Všetko nevydané &rarr;",
+            "link-trending" : "Viac populárnych &rarr;",
+            "title-creative" : "Najrušnejšie ostrovy práve teraz",
+            "link-creative" : "Všetky mapy &rarr;",
+            "title-explore" : "Preskúmajte hru",
+            "explore-creative" : "Najhranejšie ostrovy s počtom hráčov naživo",
+            "explore-loot" : "Čo padá v jednotlivých režimoch a odkiaľ",
+            "explore-map" : "Truhlice, automaty, NPC a bossovia",
+            "explore-pass" : "Odmeny tejto sezóny, stránku po stránke",
+            "explore-quests" : "Týždenné, eventové a príbehové úlohy a XP, ktoré za ne získate",
+            "explore-updates" : "Čo zmenil každý patch a hotfix",
+            "explore-weapons" : "Poškodenie, kadencia a zásobník každej zbrane",
+            "explore-xp" : "Zostávajúce úrovne a potrebné XP na deň",
+            "link-news" : "Viac na fortnitenews.com",
+            "app-title" : "Už nezmeškáte žiadnu vec",
+            "app-text" : "Vyberte si kozmetiku, ktorú chcete, a aplikácia fnbr vám dá vedieť, hneď ako bude späť v obchode. K tomu denný obchod a odpočty priamo vo vašom telefóne.",
+            "app-ios" : "Stiahnuť pre iPhone",
+            "title-locker" : "Zo skrinky",
+            "shuffle" : "Zamiešať",
+            "cta-title" : "Čakáte na nejakú vec?",
+            "cta-text" : "Nastavte si pripomenutie a dáme vám vedieť v deň, keď bude späť v obchode.",
+            "cta-link" : "Nastaviť pripomenutia &rarr;",
             "error" : "Položky sa nedajú načítať. Skúste to znova o niekoľko minút.",
             "error-too-long" : "Trvá to dlhšie, ako sa očakávalo"
+        },
+        "filter" : {
+            "title" : "Kozmetika",
+            "line1" : "Nižšie je zoznam všetkých vecí, ktoré sú (alebo čoskoro budú) dostupné vo Fortnite: Battle Royale. Na spresnenie hľadania použite filtre a zoradenie.",
+            "loading" : "Načítavajú sa veci",
+            "searching" : "Vyhľadáva sa",
+            "controls" : {
+                "heading" : "Filter:",
+                "placeholder" : "Hľadať vec...",
+                "type" : "Typ veci",
+                "rarity" : "Vzácnosť",
+                "season" : "Sezóna",
+                "apply" : "Použiť &rarr;",
+                "sort" : {
+                    "heading" : "Zoradiť podľa",
+                    "release" : "Dátum vydania",
+                    "occurrences" : "Počet výskytov",
+                    "seen" : "Naposledy videné",
+                    "trending" : "Populárne",
+                    "asc-word" : "Podľa abecedy",
+                    "desc-word" : "Opačne",
+                    "asc-number" : "Najvyššie",
+                    "desc-number" : "Najnižšie",
+                    "asc-date" : "Najnovšie",
+                    "desc-date" : "Najstaršie",
+                    "asc-seen" : "Naposledy videné",
+                    "desc-seen" : "Najdlhšie čakanie"
+                }
+            },
+            "results" : {
+                "type" : "typ",
+                "rarity" : "vzácnosť",
+                "season" : "sezóna",
+                "all" : "Zobrazujú sa všetky [noun] z Fortnite ([number])",
+                "query" : "Zobrazené: [result] pre [query]",
+                "filter-start" : "Zobrazené: [result]",
+                "filter-end" : "filtre: [filters]",
+                "no-results" : "Týmto filtrom nezodpovedajú žiadne výsledky.",
+                "error-down-title" : "Zoznam kozmetiky teraz nie je dostupný",
+                "error-down-text" : "Nepodarilo sa pripojiť k vyhľadávacím serverom",
+                "error-misc-title" : "Vyhľadávanie sa nepodarilo dokončiť",
+                "error-timeout" : "Čas požiadavky vypršal",
+                "error-ratelimit" : "Príliš veľa požiadaviek, skúste to znova o chvíľu"
+            }
         },
         "shop" : {
             "title" : "Aktuálna Rotácia",
@@ -111,11 +327,33 @@
             },
             "yesterday" : {
                 "title" : "Včerajšia rotácia v obchode"
+            },
+            "vote" : {
+                "title" : "Čo si myslíte o tomto obchode?",
+                "line1" : "Resetuje sa denne o 00:00 UTC.",
+                "line2" : "Pred hlasovaním si prečítajte naše [zásady ochrany súkromia](/privacy)",
+                "choice" : {
+                    "up" : "Milujem ho!",
+                    "neutral" : "Nič moc.",
+                    "down" : "Neznášam ho."
+                },
+                "response" : {
+                    "success" : "Hlas zaznamenaný",
+                    "timeout" : "Požiadavka trvala príliš dlho a vypršala",
+                    "internal" : "Interná chyba",
+                    "failover" : "Požiadavka na [server] zlyhala, skúša sa predvolený...",
+                    "ratelimit" : "Príliš veľa požiadaviek, skúste to znova o chvíľu",
+                    "unavailable" : "Hlasovanie nie je dostupné, kým sa obchod v najbližšej minúte nezmení",
+                    "conflict" : "Hlasovať sa nedá, skúste to neskôr.",
+                    "bad-choice" : "Nerozpoznaný hlas",
+                    "no-data" : "Žiadne dostupné údaje - skúste to znova o chvíľu"
+                }
             }
         },
         "upcoming" : {
             "title" : "Nadchádzajúce Položky",
-            "line1" : "Všetky nevydané veci pre Fortnite Battle Royale."
+            "line1" : "Všetky nevydané veci pre Fortnite Battle Royale.",
+            "recent" : "Najnovšie prírastky <small class=\"text-muted\">Pridané za posledných 7 dní</small>"
         },
         "list" : {
             "title" : "List položiek",
@@ -143,14 +381,16 @@
         },
         "news" : {
             "title" : "Novinky",
-            "line1" : "Aktuálne in-game novinky od Epic Games. Aktualizujú sa každé 2 minúty."
+            "line1" : "Aktuálne in-game novinky od Epic Games. Aktualizujú sa každé 2 minúty.",
+            "error" : "Nepodarilo sa nám získať správy z Fortnite, čoskoro to skúsime znova.",
+            "more-ingame-button" : "Načítať staršie správy"
         },
         "randomiser" : {
             "title" : "Randomizér",
             "line1" : "Zvoľ si náhodnú výstroj z hociktorej dostupnej položky.",
             "chooseText" : "Klikne pre zvolenie",
             "randomise-all" : "Náhodne Všetko"
-	},
+        },
         "png" : {
             "title" : "Položka PNG",
             "line1" : "Prosíme aby ste poskytli uznanie fnbr.co, ak použijete tieto ktorékoľvek obrázky. Náhľad je zmenšený, stiahnite pre plnú veľkosť.",
@@ -176,6 +416,7 @@
                 "last-never" : "Naposledy videný: Nikdy",
                 "last-date" : "Naposledy videný:",
                 "occurrences" : "Výskyt:",
+                "introduced" : "Predstavené v:",
                 "reminder-count" : "Užívatelia s [upozornením](/reminders):",
                 "add-reminder" : "Pridať Pripomienku",
                 "remove-reminder" : "Vymazať Pripomienku",
@@ -197,7 +438,31 @@
                 "set" : "Nastaviť",
                 "set-name" : "Časť z [name]",
                 "popular-title" : "Dnešná Populárna Položka"
-            }
+            },
+                "reminder-count" : "Užívatelia s [upozornením](/reminders):",
+            "app-reminder-count" : "Používatelia s pripomenutiami v [našej aplikácii](/app):",
+                "add-reminder" : "Pridať Pripomienku",
+                "remove-reminder" : "Vymazať Pripomienku",
+                "has-reminders" : "Máte nastavenú pripomienku pre túto položku.",
+                "no-reminders" : "Pripomienky nie sú dostupné pre túto položku.",
+                "images" : "Obrázky",
+                "images-icon" : "Ikony",
+                "images-png" : "PNG",
+                "images-gallery" : "Galéria",
+                "images-featured" : "Vybrané",
+            "images-video" : "Pohľad v hre",
+                "occurrences-table" : {
+                    "title" : "Výskyt v obchode",
+                    "th-date" : "Dátum",
+                "th-days" : "Pred Dňami",
+                "today" : "Dnes"
+            },
+            "set" : "Set",
+                "set-name" : "Časť z [name]",
+            "promo" : "Propagačné obrázky",
+            "in-shop-today" : "Dnes v obchode",
+            "ingame-title" : "V hre",
+            "obtain" : "Ako ju získať:"
         },
         "account" : {
             "home" : {
@@ -267,6 +532,31 @@
                 "line1" : "Počas spracovania žiadosti sa vyskytla chyba, skúste to znova neskôr!",
                 "line2" : "Môžete sa pokúsiť znova prihlásiť [here](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "zostáva",
+            "playing" : "práve hrá",
+            "shop-resets" : "Obchod sa zmení o",
+            "update" : "Aktualizácia"
+        },
+        "search" : {
+            "placeholder" : "Hľadať vec...",
+            "searching" : "Vyhľadáva sa"
+        },
+        "sets" : {
+            "title" : "Sety vecí",
+            "line1" : "Všetky sety vecí vo Fortnite Battle Royale.",
+            "item-set" : "Set vecí"
+        },
+        "footer" : {
+            "about" : "Obchod Fortnite, všetka kozmetika v hre a živé čísla priamo z Fortnite, aktualizované počas celého dňa.",
+            "about-link" : "O nás",
+            "all-cosmetics" : "Všetka kozmetika",
+            "game" : "Hra",
+            "legal" : "Nie sme spojení s Epic Games. Časti použitých materiálov sú ochrannými známkami a/alebo autorskými dielami spoločnosti Epic Games, Inc.",
+            "privacy" : "Súkromie",
+            "shop-today" : "Dnešný obchod",
+            "unreleased" : "Nevydané"
         }
     }
 }

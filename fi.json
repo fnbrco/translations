@@ -35,25 +35,66 @@
                 "pet" : "Lemmikki",
                 "music" : "Musiikki",
                 "wrap" : "Wrap",
+                "lego-kit" : "LEGO-sarja",
+                "shoes" : "Kengät",
+                "sidekick" : "Apuri",
+                "aura" : "Aura",
+                "guitar" : "Kitara",
+                "bass" : "Basso",
+                "drums" : "Rummut",
+                "microphone" : "Mikrofoni",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Auton kori",
+                "car-decal" : "Auton tarra",
+                "car-wheels" : "Auton renkaat",
+                "car-trail" : "Auton vana",
+                "car-boost" : "Auton tehostin",
+                "banner" : "Lippu",
                 "bundle" : "Nippu",
                 "misc" : "Sekalaista"
             },
             "rarity" : {
+                "frozen" : "Jää",
+                "lava" : "Laava",
                 "legendary" : "Legendaarinen",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Pimeys",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Varjo",
                 "epic" : "Eeppinen",
                 "rare" : "Harvinainen",
                 "uncommon" : "Epätavallinen",
                 "common" : "Tavallinen"
             },
             "translationNotAvailable" : "valitettavasti tälle sivulle ei ole saatavilla käännöstä.",
-            "translationIncomplete" : "Kaikkia tämän sivun tekstiä ei käännetä"
+            "translationIncomplete" : "Kaikkia tämän sivun tekstiä ei käännetä",
+            "item-noun" : {
+                "singular" : "esine",
+                "plural" : "esineet"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "tulos",
+                "plural" : "tulosta"
+            }
         },
         "nav" : {
             "home" : "koti",
             "shop" : "kauppa",
+            "shop-current" : "nykyinen kauppa",
             "cosmetics" : {
                 "dropdown" : "cosmetics",
                 "upcoming" : "tuleva",
+                "sets" : "esinesetit",
+                "trending" : "suositut",
+                "predictions" : "ennusteet",
                 "list" : "lista",
                 "png" : "png",
                 "gallery" : "galleria",
@@ -61,6 +102,7 @@
                 "reminders" : "muistutukset",
                 "history" : "kaupan historia"
             },
+            "guideDropdown" : "opas",
             "news" : "uutiset",
             "modes" : "tilat",
             "randomiser" : "satunnnaistaja",
@@ -71,7 +113,10 @@
                 "privacy" : "yksityisyyskäytäntö",
                 "donate" : "Lahjoita",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobiilisovellus",
+                "more" : "lisää",
+                "advertise" : "mainosta"
             },
             "api" : "api",
             "account" : {
@@ -82,14 +127,190 @@
             "languagePicker" : {
                 "trigger" : "kieli",
                 "title" : "valitse kieli",
+                "currentLanguage" : "Käytät tällä hetkellä kieltä [language]",
+                "error" : "Virhe ladattaessa kielitiedostoa",
+                "authors" : "Kääntäneet:",
+                "cta" : "Vaihda kieleen [language] napsauttamalla",
+                "switching" : "Ladataan: [language]...",
+                "finished" : "Kielesi on vaihdettu!",
                 "currentlanguage" : "Käytät tällä hetkellä [language]."
+            },
+            "desc" : {
+                "about" : "ketkä pyörittävät fnbr.co:ta",
+                "api" : "kehitä meidän datallamme",
+                "app" : "fnbr puhelimessasi",
+                "battlepass" : "kaikki sivut ja palkinnot",
+                "changes" : "tasapainomuutokset ajan mittaan",
+                "compare" : "tilastot rinnakkain",
+                "countdown" : "kautta jäljellä",
+                "creative" : "pelatuimmat saaret",
+                "creators" : "suurimpien karttojen tekijät",
+                "discover" : "mitä peli nostaa esiin",
+                "history" : "kaikki aiemmat kaupat päivämäärittäin",
+                "infinite" : "saalis invaasiotason mukaan",
+                "items" : "kulutustavarat ja apuvälineet",
+                "list" : "kaikki kosmeettiset esineet suodattimilla",
+                "lootpool" : "mitä juuri nyt voi löytyä",
+                "players" : "pelaajia linjoilla, reaaliajassa",
+                "predictions" : "mikä voisi palata seuraavaksi",
+                "privacy" : "miten käsittelemme tietojasi",
+                "quests" : "viikko-, tapahtuma- ja tarinatehtävät",
+                "random" : "arvo satunnainen varustus",
+                "reminders" : "saat tiedon, kun esineet palaavat",
+                "rotation" : "päivän esinekauppa",
+                "sets" : "kosmeettiset esineet seteittäin",
+                "sprites" : "jokainen sprite ja mitä se tekee",
+                "translate" : "auta sivuston kääntämisessä",
+                "trending" : "juuri nyt katsotuimmat",
+                "upcoming" : "tiedostoissa, ei vielä julkaistu",
+                "updates" : "mitä mikäkin päivitys muutti",
+                "weapons" : "jokaisen aseen tilastot",
+                "xp" : "suunnittele tasosi"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "vahvistukset ja heikennykset",
+                "compare" : "vertaile aseita",
+                "countdown" : "kauden lähtölaskenta",
+                "creative" : "creative-kartat",
+                "creators" : "tekijät",
+                "discover" : "discover-välilehti",
+                "infinite" : "loputtomat pelit",
+                "items" : "parannus ja välineet",
+                "lootpool" : "saalisvalikoima",
+                "map" : "interaktiivinen kartta",
+                "players" : "pelaajamäärä",
+                "quests" : "tehtävät",
+                "sprites" : "spritet",
+                "updates" : "päivitykset ja muutosloki",
+                "weapons" : "kaikki aseet",
+                "xp" : "XP-laskuri",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "kartta",
+                    "season" : "kausi",
+                    "weapons" : "aseet"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Tervetuloa",
+            "line1-welcome" : "fnbr.co on epävirallinen Fortnite: Battle Royalen kosmeettisten esineiden hakemisto.",
+            "line2-welcome" : "Katso [nykyinen esinekauppa](/shop), luettelo [kaikista saatavilla olevista kosmeettisista esineistä](/cosmetics) ja paljon muuta.",
+            "title-countdown" : "Esinekauppa vaihtuu:",
+            "link-countdown" : "Katso esinekauppa &rarr;",
             "title-upcoming" : "Tulevat tavarat",
+            "line1-upcoming" : "Uusimmat löydöt pelitiedostoista, odotettavissa tulevassa päivityksessä.",
+            "line2-upcoming" : "Niitä ei välttämättä ole vielä julkaistu, mutta niiden pitäisi tulla jossain tulevassa päivityksessä.",
+            "error-upcoming" : "Julkaisemattomia esineitä ei voi ladata juuri nyt. Yritä hetken kuluttua uudelleen.",
+            "button-upcoming" : "Näytä kaikki julkaisemattomat esineet &rarr;",
+            "title-trending" : "Suositut",
+            "line1-trending" : "Esineet, joille on viime aikoina asetettu eniten muistutuksia sovelluksessamme.",
+            "error-trending" : "Suosittuja esineitä ei voi ladata juuri nyt. Yritä hetken kuluttua uudelleen.",
+            "button-trending" : "Näytä lisää suosittuja esineitä &rarr;",
             "title-all" : "Kaikki tavarat",
+            "line1-all" : "Meillä on luettelo kaikista Fortnite: Battle Royalen esineistä. Voit hakea ja suodattaa niitä omalla sivullaan [täällä](/list).",
+            "button-all" : "Kaikki kosmeettiset esineet &rarr;",
+            "title-news" : "Uusimmat uutiset",
+            "title-ingame" : "Pelin uutiset",
+            "shop-title" : "Fortniten esinekauppa",
+            "next-shop" : "Seuraava kauppa",
+            "hours" : "tuntia",
+            "mins" : "min",
+            "secs" : "s",
+            "reset-note" : "Vaihtuu joka päivä klo 00:00 UTC.",
+            "see-all" : "Näytä kaikki",
+            "see-all-items" : "esinettä",
+            "yesterday" : "Eilinen kauppa",
+            "longest-link" : "Pisimmät odotukset",
+            "chip-items" : "esinettä",
+            "chip-new" : "uutta",
+            "chip-returning" : "palannutta",
+            "error-shop" : "Päivän kauppa ei ole vielä saatavilla. [Katso kaupan sivu](/shop).",
+            "search-title" : "Etsi mikä tahansa kosmeettinen esine",
+            "search-text" : "Kaikki pelin asut, emotet ja wrapit sekä niiden koko kauppahistoria ja julkaisupäivä.",
+            "search-label" : "Hae kosmeettisia esineitä",
+            "search-button" : "Hae",
+            "title-live" : "Fortnite juuri nyt",
+            "updated" : "päivitetty",
+            "card-players" : "Pelaajia linjoilla",
+            "vs-yesterday" : "verrattuna eiliseen samaan aikaan",
+            "card-in-match" : "ottelussa",
+            "peak-48h" : "48 tunnin huippu",
+            "creator-share" : "Creator-saarilla",
+            "busiest-island" : "Vilkkain saari:",
+            "48h-ago" : "48 tuntia sitten",
+            "now" : "nyt",
+            "today" : "tänään",
+            "empty-upcoming" : "Julkaisemattomia esineitä ei ole juuri nyt.",
+            "link-upcoming" : "Kaikki julkaisemattomat &rarr;",
+            "link-trending" : "Lisää suosittuja &rarr;",
+            "title-creative" : "Vilkkaimmat saaret juuri nyt",
+            "link-creative" : "Kaikki kartat &rarr;",
+            "title-explore" : "Tutustu peliin",
+            "explore-creative" : "Pelatuimmat saaret ja reaaliaikaiset pelaajamäärät",
+            "explore-loot" : "Mitä kustakin pelitilasta löytyy ja mistä",
+            "explore-map" : "Arkut, myyntiautomaatit, NPC:t ja pomot",
+            "explore-pass" : "Tämän kauden palkinnot sivu sivulta",
+            "explore-quests" : "Viikko-, tapahtuma- ja tarinatehtävät ja niistä saatava XP",
+            "explore-updates" : "Mitä mikäkin päivitys ja korjaus muutti",
+            "explore-weapons" : "Jokaisen aseen vahinko, tulinopeus ja lipas",
+            "explore-xp" : "Jäljellä olevat tasot ja päivässä tarvittava XP",
+            "link-news" : "Lisää osoitteessa fortnitenews.com",
+            "app-title" : "Älä missaa yhtään esinettä",
+            "app-text" : "Valitse haluamasi kosmeettiset esineet, niin fnbr-sovellus ilmoittaa heti, kun ne ovat taas kaupassa. Lisäksi päivän kauppa ja lähtölaskennat puhelimessasi.",
+            "app-ios" : "Lataa iPhonelle",
+            "title-locker" : "Pukukaapista",
+            "shuffle" : "Sekoita",
+            "cta-title" : "Odotatko jotain esinettä?",
+            "cta-text" : "Aseta muistutus, niin kerromme sinä päivänä, kun se on taas kaupassa.",
+            "cta-link" : "Aseta muistutuksia &rarr;",
             "error" : "Kohteita ei voi hakea, yritä uudelleen hetken kuluttua.",
             "error-too-long" : "Tämä kestää odotettua kauemmin"
+        },
+        "filter" : {
+            "title" : "Kosmeettiset esineet",
+            "line1" : "Alla on luettelo kaikista esineistä, jotka ovat nyt (tai pian) saatavilla Fortnite: Battle Royalessa. Tarkenna hakua suodattimilla ja lajittelulla.",
+            "loading" : "Ladataan esineitä",
+            "searching" : "Haetaan",
+            "controls" : {
+                "heading" : "Suodatin:",
+                "placeholder" : "Hae esinettä...",
+                "type" : "Esineen tyyppi",
+                "rarity" : "Harvinaisuus",
+                "season" : "Kausi",
+                "apply" : "Käytä &rarr;",
+                "sort" : {
+                    "heading" : "Lajittele",
+                    "release" : "Julkaisupäivä",
+                    "occurrences" : "Esiintymiset",
+                    "seen" : "Viimeksi nähty",
+                    "trending" : "Suositut",
+                    "asc-word" : "Aakkosjärjestys",
+                    "desc-word" : "Käänteinen",
+                    "asc-number" : "Suurin",
+                    "desc-number" : "Pienin",
+                    "asc-date" : "Uusin",
+                    "desc-date" : "Vanhin",
+                    "asc-seen" : "Viimeisin",
+                    "desc-seen" : "Pisin odotus"
+                }
+            },
+            "results" : {
+                "type" : "tyyppi",
+                "rarity" : "harvinaisuus",
+                "season" : "kausi",
+                "all" : "Näytetään kaikki Fortniten [noun] ([number])",
+                "query" : "Näytetään [result] haulle [query]",
+                "filter-start" : "Näytetään [result]",
+                "filter-end" : "suodattimet: [filters]",
+                "no-results" : "Suodattimia vastaavia tuloksia ei löytynyt.",
+                "error-down-title" : "Kosmeettisten esineiden selain ei ole juuri nyt käytettävissä",
+                "error-down-text" : "Hakupalvelimiin ei saada yhteyttä",
+                "error-misc-title" : "Hakua ei voitu suorittaa loppuun",
+                "error-timeout" : "Pyyntö aikakatkaistiin",
+                "error-ratelimit" : "Liian monta pyyntöä, yritä hetken kuluttua uudelleen"
+            }
         },
         "shop" : {
             "title" : "Nykyinen kierto",
@@ -104,11 +325,36 @@
                 "wordyFormat" : "[number] [noun]",
                 "hour-singular" : "hour",
                 "hours-plural" : "hours"
+            },
+            "yesterday" : {
+                "title" : "Eilinen kauppa"
+            },
+            "vote" : {
+                "title" : "Mitä mieltä olet tästä kaupasta?",
+                "line1" : "Tämä nollautuu päivittäin klo 00:00 UTC.",
+                "line2" : "Lue [tietosuojakäytäntömme](/privacy) ennen äänestämistä",
+                "choice" : {
+                    "up" : "Loistava!",
+                    "neutral" : "Ihan ok.",
+                    "down" : "Surkea."
+                },
+                "response" : {
+                    "success" : "Ääni tallennettu",
+                    "timeout" : "Pyyntö kesti liian kauan ja aikakatkaistiin",
+                    "internal" : "Sisäinen virhe",
+                    "failover" : "Pyyntö palvelimelle [server] epäonnistui, yritetään oletuspalvelinta...",
+                    "ratelimit" : "Liian monta pyyntöä, yritä hetken kuluttua uudelleen",
+                    "unavailable" : "Äänestys ei ole käytettävissä ennen kuin kauppa vaihtuu seuraavan minuutin aikana",
+                    "conflict" : "Äänestäminen ei onnistu, yritä myöhemmin uudelleen.",
+                    "bad-choice" : "Ääntä ei tunnistettu",
+                    "no-data" : "Tietoja ei ole saatavilla - yritä hetken kuluttua uudelleen"
+                }
             }
         },
         "upcoming" : {
             "title" : "Upcoming Cosmetics",
-            "line1" : "Kaikki julkaisemattomat kohteet Fortnite Battle Royalessa."
+            "line1" : "Kaikki julkaisemattomat kohteet Fortnite Battle Royalessa.",
+            "recent" : "Viimeisimmät lisäykset <small class=\"text-muted\">Lisätty viimeisten 7 päivän aikana</small>"
         },
         "list" : {
             "title" : "Cosmetics Luettelo",
@@ -146,7 +392,69 @@
             "chooseText" : "valitse napsauttamalla",
             "randomise-all" : "Satunnaista Kaikki"
         },
+        "item" : {
+            "unreleased" : "Julkaisematon",
+            "description" : "Kuvaus",
+        "history" : {
+                "title" : "Kauppahistoria",
+                "release-never" : "Tämä esine ei ole ollut esinekaupassa.",
+                "release-date" : "Ensimmäisen kerran nähty",
+                "last-never" : "Viimeksi nähty: Ei koskaan",
+                "last-date" : "Viimeksi nähty:",
+                "occurrences" : "Esiintymiset",
+                "introduced" : "Julkaistu:"
+            },
+            "reminder-count" : "Käyttäjiä, joilla on [muistutus](/reminders) Discordissa:",
+            "app-reminder-count" : "Käyttäjiä, joilla on muistutus [sovelluksessamme](/app):",
+            "add-reminder" : "Lisää muistutus",
+            "remove-reminder" : "Poista muistutus",
+            "has-reminders" : "Sinulla on muistutus tälle esineelle.",
+            "no-reminders" : "Muistutukset eivät ole käytettävissä tälle esineelle.",
+            "images" : "Kuvat",
+            "images-icon" : "Kuvake",
+            "images-png" : "PNG",
+            "images-gallery" : "Galleria",
+            "images-featured" : "Esittelykuva",
+            "images-video" : "Näkymä pelissä",
+            "occurrences-table" : {
+                "title" : "Esiintymiset kaupassa",
+                "th-date" : "Päivämäärä",
+                "th-days" : "Päivää sitten",
+                "today" : "Tänään"
+            },
+            "set" : "Setti",
+            "set-name" : "Osa settiä [name]",
+            "promo" : "Mainoskuvat",
+            "in-shop-today" : "Kaupassa tänään",
+            "ingame-title" : "Pelissä",
+            "obtain" : "Näin saat sen:"
+        },
         "account" : {
+        "home" : {
+                "title" : "fnbr.co-tilisi",
+                "error" : "Tilitietojesi lataamisessa meni jokin vikaan, yritä myöhemmin uudelleen.",
+                "info" : {
+                    "title" : "Tiedot",
+                    "line1" : "Olet kirjautunut palvelulla [provider] käyttäjänä [username]",
+                    "line2-api-yes" : "Sinulla on [API-käyttöoikeus](/api/docs)",
+                    "line2-api-no" : "Sinulla ei ole API-käyttöoikeutta."
+                },
+                "migration" : {
+                    "title" : "Vanhat tilit",
+                    "waiting-line1" : "Olemme siirtyneet käyttämään kirjautumiseen Discordia.",
+                    "waiting-line2" : "Jos sinulla on tili vuodelta 2018, sinun on kirjauduttava sillä, jotta se voidaan yhdistää tähän tiliin",
+                    "twitter-line1" : "Olemme siirtyneet käyttämään kirjautumiseen Discordia. Käytät tällä hetkellä vanhaa tiliä, jonka toiminnot ovat rajalliset ja joka saatetaan poistaa käytöstä tulevaisuudessa.",
+                    "twitter-line2" : "Siirry Discord-tiliin napsauttamalla alla olevaa painiketta"
+                },
+                "ratings" : {
+                    "title" : "Arviot",
+                    "none" : "Sinulla ei ole arvioita."
+                },
+                "destroy" : {
+                    "title" : "Poista tili",
+                    "line1" : "Jos et enää halua tiliäsi, voit poistaa sen ja kaikki sen tiedot [täällä](/account/destroy)"
+                }
+            },
             "oauth" : {
                 "title" : "kirjaudu sisään fnbr.co",
                 "discord-button" : "kirjaudu Discordilla",
@@ -159,6 +467,7 @@
                 "line1" : "Olet kirjautunut sisään discordilla, jotta voit olla vuorovaikutuksessa muiden sivustomme käyttäjien kanssa",
                 "nameTaken" : "sinun nimesi [attemptedName] on ottanut toinen käyttäjä, olemme lisänneet siihen Discord-syrjintääsi ja ehdottaa, että käytät sitä.",
                 "randomName" : "sinun nimesi [attemptedName] on toisen käyttäjän ottama, emme pystyneet luomaan ainutkertaista nimeä käyttämällä Discord-syrjintää.",
+                "form-username" : "Käyttäjänimi",
                 "form-name" : "nimi",
                 "form-criteria" : "Valitse käyttäjätunnus, jonka pituus on 2 - 32 merkkiä ja joka voi sisältää aakkosnumeerisia merkkejä sekä alaviivoja ja väliviivoja.",
                 "button-text" : "Aseta käyttäjänimi"
@@ -189,6 +498,31 @@
                 "line1" : "Jotain meni vikaan pyyntösi käsittelyn aikana, yritä myöhemmin uudelleen!",
                 "line2" : "voit yrittää kirjautua uudelleen tästä [here](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "jäljellä",
+            "playing" : "pelaa nyt",
+            "shop-resets" : "Kauppa vaihtuu",
+            "update" : "Päivitys"
+        },
+        "search" : {
+            "placeholder" : "Hae esinettä...",
+            "searching" : "Haetaan"
+        },
+        "sets" : {
+            "title" : "Esinesetit",
+            "line1" : "Kaikki Fortnite Battle Royalen esinesetit.",
+            "item-set" : "Esinesetti"
+        },
+        "footer" : {
+            "about" : "Fortniten esinekauppa, kaikki pelin kosmeettiset esineet ja reaaliaikaiset luvut suoraan Fortnitesta, päivitettynä pitkin päivää.",
+            "about-link" : "Tietoa meistä",
+            "all-cosmetics" : "Kaikki kosmeettiset esineet",
+            "game" : "Peli",
+            "legal" : "Ei yhteyttä Epic Gamesiin. Osa käytetystä materiaalista on Epic Games, Inc:n tavaramerkkejä ja/tai tekijänoikeudella suojattuja teoksia.",
+            "privacy" : "Tietosuoja",
+            "shop-today" : "Päivän kauppa",
+            "unreleased" : "Julkaisemattomat"
         }
     }
 }

@@ -35,25 +35,66 @@
                 "pet" : "Vật nuôi",
                 "music" : "Âm nhạc",
                 "wrap" : "Bọc",
+                "lego-kit" : "Bộ LEGO",
+                "shoes" : "Giày",
+                "sidekick" : "Bạn đồng hành",
+                "aura" : "Hào quang",
+                "guitar" : "Guitar",
+                "bass" : "Bass",
+                "drums" : "Trống",
+                "microphone" : "Micro",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Thân xe",
+                "car-decal" : "Đề can xe",
+                "car-wheels" : "Bánh xe",
+                "car-trail" : "Vệt xe",
+                "car-boost" : "Tăng tốc xe",
+                "banner" : "Biểu ngữ",
                 "bundle" : "Bundle",
                 "misc" : "Misc"
             },
             "rarity" : {
+                "frozen" : "Băng giá",
+                "lava" : "Dung nham",
                 "legendary" : "Huyền Thoại",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
+                "dark" : "Bóng tối",
+                "marvel" : "Marvel",
+                "dc" : "DC",
+                "star_wars" : "Star Wars",
+                "gaming_legends" : "Gaming Legends",
+                "icon_series" : "Icon Series",
+                "slurp" : "Slurp",
+                "shadow" : "Bóng đêm",
                 "epic" : "Sử Thi",
                 "rare" : "Hiếm Hoi",
                 "uncommon" : "Không Phổ Biến",
                 "common" : "Không Đáng Gía"
             },
             "translationNotAvailable" : "Thật không may, không có bản dịch có sẵn cho trang này.",
-            "translationIncomplete" : "Không phải tất cả văn bản trên trang này sẽ được dịch"
+            "translationIncomplete" : "Không phải tất cả văn bản trên trang này sẽ được dịch",
+            "item-noun" : {
+                "singular" : "vật phẩm",
+                "plural" : "vật phẩm"
+            },
+            "result-noun" : {
+                "format" : "[number] [noun]",
+                "singular" : "kết quả",
+                "plural" : "kết quả"
+            }
         },
         "nav" : {
             "home" : "nhà",
             "shop" : "cửa tiệm",
+            "shop-current" : "cửa hàng hiện tại",
             "cosmetics" : {
                 "dropdown" : "mỹ phẩm",
                 "upcoming" : "sắp tới",
+                "sets" : "bộ vật phẩm",
+                "trending" : "thịnh hành",
+                "predictions" : "dự đoán",
                 "list" : "danh sách",
                 "png" : "png",
                 "gallery" : "bộ sưu tập",
@@ -61,16 +102,21 @@
                 "reminders" : "người nhắc lại",
                 "history" : "lịch sử cửa hàng"
             },
+            "guideDropdown" : "hướng dẫn",
             "news" : "tin tức",
             "modes" : "âm pháp",
             "randomiser" : "ngẫu nhiên",
             "about" : {
                 "dropdown" : "trong khoảng",
+                "translate" : "dịch",
                 "about" : "về fnbr.co",
                 "privacy" : "chính sách bảo mật",
                 "donate" : "Tặng",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "ứng dụng di động",
+                "more" : "thêm",
+                "advertise" : "quảng cáo"
             },
             "api" : "api",
             "account" : {
@@ -79,15 +125,191 @@
                 "logout" : "đăng xuất"
             },
             "languagePicker" : {
+                "trigger" : "ngôn ngữ",
                 "title" : "Chọn Ngôn Ngữ",
-                "currentLanguage" : "Bạn hiện đang sử dụng [language]."
+                "currentLanguage" : "Bạn hiện đang sử dụng [language].",
+                "error" : "Lỗi khi tải tệp ngôn ngữ",
+                "authors" : "Người dịch:",
+                "cta" : "Nhấp để chuyển sang [language]",
+                "switching" : "Đang tải [language]...",
+                "finished" : "Ngôn ngữ của bạn đã được thay đổi!"
+            },
+            "desc" : {
+                "about" : "ai điều hành fnbr.co",
+                "api" : "phát triển với dữ liệu của chúng tôi",
+                "app" : "fnbr trên điện thoại của bạn",
+                "battlepass" : "mọi trang và phần thưởng",
+                "changes" : "thay đổi cân bằng theo thời gian",
+                "compare" : "so sánh chỉ số cạnh nhau",
+                "countdown" : "thời gian còn lại của mùa này",
+                "creative" : "những hòn đảo được chơi nhiều nhất",
+                "creators" : "ai tạo ra những bản đồ lớn nhất",
+                "discover" : "những gì trò chơi đang giới thiệu",
+                "history" : "mọi cửa hàng trước đây, theo ngày",
+                "infinite" : "chiến lợi phẩm theo cấp xâm lược",
+                "items" : "vật phẩm tiêu hao và tiện ích",
+                "list" : "mọi mỹ phẩm, có bộ lọc",
+                "lootpool" : "những gì có thể rơi ra lúc này",
+                "players" : "người chơi trực tuyến, trực tiếp",
+                "predictions" : "những gì có thể sắp trở lại",
+                "privacy" : "cách chúng tôi xử lý dữ liệu của bạn",
+                "quests" : "nhiệm vụ hằng tuần, sự kiện và cốt truyện",
+                "random" : "tạo một bộ trang bị ngẫu nhiên",
+                "reminders" : "được báo khi vật phẩm trở lại",
+                "rotation" : "cửa hàng vật phẩm hôm nay",
+                "sets" : "mỹ phẩm được nhóm theo bộ",
+                "sprites" : "mọi sprite và tác dụng của chúng",
+                "translate" : "giúp dịch trang web",
+                "trending" : "được xem nhiều nhất lúc này",
+                "upcoming" : "có trong tệp, chưa phát hành",
+                "updates" : "những thay đổi của từng bản cập nhật",
+                "weapons" : "chỉ số của mọi vũ khí",
+                "xp" : "lên kế hoạch cấp độ của bạn"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "tăng &amp; giảm sức mạnh",
+                "compare" : "so sánh vũ khí",
+                "countdown" : "đếm ngược mùa",
+                "creative" : "bản đồ creative",
+                "creators" : "nhà sáng tạo",
+                "discover" : "thẻ khám phá",
+                "infinite" : "lượt chơi vô tận",
+                "items" : "hồi máu &amp; dụng cụ",
+                "lootpool" : "danh sách chiến lợi phẩm",
+                "map" : "bản đồ tương tác",
+                "players" : "số người chơi",
+                "quests" : "nhiệm vụ",
+                "sprites" : "sprite",
+                "updates" : "cập nhật &amp; ghi chú bản vá",
+                "weapons" : "tất cả vũ khí",
+                "xp" : "công cụ tính XP",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "bản đồ",
+                    "season" : "mùa",
+                    "weapons" : "vũ khí"
+                }
             }
         },
         "home" : {
+            "title-welcome" : "Chào mừng",
+            "line1-welcome" : "fnbr.co là danh mục mỹ phẩm không chính thức của Fortnite: Battle Royale.",
+            "line2-welcome" : "Xem [cửa hàng vật phẩm hiện tại](/shop), danh sách [tất cả mỹ phẩm hiện có](/cosmetics) và nhiều hơn nữa.",
+            "title-countdown" : "Cửa hàng vật phẩm đổi sau:",
+            "link-countdown" : "Xem cửa hàng vật phẩm &rarr;",
             "title-upcoming" : "Các Mặt Hàng Sắp Tới",
+            "line1-upcoming" : "Những phát hiện mới nhất trong tệp trò chơi, dự kiến có trong bản cập nhật sắp tới.",
+            "line2-upcoming" : "Chúng có thể chưa được phát hành, nhưng sẽ có trong một bản cập nhật sau này.",
+            "error-upcoming" : "Hiện không thể tải các vật phẩm chưa phát hành. Vui lòng thử lại sau giây lát.",
+            "button-upcoming" : "Xem tất cả vật phẩm chưa phát hành &rarr;",
+            "title-trending" : "Thịnh hành",
+            "line1-trending" : "Những vật phẩm được đặt nhiều lời nhắc nhất gần đây trên ứng dụng của chúng tôi.",
+            "error-trending" : "Hiện không thể tải các vật phẩm thịnh hành. Vui lòng thử lại sau giây lát.",
+            "button-trending" : "Xem thêm vật phẩm thịnh hành &rarr;",
             "title-all" : "Tất Cả Món Đồ",
+            "line1-all" : "Chúng tôi có danh sách mọi vật phẩm trong Fortnite: Battle Royale. Bạn có thể tìm kiếm hoặc lọc trên một trang riêng, [tại đây](/list).",
+            "button-all" : "Tất cả mỹ phẩm &rarr;",
+            "title-news" : "Tin mới nhất",
+            "title-ingame" : "Tin tức trong trò chơi",
+            "shop-title" : "Cửa hàng vật phẩm Fortnite",
+            "next-shop" : "Cửa hàng tiếp theo sau",
+            "hours" : "giờ",
+            "mins" : "phút",
+            "secs" : "giây",
+            "reset-note" : "Đổi mới mỗi ngày lúc 00:00 UTC.",
+            "see-all" : "Xem tất cả",
+            "see-all-items" : "vật phẩm",
+            "yesterday" : "Cửa hàng hôm qua",
+            "longest-link" : "Chờ đợi lâu nhất",
+            "chip-items" : "vật phẩm",
+            "chip-new" : "mới",
+            "chip-returning" : "trở lại",
+            "error-shop" : "Cửa hàng hôm nay chưa sẵn sàng. [Xem trang cửa hàng](/shop).",
+            "search-title" : "Tìm bất kỳ mỹ phẩm nào",
+            "search-text" : "Mọi trang phục, biểu hiện cảm xúc và bọc trong trò chơi, kèm toàn bộ lịch sử cửa hàng và ngày phát hành.",
+            "search-label" : "Tìm mỹ phẩm",
+            "search-button" : "Tìm kiếm",
+            "title-live" : "Trực tiếp trong Fortnite",
+            "updated" : "đã cập nhật",
+            "card-players" : "Người chơi trực tuyến",
+            "vs-yesterday" : "so với giờ này hôm qua",
+            "card-in-match" : "trong trận",
+            "peak-48h" : "Cao nhất trong 48 giờ",
+            "creator-share" : "trên đảo của nhà sáng tạo",
+            "busiest-island" : "Hòn đảo đông nhất:",
+            "48h-ago" : "48 giờ trước",
+            "now" : "bây giờ",
+            "today" : "hôm nay",
+            "empty-upcoming" : "Hiện không có gì chưa phát hành.",
+            "link-upcoming" : "Tất cả vật phẩm chưa phát hành &rarr;",
+            "link-trending" : "Xem thêm thịnh hành &rarr;",
+            "title-creative" : "Những hòn đảo đông nhất lúc này",
+            "link-creative" : "Tất cả bản đồ &rarr;",
+            "title-explore" : "Khám phá trò chơi",
+            "explore-creative" : "Những hòn đảo được chơi nhiều nhất, với số người chơi trực tiếp",
+            "explore-loot" : "Những gì rơi ra trong từng chế độ, và từ đâu",
+            "explore-map" : "Rương, máy bán hàng, NPC và trùm",
+            "explore-pass" : "Phần thưởng của mùa này, theo từng trang",
+            "explore-quests" : "Nhiệm vụ hằng tuần, sự kiện, cốt truyện và lượng XP nhận được",
+            "explore-updates" : "Những thay đổi của từng bản vá và bản sửa nóng",
+            "explore-weapons" : "Sát thương, tốc độ bắn và băng đạn của mọi vũ khí",
+            "explore-xp" : "Số cấp còn lại và lượng XP cần mỗi ngày",
+            "link-news" : "Xem thêm tại fortnitenews.com",
+            "app-title" : "Không bỏ lỡ vật phẩm nào",
+            "app-text" : "Chọn những mỹ phẩm bạn muốn và ứng dụng fnbr sẽ báo ngay khi chúng trở lại cửa hàng. Kèm theo cửa hàng mỗi ngày và đồng hồ đếm ngược trên điện thoại của bạn.",
+            "app-ios" : "Tải cho iPhone",
+            "title-locker" : "Từ tủ đồ",
+            "shuffle" : "Xáo trộn",
+            "cta-title" : "Bạn đang chờ một vật phẩm?",
+            "cta-text" : "Đặt lời nhắc và chúng tôi sẽ báo cho bạn vào ngày nó trở lại cửa hàng.",
+            "cta-link" : "Đặt lời nhắc &rarr;",
             "error" : "Không thể truy xuất các mục, vui lòng thử lại sau vài phút.",
             "error-too-long" : "Việc này mất nhiều thời gian hơn dự kiến"
+        },
+        "filter" : {
+            "title" : "Mỹ phẩm",
+            "line1" : "Dưới đây là danh sách mọi vật phẩm hiện có (hoặc sắp có) trong Fortnite: Battle Royale. Hãy dùng bộ lọc và sắp xếp để thu hẹp tìm kiếm.",
+            "loading" : "Đang tải danh sách vật phẩm",
+            "searching" : "Đang tìm kiếm",
+            "controls" : {
+                "heading" : "Bộ lọc:",
+                "placeholder" : "Tìm một vật phẩm...",
+                "type" : "Loại vật phẩm",
+                "rarity" : "Độ hiếm",
+                "season" : "Mùa",
+                "apply" : "Áp dụng &rarr;",
+                "sort" : {
+                    "heading" : "Sắp xếp theo",
+                    "release" : "Ngày phát hành",
+                    "occurrences" : "Số lần xuất hiện",
+                    "seen" : "Lần cuối xuất hiện",
+                    "trending" : "Thịnh hành",
+                    "asc-word" : "Theo bảng chữ cái",
+                    "desc-word" : "Đảo ngược",
+                    "asc-number" : "Cao nhất",
+                    "desc-number" : "Thấp nhất",
+                    "asc-date" : "Mới nhất",
+                    "desc-date" : "Cũ nhất",
+                    "asc-seen" : "Gần đây nhất",
+                    "desc-seen" : "Chờ lâu nhất"
+                }
+            },
+            "results" : {
+                "type" : "loại",
+                "rarity" : "độ hiếm",
+                "season" : "mùa",
+                "all" : "Hiển thị tất cả [number] [noun] Fortnite",
+                "query" : "Hiển thị [result] khớp với [query]",
+                "filter-start" : "Hiển thị [result]",
+                "filter-end" : "lọc theo [filters]",
+                "no-results" : "Không có kết quả nào khớp với bộ lọc.",
+                "error-down-title" : "Hiện không thể duyệt mỹ phẩm",
+                "error-down-text" : "Không thể kết nối với máy chủ tìm kiếm",
+                "error-misc-title" : "Không thể hoàn tất tìm kiếm",
+                "error-timeout" : "Yêu cầu đã hết thời gian chờ",
+                "error-ratelimit" : "Quá nhiều yêu cầu, vui lòng thử lại sau giây lát"
+            }
         },
         "shop" : {
             "title" : "Hiện Tại Vòng Xoay",
@@ -102,11 +324,36 @@
                 "wordyFormat" : "[number] [noun]",
                 "hour-singular" : "giờ",
                 "hours-plural" : "giờ"
+            },
+            "yesterday" : {
+                "title" : "Cửa hàng hôm qua"
+            },
+            "vote" : {
+                "title" : "Bạn nghĩ gì về cửa hàng này?",
+                "line1" : "Được đặt lại mỗi ngày lúc 00:00 UTC.",
+                "line2" : "Hãy xem [chính sách bảo mật](/privacy) của chúng tôi trước khi bình chọn",
+                "choice" : {
+                    "up" : "Tuyệt vời!",
+                    "neutral" : "Cũng được.",
+                    "down" : "Không thích."
+                },
+                "response" : {
+                    "success" : "Đã ghi nhận bình chọn",
+                    "timeout" : "Yêu cầu mất quá nhiều thời gian và đã hết hạn",
+                    "internal" : "Lỗi nội bộ",
+                    "failover" : "Yêu cầu tới [server] thất bại, đang thử lại với máy chủ mặc định...",
+                    "ratelimit" : "Quá nhiều yêu cầu, vui lòng thử lại sau giây lát",
+                    "unavailable" : "Không thể bình chọn cho đến khi cửa hàng thay đổi trong phút tới",
+                    "conflict" : "Không thể bình chọn, vui lòng thử lại sau.",
+                    "bad-choice" : "Không nhận ra bình chọn",
+                    "no-data" : "Không có dữ liệu - vui lòng thử lại sau giây lát"
+                }
             }
         },
         "upcoming" : {
             "title" : "Mỹ phẩm sắp tới",
-            "line1" : "Tất cả các vật phẩm chưa được phát hành trong Fortnite Battle Royale."
+            "line1" : "Tất cả các vật phẩm chưa được phát hành trong Fortnite Battle Royale.",
+            "recent" : "Mới thêm gần đây <small class=\"text-muted\">Được thêm trong 7 ngày qua</small>"
         },
         "list" : {
             "title" : "Danh sách mỹ phẩm",
@@ -134,7 +381,9 @@
         },
         "news" : {
             "title" : "Tin tức",
-            "line1" : "Nguồn cấp tin tức trong trò chơi hiện tại từ Epic Games. Cập nhật cứ sau 2 phút."
+            "line1" : "Nguồn cấp tin tức trong trò chơi hiện tại từ Epic Games. Cập nhật cứ sau 2 phút.",
+            "error" : "Chúng tôi không thể lấy tin tức từ Fortnite, chúng tôi sẽ sớm thử lại.",
+            "more-ingame-button" : "Tải tin cũ hơn"
         },
         "randomiser" : {
             "title" : "Ngẫu nhiên",
@@ -142,13 +391,75 @@
             "chooseText" : "Nhấn vào đây để chọn",
             "randomise-all" : "Ngẫu nhiên tất cả"
         },
+        "item" : {
+            "unreleased" : "Chưa phát hành",
+            "description" : "Mô tả",
+        "history" : {
+                "title" : "Lịch sử cửa hàng",
+                "release-never" : "Vật phẩm này chưa từng có trong cửa hàng.",
+                "release-date" : "Lần đầu xuất hiện",
+                "last-never" : "Lần cuối xuất hiện: Chưa từng",
+                "last-date" : "Lần cuối xuất hiện:",
+                "occurrences" : "Số lần xuất hiện",
+                "introduced" : "Ra mắt trong:"
+            },
+            "reminder-count" : "Người dùng có [lời nhắc](/reminders) trên Discord:",
+            "app-reminder-count" : "Người dùng có lời nhắc trên [ứng dụng của chúng tôi](/app):",
+            "add-reminder" : "Thêm lời nhắc",
+            "remove-reminder" : "Xóa lời nhắc",
+            "has-reminders" : "Bạn đã đặt lời nhắc cho vật phẩm này.",
+            "no-reminders" : "Không thể đặt lời nhắc cho vật phẩm này.",
+            "images" : "Hình ảnh",
+            "images-icon" : "Biểu tượng",
+            "images-png" : "PNG",
+            "images-gallery" : "Thư viện",
+            "images-featured" : "Nổi bật",
+            "images-video" : "Hình ảnh trong trò chơi",
+            "occurrences-table" : {
+                "title" : "Lịch sử cửa hàng",
+                "th-date" : "Ngày",
+                "th-days" : "Số ngày trước",
+                "today" : "Hôm nay"
+            },
+            "set" : "Bộ",
+            "set-name" : "Thuộc bộ [name]",
+            "promo" : "Hình ảnh quảng bá",
+            "in-shop-today" : "Có trong cửa hàng hôm nay",
+            "ingame-title" : "Trong trò chơi",
+            "obtain" : "Cách nhận:"
+        },
         "account" : {
+        "home" : {
+                "title" : "Tài khoản fnbr.co của bạn",
+                "error" : "Đã xảy ra lỗi khi tải dữ liệu tài khoản của bạn, vui lòng thử lại sau.",
+                "info" : {
+                    "title" : "Thông tin",
+                    "line1" : "Bạn đã đăng nhập bằng [provider] với tên [username]",
+                    "line2-api-yes" : "Bạn có [quyền truy cập API](/api/docs)",
+                    "line2-api-no" : "Bạn không có quyền truy cập API."
+                },
+                "migration" : {
+                    "title" : "Tài khoản cũ",
+                    "waiting-line1" : "Chúng tôi đã chuyển sang đăng nhập bằng Discord.",
+                    "waiting-line2" : "Nếu bạn có tài khoản từ năm 2018, bạn cần đăng nhập bằng tài khoản đó để gộp vào tài khoản này",
+                    "twitter-line1" : "Chúng tôi đã chuyển sang đăng nhập bằng Discord. Bạn đang dùng một tài khoản cũ có chức năng hạn chế và có thể bị ngừng trong tương lai.",
+                    "twitter-line2" : "Để chuyển sang tài khoản Discord, hãy nhấp vào nút bên dưới"
+                },
+                "ratings" : {
+                    "title" : "Đánh giá",
+                    "none" : "Bạn chưa có đánh giá nào."
+                },
+                "destroy" : {
+                    "title" : "Xóa tài khoản",
+                    "line1" : "Nếu không muốn giữ tài khoản nữa, bạn có thể xóa tài khoản cùng mọi dữ liệu [tại đây](/account/destroy)"
+                }
+            },
             "oauth" : {
                 "title" : "Đăng nhập vào fnbr.co",
                 "discord-button" : "Đăng nhập với Discord",
                 "legacy-text" : "Ngoài ra, nếu bạn có tài khoản kế thừa từ năm 2018 cần di chuyển:",
                 "twitter-button" : "Đăng nhập bằng Twitter",
-                "privacy-text" : "Bằng cách đăng nhập, bạn đồng ý cho chúng tôi lưu trữ dữ liệu được liên kết với tài khoản của bạn như được quy định trong [chính sách bảo mật] (/privacy) của chúng tôi"
+                "privacy-text" : "Bằng cách đăng nhập, bạn đồng ý cho chúng tôi lưu trữ dữ liệu được liên kết với tài khoản của bạn như được quy định trong [chính sách bảo mật](/privacy) của chúng tôi"
             },
             "username" : {
                 "title" : "Chào mừng đến với fnbr.co",
@@ -185,6 +496,31 @@
                 "line1" : "Đã xảy ra lỗi trong khi xử lý yêu cầu của bạn, vui lòng thử lại sau!",
                 "line2" : "Bạn có thể thử đăng nhập lại [tại đây](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "còn lại",
+            "playing" : "đang chơi",
+            "shop-resets" : "Cửa hàng đổi sau",
+            "update" : "Cập nhật"
+        },
+        "search" : {
+            "placeholder" : "Tìm một vật phẩm...",
+            "searching" : "Đang tìm kiếm"
+        },
+        "sets" : {
+            "title" : "Bộ vật phẩm",
+            "line1" : "Mọi bộ vật phẩm trong Fortnite Battle Royale.",
+            "item-set" : "Bộ vật phẩm"
+        },
+        "footer" : {
+            "about" : "Cửa hàng vật phẩm Fortnite, mọi mỹ phẩm trong trò chơi và số liệu trực tiếp từ chính Fortnite, được cập nhật suốt cả ngày.",
+            "about-link" : "Giới thiệu",
+            "all-cosmetics" : "Tất cả mỹ phẩm",
+            "game" : "Trò chơi",
+            "legal" : "Không liên kết với Epic Games. Một phần tài liệu được sử dụng là nhãn hiệu và/hoặc tác phẩm có bản quyền của Epic Games, Inc.",
+            "privacy" : "Quyền riêng tư",
+            "shop-today" : "Cửa hàng hôm nay",
+            "unreleased" : "Chưa phát hành"
         }
     }
 }

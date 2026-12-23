@@ -35,6 +35,21 @@
                 "pet" : "Huisdier",
                 "music" : "Muziek",
                 "wrap" : "Wikkel",
+                "lego-kit" : "LEGO-set",
+                "shoes" : "Schoenen",
+                "sidekick" : "Sidekick",
+                "aura" : "Aura",
+                "guitar" : "Gitaar",
+                "bass" : "Bas",
+                "drums" : "Drums",
+                "microphone" : "Microfoon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Tracks",
+                "car-body" : "Carrosserie",
+                "car-decal" : "Autosticker",
+                "car-wheels" : "Autowielen",
+                "car-trail" : "Autospoor",
+                "car-boost" : "Autoboost",
                 "banner" : "Banner",
                 "bundle" : "Bundel",
                 "misc" : "Overig"
@@ -43,6 +58,8 @@
                 "frozen" : "Bevroren",
                 "lava" : "Lava",
                 "legendary" : "Legendarisch",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Donker",
                 "marvel" : "Marvel",
                 "dc" : "DC",
@@ -71,13 +88,16 @@
         "nav" : {
             "home" : "home",
             "shop" : "winkel",
+            "shop-current" : "huidige winkel",
             "cosmetics" : {
                 "dropdown" : "cosmetica",
                 "list" : "list &amp; zoeken",
                 "reminders" : "herinneringen",
                 "history" : "shop history",
                 "upcoming" : "aankomend",
-                "sets" : "item sets"
+                "sets" : "item sets",
+                "trending" : "trending",
+                "predictions" : "voorspellingen"
             },
             "guideDropdown" : "gids",
             "news" : "in-game nieuws",
@@ -89,7 +109,10 @@
                 "privacy" : "privacybeleid",
                 "donate" : "Doneer",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobiele app",
+                "more" : "meer",
+                "advertise" : "adverteren"
             },
             "api" : "api",
             "account" : {
@@ -106,6 +129,63 @@
                 "cta" : "Klik om te veranderen naar [language]",
                 "switching" : "[language] downloaden...",
                 "finished" : "De taal is veranderd!"
+            },
+            "desc" : {
+                "about" : "wie fnbr.co runt",
+                "api" : "bouw met onze data",
+                "app" : "fnbr op je telefoon",
+                "battlepass" : "elke pagina en beloning",
+                "changes" : "balanswijzigingen door de tijd",
+                "compare" : "statistieken naast elkaar",
+                "countdown" : "resterende tijd dit seizoen",
+                "creative" : "de meest gespeelde eilanden",
+                "creators" : "wie de grootste maps maakt",
+                "discover" : "wat de game nu uitlicht",
+                "history" : "elke eerdere shop, op datum",
+                "infinite" : "loot per invasieniveau",
+                "items" : "verbruiksitems en hulpmiddelen",
+                "list" : "alle cosmetica, met filters",
+                "lootpool" : "wat er nu kan droppen",
+                "players" : "spelers online, live",
+                "predictions" : "wat er binnenkort terug kan komen",
+                "privacy" : "hoe we met je gegevens omgaan",
+                "quests" : "wekelijkse, event- en verhaalquests",
+                "random" : "stel een willekeurige loadout samen",
+                "reminders" : "hoor wanneer items terugkomen",
+                "rotation" : "de item shop van vandaag",
+                "sets" : "cosmetica gegroepeerd per set",
+                "sprites" : "elke sprite en wat hij doet",
+                "translate" : "help de site te vertalen",
+                "trending" : "nu het meest bekeken",
+                "upcoming" : "in de bestanden, nog niet uit",
+                "updates" : "wat er per update veranderde",
+                "weapons" : "statistieken van elk wapen",
+                "xp" : "plan je levels"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "buffs &amp; nerfs",
+                "compare" : "wapens vergelijken",
+                "countdown" : "aftellen tot einde seizoen",
+                "creative" : "creative maps",
+                "creators" : "creators",
+                "discover" : "discover-tab",
+                "infinite" : "infinite runs",
+                "items" : "genezing &amp; gadgets",
+                "lootpool" : "loot pool",
+                "map" : "interactieve kaart",
+                "players" : "aantal spelers",
+                "quests" : "quests",
+                "sprites" : "sprites",
+                "updates" : "updates &amp; patch notes",
+                "weapons" : "alle wapens",
+                "xp" : "xp-calculator",
+                "group" : {
+                    "creative" : "creative",
+                    "map" : "kaart",
+                "season" : "seizoen",
+                    "weapons" : "wapens"
+                }
             }
         },
         "home" : {
@@ -127,7 +207,59 @@
             "line1-all" : "We hebben een lijst met alle items in Fortnite: Battle Royale. Je kan ze doorzoeken of filteren op een speciale pagina, [hier](/list).",
             "button-all" : "Bekijk alle items &rarr;",
             "title-news" : "Recente [fortnitenews.com](https://fortnitenews.com|newtab=true) artikelen",
-            "title-ingame" : "In-game Nieuwsfeed"
+            "title-ingame" : "In-game Nieuwsfeed",
+            "shop-title" : "Fortnite Item Shop",
+            "next-shop" : "Volgende shop over",
+            "hours" : "uur",
+            "mins" : "min",
+            "secs" : "sec",
+            "reset-note" : "Ververst elke dag om 00:00 UTC.",
+            "see-all" : "Bekijk alle",
+            "see-all-items" : "items",
+            "yesterday" : "Shop van gisteren",
+            "longest-link" : "Langste wachttijden",
+            "chip-items" : "items",
+            "chip-new" : "nieuw",
+            "chip-returning" : "terug",
+            "error-shop" : "De shop van vandaag is nog niet beschikbaar. [Bekijk de shoppagina](/shop).",
+            "search-title" : "Vind elk cosmetisch item",
+            "search-text" : "Elke outfit, emote en wikkel in de game, met volledige shopgeschiedenis en releasedatum.",
+            "search-label" : "Zoek cosmetica",
+            "search-button" : "Zoeken",
+            "title-live" : "Live in Fortnite",
+            "updated" : "bijgewerkt",
+            "card-players" : "Spelers online",
+            "vs-yesterday" : "vergeleken met gisteren om deze tijd",
+            "card-in-match" : "in een potje",
+            "peak-48h" : "Piek in 48 uur",
+            "creator-share" : "op Creator-eilanden",
+            "busiest-island" : "Drukste eiland:",
+            "48h-ago" : "48 uur geleden",
+            "now" : "nu",
+            "today" : "vandaag",
+            "empty-upcoming" : "Er is nu niets dat nog uit moet komen.",
+            "link-upcoming" : "Alles wat nog niet uit is &rarr;",
+            "link-trending" : "Meer trending &rarr;",
+            "title-creative" : "Drukste eilanden van dit moment",
+            "link-creative" : "Alle maps &rarr;",
+            "title-explore" : "Ontdek de game",
+            "explore-creative" : "De meest gespeelde eilanden, met live spelersaantallen",
+            "explore-loot" : "Wat er in elke modus dropt, en waaruit",
+            "explore-map" : "Kisten, verkoopautomaten, NPC's en bosses",
+            "explore-pass" : "De beloningen van dit seizoen, pagina voor pagina",
+            "explore-quests" : "Wekelijkse, event- en verhaalquests en de XP die ze geven",
+            "explore-updates" : "Wat elke patch en hotfix veranderde",
+            "explore-weapons" : "Schade, vuursnelheid en magazijn van elk wapen",
+            "explore-xp" : "Resterende levels en de XP die je per dag nodig hebt",
+            "link-news" : "Meer op fortnitenews.com",
+            "app-title" : "Mis nooit meer een item",
+            "app-text" : "Kies de cosmetica die je wilt en de fnbr-app geeft een seintje zodra ze weer in de shop zijn. Plus de dagelijkse shop en aftellingen, op je telefoon.",
+            "app-ios" : "Download voor iPhone",
+            "title-locker" : "Uit de locker",
+            "shuffle" : "Schudden",
+            "cta-title" : "Wacht je op een item?",
+            "cta-text" : "Stel een herinnering in en we laten het je weten op de dag dat het terug is in de shop.",
+            "cta-link" : "Herinneringen instellen &rarr;"
         },
         "filter" : {
             "title" : "Cosmetica",
@@ -214,7 +346,8 @@
         },
         "upcoming" : {
             "title" : "Aankomende Items",
-            "line1" : "Alle nog niet uitgebrachte items in Fortnite Battle Royale."
+            "line1" : "Alle nog niet uitgebrachte items in Fortnite Battle Royale.",
+            "recent" : "Nieuwste toevoegingen <small class=\"text-muted\">Toegevoegd in de afgelopen 7 dagen</small>"
         },
         "history" : {
             "list" : {
@@ -273,7 +406,10 @@
             },
             "set" : "Set",
             "set-name" : "Onderdeel van [name] set",
-            "promo" : "Promotionele Afbeeldingen"
+            "promo" : "Promotionele Afbeeldingen",
+            "in-shop-today" : "Vandaag in de shop",
+            "ingame-title" : "In de game",
+            "obtain" : "Hoe je het krijgt:"
         },
         "account" : {
             "home" : {
@@ -343,6 +479,31 @@
                 "line1" : "Er is iets fout gegaan tijdens het verwerken, probeer het later opnieuw!",
                 "line2" : "Je kan proberen om opnieuw in te loggen. (Dat kan je [hier](/oauth) doen)"
             }
+        },
+        "strip" : {
+            "left" : "over",
+            "playing" : "nu aan het spelen",
+            "shop-resets" : "Winkel ververst over",
+            "update" : "Update"
+        },
+        "search" : {
+            "placeholder" : "Zoek een item...",
+            "searching" : "Zoeken"
+        },
+        "sets" : {
+            "title" : "Item Sets",
+            "line1" : "Elke item set in Fortnite Battle Royale.",
+            "item-set" : "Item Set"
+        },
+        "footer" : {
+            "about" : "De Fortnite item shop, alle cosmetica in de game en live cijfers uit Fortnite zelf, de hele dag door bijgewerkt.",
+            "about-link" : "Over ons",
+            "all-cosmetics" : "Alle cosmetica",
+            "game" : "Game",
+            "legal" : "Niet verbonden aan Epic Games. Delen van het gebruikte materiaal zijn handelsmerken en/of auteursrechtelijk beschermde werken van Epic Games, Inc.",
+            "privacy" : "Privacy",
+            "shop-today" : "Shop van vandaag",
+            "unreleased" : "Niet uitgebracht"
         }
     }
 }

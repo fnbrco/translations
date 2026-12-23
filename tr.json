@@ -35,6 +35,21 @@
                 "pet" : "Sadık dost",
                 "music" : "Müzik",
                 "wrap" : "Kaplama",
+                "lego-kit" : "LEGO Seti",
+                "shoes" : "Ayakkabı",
+                "sidekick" : "Yardımcı",
+                "aura" : "Aura",
+                "guitar" : "Gitar",
+                "bass" : "Bas",
+                "drums" : "Davul",
+                "microphone" : "Mikrofon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Jam Parçaları",
+                "car-body" : "Araba Gövdesi",
+                "car-decal" : "Araba Çıkartması",
+                "car-wheels" : "Araba Jantları",
+                "car-trail" : "Araba İzi",
+                "car-boost" : "Araba Takviyesi",
                 "banner" : "Sancak",
                 "bundle" : "Paket",
                 "misc" : "Çeşitli"
@@ -43,6 +58,8 @@
                 "frozen" : "Donmuş Seri",
                 "lava" : "Lav Serisi",
                 "legendary" : "Efsanevi",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Karanlık serisi",
                 "marvel" : "Marvel serisi",
                 "dc" : "DC serisi",
@@ -71,13 +88,16 @@
         "nav" : {
             "home" : "ana sayfa",
             "shop" : "içerik mağazası",
+            "shop-current" : "güncel mağaza",
             "cosmetics" : {
                 "dropdown" : "kozmetikler",
                 "list" : "liste &amp; arama",
                 "reminders" : "hatırlatıcılar",
                 "history" : "mağaza geçmişi",
                 "upcoming" : "yaklaşan eşyalar",
-                "sets" : "eşya setleri"
+                "sets" : "eşya setleri",
+                "trending" : "trend olanlar",
+                "predictions" : "tahminler"
             },
             "guideDropdown" : "rehberler",
             "news" : "haberler",
@@ -90,7 +110,10 @@
                 "privacy" : "gizlilik politikası",
                 "donate" : "Bağış",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobil uygulama",
+                "more" : "daha fazla",
+                "advertise" : "reklam ver"
             },
             "api" : "api",
             "account" : {
@@ -107,6 +130,63 @@
                 "cta" : "[language] diline geçiş yapmak için tıklayın.",
                 "switching" : "[language] dili indiriliyor...",
                 "finished" : "Dilin başarıyla değiştirildi!"
+            },
+            "desc" : {
+                "about" : "fnbr.co'yu kimler yönetiyor",
+                "api" : "verilerimizle geliştirin",
+                "app" : "fnbr telefonunuzda",
+                "battlepass" : "her sayfa ve ödül",
+                "changes" : "zaman içindeki denge değişiklikleri",
+                "compare" : "yan yana istatistikler",
+                "countdown" : "sezonun bitmesine kalan süre",
+                "creative" : "en çok oynanan adalar",
+                "creators" : "en büyük haritaları kimler yapıyor",
+                "discover" : "oyunun öne çıkardıkları",
+                "history" : "tarihe göre tüm eski mağazalar",
+                "infinite" : "istila seviyesine göre ganimet",
+                "items" : "sarf malzemeleri ve yardımcı eşyalar",
+                "list" : "filtrelerle tüm kozmetikler",
+                "lootpool" : "şu anda neler düşebilir",
+                "players" : "çevrimiçi oyuncular, canlı",
+                "predictions" : "sırada neler geri dönebilir",
+                "privacy" : "verilerinizi nasıl kullanıyoruz",
+                "quests" : "haftalık, etkinlik ve hikâye görevleri",
+                "random" : "rastgele bir donanım oluşturun",
+                "reminders" : "eşyalar dönünce haberiniz olsun",
+                "rotation" : "bugünün içerik mağazası",
+                "sets" : "setlere göre gruplanmış kozmetikler",
+                "sprites" : "tüm sprite'lar ve ne yaptıkları",
+                "translate" : "sitenin çevirisine yardım edin",
+                "trending" : "şu anda en çok görüntülenenler",
+                "upcoming" : "dosyalarda var, henüz çıkmadı",
+                "updates" : "her güncellemede neler değişti",
+                "weapons" : "her silahın istatistikleri",
+                "xp" : "seviyelerinizi planlayın"
+            },
+            "game" : {
+                "battlepass" : "savaş bileti",
+                "changes" : "güçlendirme &amp; zayıflatma",
+                "compare" : "silahları karşılaştır",
+                "countdown" : "sezon geri sayımı",
+                "creative" : "kreatif haritalar",
+                "creators" : "içerik üreticileri",
+                "discover" : "keşfet sekmesi",
+                "infinite" : "sonsuz turlar",
+                "items" : "iyileştirme &amp; gereçler",
+                "lootpool" : "ganimet havuzu",
+                "map" : "etkileşimli harita",
+                "players" : "oyuncu sayısı",
+                "quests" : "görevler",
+                "sprites" : "sprite'lar",
+                "updates" : "güncellemeler &amp; yama notları",
+                "weapons" : "tüm silahlar",
+                "xp" : "TP hesaplayıcı",
+                "group" : {
+                    "creative" : "kreatif",
+                    "map" : "harita",
+            "season" : "sezon",
+                    "weapons" : "silahlar"
+                }
             }
         },
         "home" : {
@@ -128,7 +208,59 @@
             "line1-all" : "Fortnite: Battle Royale'deki tüm öğelerin listesine sahibiz. Bunları özel bir sayfada arayabilir veya filtreleyebilirsiniz, [buradan](/list).",
             "button-all" : "Tüm eşyaları görüntüle &rarr;",
             "title-news" : "En son [fortnitenews.com](https://fortnitenews.com|newtab=true) yazıları",
-            "title-ingame" : "Oyun içi haberler"
+            "title-ingame" : "Oyun içi haberler",
+            "shop-title" : "Fortnite İçerik Mağazası",
+            "next-shop" : "Sonraki mağazaya kalan",
+            "hours" : "saat",
+            "mins" : "dk",
+            "secs" : "sn",
+            "reset-note" : "Her gün 00:00 UTC'de yenilenir.",
+            "see-all" : "Tümünü gör:",
+            "see-all-items" : "eşya",
+            "yesterday" : "Dünün mağazası",
+            "longest-link" : "En uzun beklemeler",
+            "chip-items" : "eşya",
+            "chip-new" : "yeni",
+            "chip-returning" : "geri dönen",
+            "error-shop" : "Bugünün mağazası henüz hazır değil. [Mağaza sayfasına bakın](/shop).",
+            "search-title" : "İstediğiniz kozmetiği bulun",
+            "search-text" : "Oyundaki tüm kıyafetler, ifadeler ve kaplamalar; tam mağaza geçmişi ve çıkış tarihleriyle.",
+            "search-label" : "Kozmetik ara",
+            "search-button" : "Ara",
+            "title-live" : "Fortnite'ta canlı",
+            "updated" : "güncellendi",
+            "card-players" : "Çevrimiçi oyuncular",
+            "vs-yesterday" : "dün bu saate göre",
+            "card-in-match" : "maçta",
+            "peak-48h" : "48 saatin zirvesi",
+            "creator-share" : "üretici adalarında",
+            "busiest-island" : "En kalabalık ada:",
+            "48h-ago" : "48 saat önce",
+            "now" : "şimdi",
+            "today" : "bugün",
+            "empty-upcoming" : "Şu anda yayınlanmamış bir şey yok.",
+            "link-upcoming" : "Tüm yayınlanmamış eşyalar &rarr;",
+            "link-trending" : "Daha fazla trend &rarr;",
+            "title-creative" : "Şu anda en kalabalık adalar",
+            "link-creative" : "Tüm haritalar &rarr;",
+            "title-explore" : "Oyunu keşfedin",
+            "explore-creative" : "Canlı oyuncu sayılarıyla en çok oynanan adalar",
+            "explore-loot" : "Her modda neler, nereden düşüyor",
+            "explore-map" : "Sandıklar, otomatlar, NPC'ler ve bölüm sonu düşmanları",
+            "explore-pass" : "Bu sezonun ödülleri, sayfa sayfa",
+            "explore-quests" : "Haftalık, etkinlik ve hikâye görevleri ile verdikleri TP",
+            "explore-updates" : "Her yama ve hızlı düzeltmenin değiştirdikleri",
+            "explore-weapons" : "Her silahın hasarı, atış hızı ve şarjörü",
+            "explore-xp" : "Kalan seviyeler ve günde gereken TP",
+            "link-news" : "Daha fazlası fortnitenews.com'da",
+            "app-title" : "Hiçbir eşyayı kaçırmayın",
+            "app-text" : "İstediğiniz kozmetikleri seçin, mağazaya döndükleri anda fnbr uygulaması haber versin. Ayrıca günlük mağaza ve geri sayımlar telefonunuzda.",
+            "app-ios" : "iPhone için indir",
+            "title-locker" : "Dolaptan",
+            "shuffle" : "Karıştır",
+            "cta-title" : "Bir eşya mı bekliyorsunuz?",
+            "cta-text" : "Hatırlatıcı kurun, mağazaya döndüğü gün size haber verelim.",
+            "cta-link" : "Hatırlatıcı kur &rarr;"
         },
         "filter" : {
             "title" : "Kozmetikler",
@@ -172,8 +304,8 @@
             "error-misc-title" : "Arama tamamlanamadı",
             "error-timeout" : "Zaman aşımına uğradı",
             "error-ratelimit" : "Çok fazla istek, lütfen birkaç dakika sonra tekrar deneyin"
-        }
-    },
+            }
+        },
         "shop" : {
             "title" : "Güncel İçerik mağazası",
             "title-featured" : "Öne Çıkan Eşyalar",
@@ -215,7 +347,8 @@
         },
         "upcoming" : {
             "title" : "Yaklaşan Eşyalar",
-            "line1" : "Fortnite Battle Royale'deki tüm yayınlanmamış kozmetikler."
+            "line1" : "Fortnite Battle Royale'deki tüm yayınlanmamış kozmetikler.",
+            "recent" : "Son Eklenenler <small class=\"text-muted\">Son 7 gün içinde eklendi</small>"
         },
         "history" : {
             "list" : {
@@ -274,7 +407,10 @@
             },
             "set" : "Set",
             "set-name" : "[name] setinin bir parçası",
-            "promo" : "Tanıtım Resimleri"
+            "promo" : "Tanıtım Resimleri",
+            "in-shop-today" : "Bugün mağazada",
+            "ingame-title" : "Oyunda",
+            "obtain" : "Nasıl alınır:"
         },
         "account" : {
             "home" : {
@@ -344,6 +480,31 @@
                 "line1" : "İsteğini işlerken bir sorun oluştu, lütfen daha sonra tekrar dene!",
                 "line2" : "[Buradan](/oauth) tekrar giriş yapmayı deneyebilirsin."
             }
+        },
+        "strip" : {
+            "left" : "kaldı",
+            "playing" : "şu anda oynuyor",
+            "shop-resets" : "Mağazanın yenilenmesine",
+            "update" : "Güncelleme"
+        },
+        "search" : {
+                "placeholder" : "Eşya ara...",
+            "searching" : "Aranıyor"
+        },
+        "sets" : {
+            "title" : "Eşya Setleri",
+            "line1" : "Fortnite Battle Royale'deki tüm eşya setleri.",
+            "item-set" : "Eşya Seti"
+        },
+        "footer" : {
+            "about" : "Fortnite içerik mağazası, oyundaki tüm kozmetikler ve doğrudan Fortnite'tan canlı sayılar; gün boyunca güncellenir.",
+            "about-link" : "Hakkında",
+            "all-cosmetics" : "Tüm kozmetikler",
+            "game" : "Oyun",
+            "legal" : "Epic Games ile bağlantılı değildir. Kullanılan materyallerin bir kısmı Epic Games, Inc. şirketinin ticari markaları ve/veya telif hakkıyla korunan eserleridir.",
+            "privacy" : "Gizlilik",
+            "shop-today" : "Bugünün mağazası",
+            "unreleased" : "Yayınlanmamış"
         }
     }
 }

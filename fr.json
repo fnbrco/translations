@@ -35,6 +35,21 @@
                 "pet" : "Compagnon",
                 "music" : "Musique",
                 "wrap" : "Revêtement",
+                "lego-kit" : "Kit LEGO",
+                "shoes" : "Chaussures",
+                "sidekick" : "Acolyte",
+                "aura" : "Aura",
+                "guitar" : "Guitare",
+                "bass" : "Basse",
+                "drums" : "Batterie",
+                "microphone" : "Micro",
+                "keytar" : "Guitare-synthé",
+                "jam-tracks" : "Pistes Jam",
+                "car-body" : "Carrosserie",
+                "car-decal" : "Autocollant de voiture",
+                "car-wheels" : "Roues de voiture",
+                "car-trail" : "Traînée de voiture",
+                "car-boost" : "Turbo de voiture",
                 "banner": "Bannière",
                 "bundle" : "Ensemble",
                 "misc" : "Autres"
@@ -43,6 +58,8 @@
 		"frozen" : "Série Glacée",
                 "lava" : "Série Lave",
                 "legendary" : "Légendaire",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Série Sombre",
                 "marvel" : "Série Marvel",
                 "dc" : "Série DC",
@@ -61,23 +78,26 @@
 	    "item-noun" : {
                 "singular" : "objet",
                 "plural" : "objets"
-	    },
+            },
 	    "result-noun" : {
                 "format" : "[number] [noun]",
                 "singular" : "résultat",
                 "plural" : "résultats"
             }
-	},
+        },
         "nav" : {
             "home" : "accueil",
             "shop" : "boutique",
+            "shop-current" : "boutique actuelle",
             "cosmetics" : {
                 "dropdown" : "cosmétiques",
                 "list" : "liste &amp; recherche",
                 "reminders" : "rappels",
                 "history" : "historique",
 		"upcoming" : "à venir",
-		"sets" : "ensembles"
+                "sets" : "ensembles",
+                "trending" : "tendances",
+                "predictions" : "prédictions"
             },
             "guideDropdown" : "guide",
             "news" : "actualités",
@@ -89,7 +109,10 @@
                 "privacy" : "politique de confidentialité",
                 "donate" : "Faire un don",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "application mobile",
+                "more" : "plus",
+                "advertise" : "publicité"
             },
             "api" : "api",
             "account" : {
@@ -106,6 +129,63 @@
                 "cta" : "Cliquez pour changer en [language]",
                 "switching" : "Téléchargement de la langue [language]...",
                 "finished" : "Votre langue a été changée!"
+            },
+            "desc" : {
+                "about" : "qui gère fnbr.co",
+                "api" : "créez avec nos données",
+                "app" : "fnbr sur votre téléphone",
+                "battlepass" : "chaque page et récompense",
+                "changes" : "l'équilibrage au fil du temps",
+                "compare" : "statistiques côte à côte",
+                "countdown" : "temps restant cette saison",
+                "creative" : "les îles les plus jouées",
+                "creators" : "qui crée les plus grandes maps",
+                "discover" : "ce que le jeu met en avant",
+                "history" : "toutes les boutiques passées, par date",
+                "infinite" : "butin par niveau d'invasion",
+                "items" : "consommables et utilitaires",
+                "list" : "tous les cosmétiques, avec filtres",
+                "lootpool" : "ce qui peut apparaître en ce moment",
+                "players" : "joueurs en ligne, en direct",
+                "predictions" : "ce qui pourrait bientôt revenir",
+                "privacy" : "comment nous traitons vos données",
+                "quests" : "quêtes hebdomadaires, d'événement et d'histoire",
+                "random" : "générez un équipement au hasard",
+                "reminders" : "soyez prévenu du retour des objets",
+                "rotation" : "la boutique d'objets du jour",
+                "sets" : "cosmétiques regroupés par ensemble",
+                "sprites" : "chaque sprite et ses effets",
+                "translate" : "aidez à traduire le site",
+                "trending" : "les plus consultés en ce moment",
+                "upcoming" : "dans les fichiers, pas encore sortis",
+                "updates" : "ce que chaque mise à jour a changé",
+                "weapons" : "statistiques de toutes les armes",
+                "xp" : "planifiez vos niveaux"
+            },
+            "game" : {
+                "battlepass" : "passe de combat",
+                "changes" : "buffs et nerfs",
+                "compare" : "comparer les armes",
+                "countdown" : "compte à rebours de la saison",
+                "creative" : "maps créatives",
+                "creators" : "créateurs",
+                "discover" : "onglet découverte",
+                "infinite" : "parties infinies",
+                "items" : "soins et gadgets",
+                "lootpool" : "butin disponible",
+                "map" : "carte interactive",
+                "players" : "nombre de joueurs",
+                "quests" : "quêtes",
+                "sprites" : "sprites",
+                "updates" : "mises à jour et notes de patch",
+                "weapons" : "toutes les armes",
+                "xp" : "calculateur d'XP",
+                "group" : {
+                    "creative" : "créatif",
+                    "map" : "carte",
+                "season" : "saison",
+                    "weapons" : "armes"
+                }
             }
         },
         "home" : {
@@ -127,7 +207,59 @@
             "line1-all" : "Nous avons une liste de tout les objets dans Fortnite: Battle Royale. Vous pouvez faire une recherche ou filtrer sur une page dédié, [ici](/list).",
             "button-all" : "Voir tout les objets &rarr;",
             "title-news" : "Récents [fortnitenews.com](https://fortnitenews.com|newtab=true) articles",
-            "title-ingame" : "Actus du jeu"
+            "title-ingame" : "Actus du jeu",
+            "shop-title" : "Boutique d'objets Fortnite",
+            "next-shop" : "Prochaine boutique dans",
+            "hours" : "heures",
+            "mins" : "min",
+            "secs" : "s",
+            "reset-note" : "Change tous les jours à 00:00 UTC.",
+            "see-all" : "Voir les",
+            "see-all-items" : "objets",
+            "yesterday" : "Boutique d'hier",
+            "longest-link" : "Plus longues attentes",
+            "chip-items" : "objets",
+            "chip-new" : "nouveaux",
+            "chip-returning" : "de retour",
+            "error-shop" : "La boutique du jour n'est pas encore disponible. [Voir la page de la boutique](/shop).",
+            "search-title" : "Trouvez n'importe quel cosmétique",
+            "search-text" : "Toutes les tenues, danses et tous les revêtements du jeu, avec leur historique complet en boutique et leur date de sortie.",
+            "search-label" : "Rechercher des cosmétiques",
+            "search-button" : "Rechercher",
+            "title-live" : "En direct dans Fortnite",
+            "updated" : "mis à jour",
+            "card-players" : "Joueurs en ligne",
+            "vs-yesterday" : "par rapport à hier à la même heure",
+            "card-in-match" : "en partie",
+            "peak-48h" : "Pic sur 48 heures",
+            "creator-share" : "sur les îles de créateurs",
+            "busiest-island" : "Île la plus fréquentée :",
+            "48h-ago" : "il y a 48 heures",
+            "now" : "maintenant",
+            "today" : "aujourd'hui",
+            "empty-upcoming" : "Aucun objet à venir pour le moment.",
+            "link-upcoming" : "Tous les objets à venir &rarr;",
+            "link-trending" : "Plus de tendances &rarr;",
+            "title-creative" : "Les îles les plus fréquentées en ce moment",
+            "link-creative" : "Toutes les maps &rarr;",
+            "title-explore" : "Explorez le jeu",
+            "explore-creative" : "Les îles les plus jouées, avec le nombre de joueurs en direct",
+            "explore-loot" : "Ce qu'on trouve dans chaque mode, et où",
+            "explore-map" : "Coffres, distributeurs, PNJ et boss",
+            "explore-pass" : "Les récompenses de la saison, page par page",
+            "explore-quests" : "Quêtes hebdomadaires, d'événement et d'histoire, et l'XP qu'elles donnent",
+            "explore-updates" : "Ce que chaque patch et correctif a changé",
+            "explore-weapons" : "Dégâts, cadence de tir et chargeur de chaque arme",
+            "explore-xp" : "Les niveaux restants et l'XP nécessaire par jour",
+            "link-news" : "Plus sur fortnitenews.com",
+            "app-title" : "Ne ratez plus aucun objet",
+            "app-text" : "Choisissez les cosmétiques que vous voulez et l'application fnbr vous prévient dès leur retour en boutique. Avec en plus la boutique du jour et des comptes à rebours, sur votre téléphone.",
+            "app-ios" : "Télécharger sur iPhone",
+            "title-locker" : "Dans le casier",
+            "shuffle" : "Mélanger",
+            "cta-title" : "Vous attendez un objet ?",
+            "cta-text" : "Créez un rappel et nous vous préviendrons le jour de son retour en boutique.",
+            "cta-link" : "Créer des rappels &rarr;"
         },
         "filter" : {
             "title" : "Cosmétiques",
@@ -214,7 +346,8 @@
         },
         "upcoming" : {
             "title" : "Objets à venir",
-            "line1" : "Tous les objets à venir dans Fortnite Battle Royale."
+            "line1" : "Tous les objets à venir dans Fortnite Battle Royale.",
+            "recent" : "Derniers ajouts <small class=\"text-muted\">Ajoutés au cours des 7 derniers jours</small>"
         },
         "history" : {
             "list" : {
@@ -273,7 +406,10 @@
             },
             "set" : "Définir",
             "set-name" : "Fait partie de l'ensemble [name]",
-            "promo" : "Promotional Images"
+            "promo" : "Promotional Images",
+            "in-shop-today" : "Aujourd'hui en boutique",
+            "ingame-title" : "Dans le jeu",
+            "obtain" : "Comment l'obtenir :"
         },
         "account" : {
             "home" : {
@@ -343,6 +479,31 @@
                 "line1" : "Quelque chose s'est mal passé lors du traitement de votre demande, veuillez réessayer plus tard !",
                 "line2" : "Vous pouvez tenter de vous reconnecter [ici](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "restants",
+            "playing" : "en train de jouer",
+            "shop-resets" : "La boutique change dans",
+            "update" : "Mise à jour"
+        },
+        "search" : {
+            "placeholder" : "Rechercher un objet...",
+            "searching" : "Recherche en cours"
+        },
+        "sets" : {
+            "title" : "Ensembles d'objets",
+            "line1" : "Tous les ensembles d'objets de Fortnite Battle Royale.",
+            "item-set" : "Ensemble d'objets"
+        },
+        "footer" : {
+            "about" : "La boutique d'objets Fortnite, tous les cosmétiques du jeu et des chiffres en direct de Fortnite, mis à jour tout au long de la journée.",
+            "about-link" : "À propos",
+            "all-cosmetics" : "Tous les cosmétiques",
+            "game" : "Jeu",
+            "legal" : "Non affilié à Epic Games. Certains éléments utilisés sont des marques déposées et/ou des œuvres protégées par le droit d'auteur d'Epic Games, Inc.",
+            "privacy" : "Confidentialité",
+            "shop-today" : "Boutique du jour",
+            "unreleased" : "À venir"
         }
     }
 }

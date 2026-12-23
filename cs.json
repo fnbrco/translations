@@ -35,6 +35,21 @@
                 "pet" : "Mazlíček",
                 "music" : "Hudba",
                 "wrap" : "Plášť",
+                "lego-kit" : "LEGO sada",
+                "shoes" : "Boty",
+                "sidekick" : "Parťák",
+                "aura" : "Aura",
+                "guitar" : "Kytara",
+                "bass" : "Basa",
+                "drums" : "Bicí",
+                "microphone" : "Mikrofon",
+                "keytar" : "Keytar",
+                "jam-tracks" : "Skladby Jam Tracks",
+                "car-body" : "Karoserie",
+                "car-decal" : "Polep auta",
+                "car-wheels" : "Kola auta",
+                "car-trail" : "Stopa auta",
+                "car-boost" : "Boost auta",
                 "banner" : "Banner",
                 "bundle" : "Balíček",
                 "misc" : "Ostatní"
@@ -43,6 +58,8 @@
                 "frozen" : "Zamrzlý",
                 "lava" : "Lávový",
                 "legendary" : "Legendární",
+                "lamborghini" : "Lamborghini",
+                "mclaren" : "McLaren",
                 "dark" : "Temný",
                 "marvel" : "Marvel",
                 "dc" : "DC",
@@ -71,13 +88,16 @@
         "nav" : {
             "home" : "domů",
             "shop" : "obchod",
+            "shop-current" : "aktuální nabídka",
             "cosmetics" : {
                 "dropdown" : "kosmetika",
                 "list" : "seznam &amp; hledat",
                 "reminders" : "upozornění",
                 "history" : "obchodní historie",
                 "upcoming" : "nadcházející",
-                "sets" : "sady položek"
+                "sets" : "sady položek",
+                "trending" : "populární",
+                "predictions" : "předpovědi"
             },
             "guideDropdown" : "nápověda",
             "news" : "herní novinky",
@@ -89,7 +109,10 @@
                 "privacy" : "zásady ochrany osobních údajů",
                 "donate" : "Darovat",
                 "discord" : "Discord",
-                "twitter" : "Twitter"
+                "twitter" : "Twitter",
+                "app" : "mobilní aplikace",
+                "more" : "více",
+                "advertise" : "inzerce"
             },
             "api" : "api",
             "account" : {
@@ -106,6 +129,63 @@
                 "cta" : "Kliknutím přepnete na jazyk [language]",
                 "switching" : "Stahování jazyku [language]...",
                 "finished" : "Váš jazyk byl úspěšně změněn!"
+            },
+            "desc" : {
+                "about" : "kdo stojí za fnbr.co",
+                "api" : "tvořte s našimi daty",
+                "app" : "fnbr ve vašem telefonu",
+                "battlepass" : "každá stránka a odměna",
+                "changes" : "změny vyvážení v čase",
+                "compare" : "porovnání statistik vedle sebe",
+                "countdown" : "zbývající čas této sezóny",
+                "creative" : "nejhranější ostrovy",
+                "creators" : "kdo tvoří největší mapy",
+                "discover" : "co hra právě doporučuje",
+                "history" : "všechny minulé obchody podle data",
+                "infinite" : "kořist podle úrovně invaze",
+                "items" : "spotřební a pomocné předměty",
+                "list" : "veškerá kosmetika s filtry",
+                "lootpool" : "co teď může padnout",
+                "players" : "hráči online, živě",
+                "predictions" : "co by se mohlo vrátit příště",
+                "privacy" : "jak nakládáme s vašimi údaji",
+                "quests" : "týdenní, eventové a příběhové úkoly",
+                "random" : "náhodně sestavená výbava",
+                "reminders" : "zjistěte, kdy se položky vrátí",
+                "rotation" : "dnešní obchod",
+                "sets" : "kosmetika seřazená podle sad",
+                "sprites" : "každý sprite a co umí",
+                "translate" : "pomozte s překladem webu",
+                "trending" : "právě nejprohlíženější",
+                "upcoming" : "v souborech, zatím nevydané",
+                "updates" : "co změnila každá aktualizace",
+                "weapons" : "statistiky všech zbraní",
+                "xp" : "naplánujte si úrovně"
+            },
+            "game" : {
+                "battlepass" : "battle pass",
+                "changes" : "vylepšení &amp; oslabení",
+                "compare" : "porovnání zbraní",
+                "countdown" : "odpočet sezóny",
+                "creative" : "kreativní mapy",
+                "creators" : "tvůrci",
+                "discover" : "karta objevit",
+                "infinite" : "nekonečné hry",
+                "items" : "léčení &amp; pomůcky",
+                "lootpool" : "seznam kořisti",
+                "map" : "interaktivní mapa",
+                "players" : "počet hráčů",
+                "quests" : "úkoly",
+                "sprites" : "sprity",
+                "updates" : "aktualizace &amp; poznámky k patchům",
+                "weapons" : "všechny zbraně",
+                "xp" : "kalkulačka XP",
+                "group" : {
+                    "creative" : "kreativ",
+                    "map" : "mapa",
+                    "season" : "sezóna",
+                    "weapons" : "zbraně"
+                }
             }
         },
         "home" : {
@@ -127,7 +207,59 @@
             "line1-all" : "Máme seznam všech položek ve Fortnite: Battle Royale. Můžete je vyhledávat nebo filtrovat na vyhrazené stránce [zde](/list).",
             "button-all" : "Zobrazit všechny položky &rarr;",
             "title-news" : "Nejnovější články [fortnitenews.com](https://fortnitenews.com|newtab=true)",
-            "title-ingame" : "Informační kanál o hře"
+            "title-ingame" : "Informační kanál o hře",
+            "shop-title" : "Fortnite obchod s položkami",
+            "next-shop" : "Další obchod za",
+            "hours" : "hod",
+            "mins" : "min",
+            "secs" : "sek",
+            "reset-note" : "Mění se každý den v 00:00 UTC.",
+            "see-all" : "Zobrazit vše:",
+            "see-all-items" : "položek",
+            "yesterday" : "Včerejší obchod",
+            "longest-link" : "Nejdelší čekání",
+            "chip-items" : "položek",
+            "chip-new" : "nových",
+            "chip-returning" : "se vrací",
+            "error-shop" : "Dnešní obchod zatím není dostupný. [Podívejte se na stránku obchodu](/shop).",
+            "search-title" : "Najděte jakoukoli kosmetiku",
+            "search-text" : "Všechny oděvy, emoce a pláště ve hře s kompletní historií obchodu a datem vydání.",
+            "search-label" : "Hledat kosmetiku",
+            "search-button" : "Hledat",
+            "title-live" : "Živě ve Fortnite",
+            "updated" : "aktualizováno",
+            "card-players" : "Hráči online",
+            "vs-yesterday" : "oproti včerejšku touto dobou",
+            "card-in-match" : "v zápase",
+            "peak-48h" : "Maximum za 48 hodin",
+            "creator-share" : "na ostrovech tvůrců",
+            "busiest-island" : "Nejrušnější ostrov:",
+            "48h-ago" : "před 48 hodinami",
+            "now" : "teď",
+            "today" : "dnes",
+            "empty-upcoming" : "Momentálně tu není nic nevydaného.",
+            "link-upcoming" : "Vše nevydané &rarr;",
+            "link-trending" : "Více populárních &rarr;",
+            "title-creative" : "Nejrušnější ostrovy právě teď",
+            "link-creative" : "Všechny mapy &rarr;",
+            "title-explore" : "Prozkoumejte hru",
+            "explore-creative" : "Nejhranější ostrovy s živým počtem hráčů",
+            "explore-loot" : "Co padá v jednotlivých režimech a odkud",
+            "explore-map" : "Truhly, automaty, NPC a bossové",
+            "explore-pass" : "Odměny této sezóny, stránku po stránce",
+            "explore-quests" : "Týdenní, eventové a příběhové úkoly a XP, které za ně získáte",
+            "explore-updates" : "Co změnil každý patch a hotfix",
+            "explore-weapons" : "Poškození, kadence a zásobník každé zbraně",
+            "explore-xp" : "Zbývající úrovně a potřebné XP na den",
+            "link-news" : "Více na fortnitenews.com",
+            "app-title" : "Už nezmeškáte žádnou položku",
+            "app-text" : "Vyberte si kosmetiku, kterou chcete, a aplikace fnbr vám dá vědět, jakmile bude zpět v obchodě. Navíc denní obchod a odpočty přímo ve vašem telefonu.",
+            "app-ios" : "Stáhnout pro iPhone",
+            "title-locker" : "Ze skříňky",
+            "shuffle" : "Zamíchat",
+            "cta-title" : "Čekáte na nějakou položku?",
+            "cta-text" : "Nastavte si upozornění a my vám dáme vědět v den, kdy bude zpět v obchodě.",
+            "cta-link" : "Nastavit upozornění &rarr;"
         },
         "filter" : {
             "title" : "Kosmetika",
@@ -214,7 +346,8 @@
         },
         "upcoming" : {
             "title" : "Nadcházející kosmetika",
-            "line1" : "Všechny nevydané položky ve Fortnite: Battle Royale."
+            "line1" : "Všechny nevydané položky ve Fortnite: Battle Royale.",
+            "recent" : "Nejnovější přírůstky <small class=\"text-muted\">Přidáno za posledních 7 dní</small>"
         },
         "history" : {
             "list" : {
@@ -273,7 +406,10 @@
             },
             "set" : "Sada",
             "set-name" : "Součástí sady [name]",
-            "promo" : "Propagační obrázky"
+            "promo" : "Propagační obrázky",
+            "in-shop-today" : "Dnes v obchodě",
+            "ingame-title" : "Ve hře",
+            "obtain" : "Jak ji získat:"
         },
         "account" : {
             "home" : {
@@ -343,6 +479,31 @@
                 "line1" : "Něco se pokazilo se zpracováním Vašeho požadavku, zkuste to prosím později!",
                 "line2" : "Můžete se pokusit přihlásit znovu [zde](/oauth)."
             }
+        },
+        "strip" : {
+            "left" : "zbývá",
+            "playing" : "právě hraje",
+            "shop-resets" : "Obchod se změní za",
+            "update" : "Aktualizace"
+        },
+        "search" : {
+                "placeholder" : "Hledat položku...",
+            "searching" : "Vyhledávání"
+        },
+        "sets" : {
+            "title" : "Sady položek",
+            "line1" : "Všechny sady položek ve Fortnite Battle Royale.",
+            "item-set" : "Sada položek"
+        },
+        "footer" : {
+            "about" : "Obchod Fortnite, veškerá kosmetika ve hře a živá čísla přímo z Fortnite, aktualizovaná v průběhu celého dne.",
+            "about-link" : "O nás",
+            "all-cosmetics" : "Veškerá kosmetika",
+            "game" : "Hra",
+            "legal" : "Nejsme spojeni s Epic Games. Části použitých materiálů jsou ochrannými známkami a/nebo autorskými díly společnosti Epic Games, Inc.",
+            "privacy" : "Soukromí",
+            "shop-today" : "Dnešní obchod",
+            "unreleased" : "Nevydané"
         }
     }
 }
